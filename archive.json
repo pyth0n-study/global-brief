@@ -13187,6 +13187,27 @@
         "fingerprint": "8fff9d0feff111ea16543fa5544fa6ffccbf3904b80d289efbd59d770233d9a4",
         "url": "https://www.cnn.co.jp/usa/35255511.html",
         "status": "insufficient"
+      },
+      {
+        "day": "2026-11-29",
+        "owner": "46185834487-1",
+        "fingerprint": "b717c9c0b739cf23b63f5025be8949b53d571410677125f7b271843a16791cdd",
+        "url": "https://www.nikkei.com/article/DGXZQOGM207F80Q6A121C2000000/",
+        "status": "reserved"
+      },
+      {
+        "day": "2026-11-29",
+        "owner": "46185834487-1",
+        "fingerprint": "91559525a226c3cb699e5456fb0cec67e711ddd7de8f305d015708f2e1508cde",
+        "url": "https://www.nikkei.com/article/DGXZQOGR27BQJ0X21C26A1000000/",
+        "status": "reserved"
+      },
+      {
+        "day": "2026-11-29",
+        "owner": "46185834487-1",
+        "fingerprint": "0ded00fc6db2c2e060ee9271b88369e3d83b39c32ff2d3a0dec5e80e1054a60e",
+        "url": "https://www.nikkei.com/article/DGXZQOGM2735H0X21C26A1000000/",
+        "status": "reserved"
       }
     ]
   },
