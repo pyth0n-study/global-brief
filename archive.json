@@ -12156,7 +12156,12 @@
       "published_at": "2026-11-27 08:30:23",
       "first_seen": "2026-11-27T21:27:50.375959+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3944858027112026000000-1.jpg?ixlib=js-3.8.0&w=696&h=417&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=36a4e51f51448ef23e28e0bb2eb8ccd2",
-      "watch_point": null
+      "watch_point": {
+        "text": "作業部会を設置し、本格的な加盟交渉に移る。",
+        "evidence": "作業部会を設置し、本格的な加盟交渉に移る。",
+        "generated_at": "2026-11-28T20:20:18.000986+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.nikkei.com/article/DGXZQOGM274TP0X21C26A1000000/",
@@ -12341,7 +12346,12 @@
       "published_at": "2026-11-27 17:22:30",
       "first_seen": "2026-11-28T08:04:27.622817+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3948960027112026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=02499af8fc585a05e72ceac2be0b8ee4",
-      "watch_point": null
+      "watch_point": {
+        "text": "12月17日から18日に予定する首脳会議で再協議する。",
+        "evidence": "12月17日から18日に予定する首脳会議で再協議する。",
+        "generated_at": "2026-11-28T20:20:17.090616+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.nikkei.com/article/DGXZQOGR27BRB0X21C26A1000000/",
@@ -13193,21 +13203,21 @@
         "owner": "46185834487-1",
         "fingerprint": "b717c9c0b739cf23b63f5025be8949b53d571410677125f7b271843a16791cdd",
         "url": "https://www.nikkei.com/article/DGXZQOGM207F80Q6A121C2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-11-29",
         "owner": "46185834487-1",
         "fingerprint": "91559525a226c3cb699e5456fb0cec67e711ddd7de8f305d015708f2e1508cde",
         "url": "https://www.nikkei.com/article/DGXZQOGR27BQJ0X21C26A1000000/",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-11-29",
         "owner": "46185834487-1",
         "fingerprint": "0ded00fc6db2c2e060ee9271b88369e3d83b39c32ff2d3a0dec5e80e1054a60e",
         "url": "https://www.nikkei.com/article/DGXZQOGM2735H0X21C26A1000000/",
-        "status": "reserved"
+        "status": "accepted"
       }
     ]
   },
