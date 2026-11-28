@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T08:04:27.635229+00:00",
-  "count": 1223,
+  "updated_at": "2026-11-28T20:20:10.317280+00:00",
+  "count": 1243,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -12371,6 +12371,206 @@
       "published_at": "2026-11-27 20:00:00",
       "first_seen": "2026-11-28T08:04:27.622817+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3934448025112026000000-1.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=9b406da044f4ca509840da1af91d62a5",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/032281b1f1bc2323516656dee1732ff180b9189e",
+      "title": "投票前日の交通機関利用者、前回上回る 高速鉄道は60％増／台湾(中央社フォーカス台湾)",
+      "description": "（台北中央社）統一地方選の投開票を翌日に控えた27日、各種交通機関は投票のために帰省する人で利用者が集中した。交通部（交通省）によると、前回（2022年）の統一地方選前日と比べ、台湾高速鉄道（高鉄）で",
+      "source": "Yahoo Japan",
+      "published_at": "2026-11-28 06:27:51",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00000002-ftaiwan-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/0aad647eee760ec098b928db35ad224515154728",
+      "title": "ウクライナの子ども9人帰還 メラニア夫人が支援(ABEMA TIMES)",
+      "description": "ウクライナのゼレンスキー大統領は、ロシアからウクライナの子ども9人が帰還したと明らかにしました。【映像】ロシアからウクライナの子ども9人が帰還（実際の様子） アメリカのトランプ大統領の妻・メラニア夫人",
+      "source": "Yahoo Japan",
+      "published_at": "2026-11-28 06:12:16",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-10292716-abemav-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/589a1dbfc1f5e0a209c4e8881c0e205ac6c6d08b",
+      "title": "ウクライナが攻撃 ロシア船「北朝鮮から武器輸送」(ABEMA TIMES)",
+      "description": "アフリカのリビアでウクライナ軍が攻撃したロシアの船舶について、ANNの単独取材に応じたリビア暫定政府軍の幹部は「北朝鮮から武器を輸送していた」と明かしました。【映像】ロシアの船舶にウクライナ軍が攻撃す",
+      "source": "Yahoo Japan",
+      "published_at": "2026-11-28 08:06:16",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-10292722-abemav-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/79bd81aacd38af84b0d30e7acc45870b2cd5a967",
+      "title": "台湾統一地方選の投票終了(共同通信)",
+      "description": "",
+      "source": "Yahoo Japan",
+      "published_at": "2026-11-28 08:02:12",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/8b28a3c13a5449a07ec95ead6c32f0606222a14e",
+      "title": "ロシアで拘束の新聞記者 妻の手記を国営メディアが報道(ABEMA TIMES)",
+      "description": "ロシア当局にスパイ容疑で拘束されている北海道新聞の今井裕紀記者の妻が公表した手記について、ロシアの国営メディアが報じました。【映像】ロシア文化への深い愛着記す 今井記者の手記を公開 ロシアのFSB＝連",
+      "source": "Yahoo Japan",
+      "published_at": "2026-11-28 06:03:16",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-10292715-abemav-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/986586bd3d0f190c59cc265b45e5af0f7beeed4f",
+      "title": "ロシア拘束記者は「脅迫の材料」 国営放送の元キャスター(共同通信)",
+      "description": "ウクライナ侵攻後にロシアの国営放送を辞し、フランスで事実上の亡命生活を送る元キャスターのジャンナ・アガラコワさん（60）が28日までに共同通信の単独インタビューに応じた。ロシアで拘束された北海道新聞の",
+      "source": "Yahoo Japan",
+      "published_at": "2026-11-28 06:05:57",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00000066-kyodonews-000-2-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/bf226a5b6bcd91c0349e53d2bd68ba9cfd122de3",
+      "title": "この国では「白い車」しか許されない──国家が「色」を統制するトルクメニスタンの実情(Forbes JAPAN)",
+      "description": "トヨタの新型SUVを購入しようとディーラーへ行ってみたら、車体のカラーバリエーションにはたった1色しか掲載されていなかった──こんな状況を思い浮かべてみてほしい。これが、イランとアフガニスタンの北側に",
+      "source": "Yahoo Japan",
+      "published_at": "2026-11-28 08:00:00",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00108982-forbes-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/e811fb9a528438a54e3b56e536bd6d5961886281",
+      "title": "米が貨物船攻撃 イラン港湾封鎖の突破を阻止(ABEMA TIMES)",
+      "description": "アメリカ軍は、イランの港湾への封鎖措置を突破しようとした貨物船を攻撃して、航行不能にしたと発表しました。【映像】米軍 封鎖突破を図った貨物船を攻撃（実際の様子） アメリカ中央軍は27日、オマーン湾でア",
+      "source": "Yahoo Japan",
+      "published_at": "2026-11-28 08:06:16",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-10292721-abemav-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/eddfb3afa9c92d9ad41aa9f2975c66dc36d2848d",
+      "title": "中国、揚陸艦で戦車初輸送 カンボジアのリアム基地(共同通信)",
+      "description": "【北京共同】中国国営中央テレビは、主力戦車を積んだ中国軍の揚陸艦「崑崙山」がカンボジア南西部のリアム海軍基地に到着し、戦車が陸揚げされたと28日までに伝えた。カンボジアでの両国の合同軍事演習に参加する",
+      "source": "Yahoo Japan",
+      "published_at": "2026-11-28 08:09:57",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/ef11e5a2c83b875b6d9b30f7693aeb13088704cb",
+      "title": "統一地方選投票日 午前中の選挙法違反は65件 最多は携帯電話などの持ち込み／台湾(中央社フォーカス台湾)",
+      "description": "（台北中央社）28日投開票の統一地方選で、内政部（内務省）警政署の同日正午時点での統計によると、全国の警察機関が受理した公職人員選挙罷免法違反は65件に上った。最多は、投票所への携帯電話や撮影機材の持",
+      "source": "Yahoo Japan",
+      "published_at": "2026-11-28 06:55:54",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00000003-ftaiwan-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/fed9aa9873c1050cf5eda9117af966cb618505e3",
+      "title": "台湾 統一地方選 きょう投開票 台北市長選は接戦(ABEMA TIMES)",
+      "description": "台湾で総統選挙の前哨戦とされる統一地方選の投票が始まりました。焦点の台北市長選は接戦になっています。【映像】台湾の統一地方選の様子 今回の選挙では、台湾の22の自治体トップらが選ばれます。 政治・経済",
+      "source": "Yahoo Japan",
+      "published_at": "2026-11-28 06:15:32",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-10292717-abema-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/131ac03c119b42fe90607598dbe21d34",
+      "title": "ロシア拘束の今井記者 脅迫の材料か",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-11-28 07:30:38",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/372fa36c59a8548b238908523aba40e8",
+      "title": "台湾統一地方選 台北市長選は接戦",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-11-28 05:45:19",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/9f789693c346058a58b882fb0be7bada",
+      "title": "読書はかっこいい 韓国の若者に流行",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-11-28 07:30:00",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/a75552d1ffbe4969a1088b72a08a2b8d",
+      "title": "米軍 イラン港湾封鎖を破った船攻撃",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-11-28 06:12:13",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/d41d79d7c572be8d8d5b29c00e0ccd68",
+      "title": "北朝鮮 12月下旬に党重要会議を開催",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-11-28 06:24:02",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.cnn.co.jp/fringe/35255541.html",
+      "title": "「有害物質の不名誉の殿堂」、米小売り16社が最低評価 プラスチック化学物質などの削減不十分",
+      "description": "間もなく本格化する年末商戦を前に発表された2026年版「有害物質の不名誉の殿堂（Toxic Hall of Shame）」では、販売する商品の有害化学物質やプラスチックの削減を優先していないとして、小売り大手16社に最低評価の「F」が付与された。 最近の研究で、食品包装や衣類、玩具、その他の一般的な家庭用品、パーソナルケア用品の製造に使われるプラスチック関連化学物質のうち、調査対象の約93％が人の健康に重大なリスクをもた...",
+      "source": "Cnn",
+      "published_at": "2026-11-28 07:27:00",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://www.cnn.co.jp/storage/2026/11/28/e699c2a4a4dc04ca2c24aa8df1b6003d/toxic-products-v4.jpg",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGM2055W0Q6A121C2000000/",
+      "title": "台湾地方選、頼政権に中間評価 台北・新北市長選で与野党接戦",
+      "description": "【台北=羽田野主】台湾で28日、4年に1度の統一地方選が実施された。同日中にも大勢が判明する。同選挙は2028年1月の次期総統選の前哨戦とみられている。与党・民主進歩党（民進党）の頼清徳（ライ・チンドォー）政権の中間評価となる。台北、新北、桃園、台中、台南、高雄の6直轄市長と16県市長の計22の県市長ポストの行方が注目される。現在は野党・国民党が台北、新北など4直轄市を含む15県市を押さえる。",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-11-28 08:00:00",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3913809020112026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=fed22062b6504eb9e17ea775c05a7bcd",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGM206QU0Q6A121C2000000/",
+      "title": "台湾与野党、次期総統選にらむ 再選狙う頼氏は「反中頼み」から転換",
+      "description": "【台北=羽田野主】世論調査などによると、台湾の与党・民主進歩党（民進党）は統一地方選で2022年の前回選挙から首長ポストを増やす勢いだ。政権を率いる頼清徳（ライ・チンドォー）氏の求心力が強まり、2028年1月の総統選での再選へ追い風となり得る。頼氏は24年1月の総統選で勝利したものの、同時に実施した立法委員（国会議員）選では民進党が過半数を失った。立法院では国民党と台湾民衆党が合わせて多数を占",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-11-28 08:00:00",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3949685028112026000000-1.jpg?ixlib=js-3.8.0&w=696&h=435&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=2f55f74c45768b345854aebce8850a0e",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGM207F80Q6A121C2000000/",
+      "title": "台北市長選で次世代リーダー候補が対決 蔣介石ひ孫vs中国専門家",
+      "description": "【台北=羽田野主】台湾統一地方選の最大の焦点が台北市長選だ。再選を目指す野党・国民党の蔣万安氏（47）に、与党・民主進歩党（民進党）の沈伯洋・立法委員（国会議員、44）が挑み、接戦を繰り広げる。ともに両党の次世代を担う政治家として注目される。蔣氏は蔣介石のひ孫で、国民党の将来の総統候補の一人と目される。台北市長は陳水扁、馬英九両氏が総統への足掛かりとした。蔣氏にとって今回の選挙は自身の政治的な",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-11-28 06:54:53",
+      "first_seen": "2026-11-28T20:20:10.301269+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3948445027112026000000-1.jpg?ixlib=js-3.8.0&w=696&h=513&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=935f75dcdd48fe8267633878de124f81",
       "watch_point": null
     }
   ],
