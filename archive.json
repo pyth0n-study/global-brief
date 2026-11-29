@@ -12641,7 +12641,12 @@
       "published_at": "2026-11-28 15:25:25",
       "first_seen": "2026-11-29T07:42:19.658486+00:00",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
-      "watch_point": null
+      "watch_point": {
+        "text": "金氏が中国の複数の都市を訪問する方向で検討が進んでいる。",
+        "evidence": "金氏が中国の複数の都市を訪問する方向で検討が進んでいる。",
+        "generated_at": "2026-11-29T20:41:55.631059+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://news.yahoo.co.jp/articles/6eada1e71a2e7d0638c6282228cf7dd8614f6b47",
@@ -13624,21 +13629,21 @@
         "owner": "46307943938-1",
         "fingerprint": "eb21940c0fcfb7540f6c3f3a5af738a1ebdbaf2253e57ef78ef5a140f47df8ab",
         "url": "https://news.yahoo.co.jp/articles/38a827f59409a99e10af0d9be1f62beb0e55b9ca",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-11-30",
         "owner": "46307943938-1",
         "fingerprint": "d76cecd4478388371c19cdc9d41ca50c3b35a9496a58f25a6c3595a2aa84135b",
         "url": "https://news.yahoo.co.jp/articles/32fb28aad6c60390ba6626fe49ee5836fbd49d89",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-11-30",
         "owner": "46307943938-1",
         "fingerprint": "72ba8322414e4a307314b5e5a8d732f08e67b54a620e96aca16343d9056bb86a",
         "url": "https://news.yahoo.co.jp/articles/5b57caed8496a4d0097c4b895e9df00e25160de7",
-        "status": "reserved"
+        "status": "accepted"
       }
     ]
   },
