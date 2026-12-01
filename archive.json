@@ -13296,7 +13296,12 @@
       "published_at": "2026-11-30 13:31:55",
       "first_seen": "2026-12-01T02:37:26.684564+00:00",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
-      "watch_point": null
+      "watch_point": {
+        "text": "北朝鮮の金正恩総書記の訪中について、中国外務省の報道官は「国賓としての訪問」だと強調したうえで、首脳会談で「双方が関心を寄せる問題について意見交換する予定だ」と説明しました。",
+        "evidence": "北朝鮮の金正恩総書記の訪中について、中国外務省の報道官は「国賓としての訪問」だと強調したうえで、首脳会談で「双方が関心を寄せる問題について意見交換する予定だ」と説明しました。",
+        "generated_at": "2026-12-01T02:37:31.881024+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://news.yahoo.co.jp/articles/f6dafe31c09bd95c940b41ceb22cbe8cd0d34075",
@@ -14050,21 +14055,21 @@
         "owner": "46562439801-1",
         "fingerprint": "118bef389f96bcd56ec748cd8068f41e953afa1c854a13dea9f7ff284ca80a75",
         "url": "https://news.yahoo.co.jp/articles/f08d9bf58b5638f864990974e03a03c566906f93",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-01",
         "owner": "46562439801-1",
         "fingerprint": "0577926034700ba8f56aa91cb189a93181d306de77b002d65d89e8c247cd42e8",
         "url": "https://www.nikkei.com/article/DGXZQOGM230PY0T21C26A1000000/",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-01",
         "owner": "46562439801-1",
         "fingerprint": "82f5e5fb6003a3e1c23cb0ca947fec57e41ebce39f8f799954f0570a7ea64127",
         "url": "https://news.yahoo.co.jp/articles/002e7a9182844e2621cc483aa691a2c264129fd8",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
