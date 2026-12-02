@@ -11946,7 +11946,12 @@
       "published_at": "2026-11-26 18:15:14",
       "first_seen": "2026-11-27T08:48:31.773448+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3940919026112026000000-1.jpg?ixlib=js-3.8.0&w=696&h=463&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=abc4a81ca0fe0a6a4f62e578adc928d7",
-      "watch_point": null
+      "watch_point": {
+        "text": "会合では次回12月に向けて利上げの選択肢を残しつつ、物価安定への決意を示すことが重要だとの認識を共有していた。",
+        "evidence": "会合では次回12月に向けて利上げの選択肢を残しつつ、物価安定への決意を示すことが重要だとの認識を共有していた。",
+        "generated_at": "2026-12-02T10:59:37.100101+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.nikkei.com/article/DGXZQOGR26CLM0W6A121C2000000/",
@@ -14276,21 +14281,21 @@
         "owner": "46866660321-1",
         "fingerprint": "ea0ee781ef58f2c38452b3187c1e226bfb4397ee99a2afdf6c85ba8592ed1443",
         "url": "https://www.cnn.co.jp/world/35255559.html",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-02",
         "owner": "46866660321-1",
         "fingerprint": "f159ee416639849c93b0fceb38429383c34adf821aa724ea295c420d24743cdf",
         "url": "https://www.nikkei.com/article/DGXZQOGR26CLM0W6A121C2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-02",
         "owner": "46866660321-1",
         "fingerprint": "285cc1410560892c3cf87789ed6cf5017baf5b9c8b8122a43d29df7b3ca250a3",
         "url": "https://www.nikkei.com/article/DGXZQOGR26AP10W6A121C2000000/",
-        "status": "reserved"
+        "status": "accepted"
       }
     ]
   },
