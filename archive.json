@@ -14270,6 +14270,27 @@
         "fingerprint": "82f5e5fb6003a3e1c23cb0ca947fec57e41ebce39f8f799954f0570a7ea64127",
         "url": "https://news.yahoo.co.jp/articles/002e7a9182844e2621cc483aa691a2c264129fd8",
         "status": "insufficient"
+      },
+      {
+        "day": "2026-12-02",
+        "owner": "46866660321-1",
+        "fingerprint": "ea0ee781ef58f2c38452b3187c1e226bfb4397ee99a2afdf6c85ba8592ed1443",
+        "url": "https://www.cnn.co.jp/world/35255559.html",
+        "status": "reserved"
+      },
+      {
+        "day": "2026-12-02",
+        "owner": "46866660321-1",
+        "fingerprint": "f159ee416639849c93b0fceb38429383c34adf821aa724ea295c420d24743cdf",
+        "url": "https://www.nikkei.com/article/DGXZQOGR26CLM0W6A121C2000000/",
+        "status": "reserved"
+      },
+      {
+        "day": "2026-12-02",
+        "owner": "46866660321-1",
+        "fingerprint": "285cc1410560892c3cf87789ed6cf5017baf5b9c8b8122a43d29df7b3ca250a3",
+        "url": "https://www.nikkei.com/article/DGXZQOGR26AP10W6A121C2000000/",
+        "status": "reserved"
       }
     ]
   },
