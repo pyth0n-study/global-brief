@@ -13726,7 +13726,12 @@
       "published_at": "2026-12-03 02:45:00",
       "first_seen": "2026-12-03T15:08:25.314235+00:00",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261203-00080062-chosun-000-10-view.jpg?exp=10800",
-      "watch_point": null
+      "watch_point": {
+        "text": "政府は、首都圏広域急行鉄道（GTX）のD・E・F路線を新設するなど、今後10年間で103兆6000億ウォン（約12兆6100億円）規模の新規鉄道事業を推進する。",
+        "evidence": "政府は、首都圏広域急行鉄道（GTX）のD・E・F路線を新設するなど、今後10年間で103兆6000億ウォン（約12兆6100億円）規模の新規鉄道事業を推進する。",
+        "generated_at": "2026-12-03T15:08:48.422428+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://news.yahoo.co.jp/articles/c3d16317a88dd9cf3c4e42b887768267e0f6c7e4",
@@ -13796,7 +13801,12 @@
       "published_at": "2026-12-03 03:06:00",
       "first_seen": "2026-12-03T15:08:25.314235+00:00",
       "image": "https://www.cnn.co.jp/storage/2026/12/03/a44a3ca0fa7e674a0a5ec8cf1ee8ee78/gettyimages-2307277025.jpg",
-      "watch_point": null
+      "watch_point": {
+        "text": "戦争終結に向けた米国主導の交渉は成果を上げていないものの、米国の交渉担当者は進展があったと主張している。",
+        "evidence": "戦争終結に向けた米国主導の交渉は成果を上げていないものの、米国の交渉担当者は進展があったと主張している。",
+        "generated_at": "2026-12-03T15:08:46.409505+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     }
   ],
   "watch_trial": {
@@ -14502,21 +14512,21 @@
         "owner": "47134883972-1",
         "fingerprint": "18869a6f883456cde6fa0e37ceb10270970d257c55a0babdb34d1839071db8d6",
         "url": "https://www.cnn.co.jp/world/35255762.html",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-04",
         "owner": "47134883972-1",
         "fingerprint": "2b370bf7199c4a5297275a09d31991ab6d139a0ad72cf6e7e2c101f67539a38b",
         "url": "https://news.yahoo.co.jp/articles/c23fc57aaf162bf551cafeb59906ad2d719d67ee",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-04",
         "owner": "47134883972-1",
         "fingerprint": "6ea03158bdf3c1e50ce47c1051a2c4e3b8bfc135177992c2c8ecaf55d981a48d",
         "url": "https://www.nikkei.com/article/DGXZQOGN25CFM0V21C26A1000000/",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
