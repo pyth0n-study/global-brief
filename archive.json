@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T15:08:25.330200+00:00",
-  "count": 1363,
+  "updated_at": "2026-12-04T13:27:49.426693+00:00",
+  "count": 1383,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -13807,6 +13807,206 @@
         "generated_at": "2026-12-03T15:08:46.409505+00:00",
         "model": "gemini-3.5-flash-lite"
       }
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/0286b041285c9296b765ab9b624c541bd2eb615f",
+      "title": "「国連事務総長を乗せた飛行機が突如墜落」16人が死亡、パイロットのミスと判断されたが…「ダグ・ハマーショルドの死」に残った“奇妙な謎”（昭和36年・海外の事件）(文春オンライン)",
+      "description": "1961年9月、アフリカへ停戦交渉に向かっていた第2代国連事務総長ダグ・ハマーショルドの搭乗機が墜落し、乗客乗員16人が死亡した。公式調査では「パイロットの誤操作」と結論づけられたものの、資源利権を巡",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 01:12:16",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00094174-bunshun-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/0a3feb27574cb79af5a96617985c7b7b4cd37af9",
+      "title": "高市首相の初の「温泉外交」に挑む来年の韓日会談【特派員コラム】(ハンギョレ新聞)",
+      "description": "日本では来月、李在明（イ・ジェミョン）大統領と高市早苗首相による3回目のシャトル外交が準備されている。両首脳は今年1月に日本の奈良、5月には韓国の安東と、互いの故郷を一度ずつ訪問した。1年を経て、再び",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:44:39",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00057836-hankyoreh-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/0d1a3598c97cbdbc19d2626bfc91b71a7ee24133",
+      "title": "【情報まとめ】北朝鮮・金正恩総書記 初めての“国賓”訪中が終了 専用列車で帰国 北朝鮮最高指導者による中国への国賓訪問は1982年以来(テレビ朝日系（ANN）)",
+      "description": "「国賓」として初めて中国を訪問、習近平国家主席との首脳会談を行った北朝鮮の金正恩総書記が、4日未明に専用列車で帰国したと北朝鮮メディアが伝えました。北朝鮮の最高指導者による中国への国賓訪問は、金正恩総",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 01:15:34",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-90205877-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/1d49061a1ce09623a8d8764f4b319c05349683d3",
+      "title": "金正恩氏が帰国「国賓」訪中終了 「朝中関係の歴史的な歩み」と成果を強調(テレビ朝日系（ANN）)",
+      "description": "「国賓」として初めて中国を訪問していた北朝鮮の金正恩総書記が、4日未明に専用列車で帰国したと北朝鮮メディアが伝えました。 4日付けの労働新聞には3日、中国の天津駅を出発する際、手を差し出し満面の笑みを",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:40:49",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000015-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/2aff14afe457184c249fbf9a23127fbe44c6d246",
+      "title": "「不公平な扱い」不倫で米IT企業幹部を辞任した女性、エヌビディアのフアン氏復職を批判(産経新聞)",
+      "description": "世の中は女性の不倫には厳しいのに、男性の不倫には甘い－。自身の不倫騒動で辞任を余儀なくされた米企業の元女性幹部は2日、米CNNテレビの番組で、米半導体大手エヌビディアのジェンスン・フアン最高経営責任者",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:44:48",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000049-san-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/40daf5b906d8ad07081401bab797750695011875",
+      "title": "「習近平の“嫌がらせ”など怖くない」と言う人が知らない“脱中国”の大誤算(ダイヤモンド・オンライン)",
+      "description": "中国による経済的な圧力を機に、「脱中国」を進めるべきだとの声が上がっている。だが、日中関係が冷え込んだこの1年で、日本経済は実際に中国への依存を減らせたのか。最新の貿易統計に加え、身近な外食チェーンの",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:45:28",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00404291-diamond-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/4c91e72b06dcbba243e246e37004ebca0df25635",
+      "title": "【ヤフコメで話題】「エヌビディアの中国向け半導体輸出問題」「経営トップの責任と米中関係への影響」 - 半導体業界の透明性と安全保障が問われる(Yahoo!ニュース オリジナル THE PAGE)",
+      "description": "エヌビディアの中国向け半導体輸出問題について、Yahoo!ニュースのコメント欄で話題になっています。コメントでは、エヌビディア（米国の半導体大手）が中国への半導体密輸や迂回輸出を黙認していたのではない",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:31:27",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000015-wordleafai-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/60bb3d7040e7cbb49742ec8bf2275e73bb5d9cf9",
+      "title": "意図的な技術の不正流出を否定 ファンCEO上院銀行委員会で証言(AP通信)",
+      "description": "コロンビア特別区、12月4日 (AP) ー 最高経営責任者に復帰した米半導体大手エヌビディアのジェンスン・ファンCEOは3日、同社の人工知能（AI）チップが不正に密輸されている可能性を認めたものの、そ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 01:06:15",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00010000-aptsushinv-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/76ae8207949aac23bcf5dcec0f212808c2c16cc5",
+      "title": "タイのショッピングモールで20歳の大学生が銃乱射…妊娠2カ月の20代女性が死亡(中央日報日本語版)",
+      "description": "タイのショッピングモールで20歳の大学生が銃を乱射し、妊婦1人が死亡、子ども1人が負傷する事件が起きた。3日午後（現地時間）、タイのショッピングモールで、ガラスが割れるようなごう音が7回、立て続けに響",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:48:58",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000019-cnippou-000-1-view.png?fmt=jpeg&q=85&exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/7ef8f8475e0a13e1b34e26bdb2a47470df37d477",
+      "title": "金正恩氏、国賓訪中を終えて4日未明に帰国(中央日報日本語版)",
+      "description": "北朝鮮の金正恩（キム・ジョンウン）国務委員長が中国国賓訪問を終え、4日未明に専用列車で帰国した。労働党機関紙「労働新聞」は、金委員長が前日に専用列車で天津を出発し、同日未明に国境を通過したと伝えた。金",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:47:54",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000018-cnippou-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/81d22df9d826b8c8e843d4436fcbedabb9d52d75",
+      "title": "ロバート・F・ケネディ氏の孫娘、死因は脊髄損傷の合併症 立ち会い人のいない死亡のため調査継続(CNN.co.jp)",
+      "description": "（CNN） 米マサチューセッツ州ウェストウッドで9月に亡くなったカイル・ケネディさんの死因に関する情報が明らかになり、その生涯に改めて関心が寄せられている。カイルさんは名門ケネディ家の一員で、教育者や",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 01:12:00",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-35255825-cnn-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/8d4dbf7e146a4820b18743b3e335f9966eaf9b68",
+      "title": "韓国の「マンジャロ遠征隊」が対馬に殺到、日本郵便当局が対馬向け冷蔵宅配便の扱いを停止(中央日報日本語版)",
+      "description": "韓国より比較的安い日本で肥満治療薬を購入しようとする韓国人が利用していた、対馬の郵便局の冷蔵宅配サービスが停止された。【写真】対馬でマンジャロを受け取ろうと列を作る人々郵便局の宅配便を運営する日本郵便",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:45:35",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000017-cnippou-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/a0e6a14293f7d977045e130d80d0cc42264975d0",
+      "title": "韓国のマンジャロ購入者、日本の「寿司ジャロ」が難しくなると中国の「麻辣ジャロ」に注目…韓国の価格の22％(中央日報日本語版)",
+      "description": "肥満治療薬「マンジャロ」を安く購入するために日本へ渡っていた韓国の消費者が、最近では中国で購入する方法も調べていることが分かった。日本への遠征購入が難しくなっているという体験談が出るなか、「寿司ジャロ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 01:00:21",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000021-cnippou-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/c19c82c381a50c8bc800485d73d8b9f04d52c016",
+      "title": "韓米 核協議グループの7回目会合開催へ＝北朝鮮の核抑止など議論(聯合ニュース)",
+      "description": "【ソウル聯合ニュース】韓国と米国は7～8日、米ワシントンで拡大抑止について話し合う核協議グループ（NCG）の7回目の会合を開く。韓国国防部が4日、発表した。 会合には韓国からキム・ホンチョル国防政策室",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:57:41",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00543900-yonh-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/cd65268af2d632e76065bc55aeaedb8ee768bf90",
+      "title": "マカオ、2026年1〜10月の対外商品貿易統計発表…輸出入額とも前年比約2割増に(マカオ新聞)",
+      "description": "マカオ政府統計・センサス局は11月27日、今年（2026年）10月までのデータを反映した最新の対外商品貿易統計を発表。 今年10月の商品輸出総額は前年同月から11.0%増の14.4億パタカ（日本円換算",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:50:00",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00015010-macau-000-2-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/d0afc38cbdf5ce585141313826a5b5cd88341628",
+      "title": "【#佐藤優のシン世界地図探索189】連載初の書籍化『大国のリアリズムと日本の決断』が12/4に発売!!(週プレNEWS)",
+      "description": "ウクライナ戦争勃発から世界の構図は激変し、真新しい『シン世界地図』が日々、作り変えられている。この連載ではその世界地図を、作家で元外務省主任分析官、同志社大学客員教授の佐藤優氏が、オシント(OSINT",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:43:55",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-01337610-playboyz-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/d48fe0326319aaa0b4c8936c52cb632606d3e772",
+      "title": "「ジョン・ウェイン空港」名称変更 差別的な発言を問題視で トランプ氏は「反対」(テレビ朝日系（ANN）)",
+      "description": "トランプ氏は、名前の変更が気に入らなかったようです。（「グッド！モーニング」2026年12月4日放送分より）トランプ大統領のSNSから「空港から偉大なジョン・ウェインの名前を外すという不公平な決定が下",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:51:44",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000019-ann-000-1-thumb.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/f7adfdfeeea1574ddb7b9bc7adcc08cd7133688a",
+      "title": "「サイクル選手は帰れ」…スペインの自転車コースで画びょうばらまき事件(中央日報日本語版)",
+      "description": "冬になると世界各国の自転車競技選手が押し寄せるスペイン東部アリカンテ県コスタ・ブランカの山岳道路で、画びょうが見つかった。昨冬に続き2度目だ。サイクリングニュースなどの海外メディアは、自転車で訪れる観",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-04 00:42:00",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000015-cnippou-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/91a053c62a8637e9b151b8cb9ded5447",
+      "title": "独 ウに防空ミサイルを緊急供与へ",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-04 00:37:14",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.cnn.co.jp/usa/35255825.html",
+      "title": "ロバート・F・ケネディ氏の孫娘、死因は脊髄損傷の合併症 立ち会い人のいない死亡のため調査継続",
+      "description": "米マサチューセッツ州ウェストウッドで9月に亡くなったカイル・ケネディさんの死因に関する情報が明らかになり、その生涯に改めて関心が寄せられている。カイルさんは名門ケネディ家の一員で、教育者や社会活動家として活躍した。 カイルさんは、ロバート・F・ケネディ元米司法長官と人権活動家エセル・ケネディさんの孫娘に当たる。訃報（ふほう）によると、人生の大半を過ごしたマサチューセッツ州の自宅で安らかに息を引き...",
+      "source": "Cnn",
+      "published_at": "2026-12-04 01:12:00",
+      "first_seen": "2026-12-04T13:27:49.410859+00:00",
+      "image": "https://www.cnn.co.jp/storage/2026/12/04/751bceca57a9dc127ddbbc4f7b8821be/gettyimages-1072307544.jpg",
+      "watch_point": null
     }
   ],
   "watch_trial": {
@@ -14739,17 +14939,6 @@
           "role": null
         }
       },
-      "Q1065": {
-        "qid": "Q1065",
-        "label": "国際連合",
-        "description": "政府間組織",
-        "fetched_at": "2026-11-24T10:06:11.556921+00:00",
-        "english_label": "United Nations",
-        "revision": 2573770424,
-        "fetched_day": "2026-11-24",
-        "source": "Wikidata",
-        "url": "https://www.wikidata.org/w/index.php?title=Q1065&oldid=2573770424"
-      },
       "Q52389": {
         "qid": "Q52389",
         "label": "関税",
@@ -14815,6 +15004,17 @@
         "fetched_day": "2026-12-01",
         "source": "Wikidata",
         "url": "https://www.wikidata.org/w/index.php?title=Q12638&oldid=2568003860"
+      },
+      "Q1065": {
+        "qid": "Q1065",
+        "label": "国際連合",
+        "description": "政府間組織",
+        "fetched_at": "2026-12-04T13:27:49.434495+00:00",
+        "english_label": "United Nations",
+        "revision": 2577351222,
+        "fetched_day": "2026-12-04",
+        "source": "Wikidata",
+        "url": "https://www.wikidata.org/w/index.php?title=Q1065&oldid=2577351222"
       }
     },
     "lookups": {
