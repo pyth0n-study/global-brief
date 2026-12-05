@@ -15154,21 +15154,21 @@
         "owner": "47566905162-1",
         "fingerprint": "635362b938e2743daa763675233b034f379c1b83c027b1ea5d68aa50a374fe26",
         "url": "https://news.yahoo.co.jp/articles/c519f9c8d8959da11481fbded5db4173eae97756",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-06",
         "owner": "47566905162-1",
         "fingerprint": "36801f2271966429d17e9b872dffdd8c81fc0fa86ab3786e6fbb86a8b997b15c",
         "url": "https://news.yahoo.co.jp/articles/428ee943b4afd451af4af09290d22a01f37f3e46",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-06",
         "owner": "47566905162-1",
         "fingerprint": "0cef5c75370ec4c885f84260e7f3aa0586269db92001bf49a3790333894e537b",
         "url": "https://news.yahoo.co.jp/articles/0286b041285c9296b765ab9b624c541bd2eb615f",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
