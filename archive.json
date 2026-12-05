@@ -14933,21 +14933,21 @@
         "owner": "47497119167-1",
         "fingerprint": "7cf6341e76c3e54ae2ed7049ec63318d90caba9da886cb4146d506e5dea65b14",
         "url": "https://news.yahoo.co.jp/articles/ff1a3c275b8bd309e4f760ce3c71031a705308b5",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-05",
         "owner": "47497119167-1",
         "fingerprint": "a6ea7de8317762ed8c86aefdc9f3576f58ed42c8884065b0dc027413fab79c2f",
         "url": "https://www.nikkei.com/article/DGXZQOGR269BR0W6A021C2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-05",
         "owner": "47497119167-1",
         "fingerprint": "2fe25237401decd2c44c6732bf8a9a27182fd75e153c3756ade4d309f76a5e2c",
         "url": "https://news.yahoo.co.jp/articles/3ef0f055af9637f2151a2505107fd77c838fcc2f",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
