@@ -14746,7 +14746,12 @@
       "published_at": "2026-12-06 07:36:17",
       "first_seen": "2026-12-06T20:43:21.163414+00:00",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10295066-abemav-000-1-view.jpg?exp=10800",
-      "watch_point": null
+      "watch_point": {
+        "text": "イスラエルで総選挙後の新政権樹立に向けて、元軍参謀総長のアイゼンコット氏が野党の党首らと最後の交渉を進める中、抗議の声もあがっています。",
+        "evidence": "イスラエルで総選挙後の新政権樹立に向けて、元軍参謀総長のアイゼンコット氏が野党の党首らと最後の交渉を進める中、抗議の声もあがっています。",
+        "generated_at": "2026-12-06T20:43:26.599104+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/8132677694f5550b11cec4a96cc02e79",
@@ -15575,21 +15580,21 @@
         "owner": "47699361018-1",
         "fingerprint": "c4753a6fc78c8406aa50499e96bd28a2ee59b91a7ff78bf900afc81d321e70d1",
         "url": "https://news.yahoo.co.jp/articles/e05d65b670cb46917d9867799a6229bce234f388",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-07",
         "owner": "47699361018-1",
         "fingerprint": "335d8747e9ae2943c7eb81e3a86d19d0f580ab978e25d472e143ca422b7bd5f6",
         "url": "https://news.yahoo.co.jp/articles/4f71fb98d90a095cf7d29dc42e83bbfbd3b5ec2e",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-07",
         "owner": "47699361018-1",
         "fingerprint": "36beb68d39efeb139525675edf7bbab01058b02ef36cf8c501cb57a006682948",
         "url": "https://news.yahoo.co.jp/articles/a17ad79fc495912f50bf9d093c54c35cbf5ba47e",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
