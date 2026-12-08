@@ -16001,21 +16001,22 @@
         "owner": "47969801330-1",
         "fingerprint": "548bfd67a69df6cc6efc9ea77e15cf371e0514a4d97b4356b33a7d5181bc8e12",
         "url": "https://news.yahoo.co.jp/articles/c4cbf1a1f5b601ac8127faaca8f7282b50cba0e7",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-08",
         "owner": "47969801330-1",
         "fingerprint": "edf65cb1a28a52ff39acb78a6d4548d8085d192c63495e48c6c3b465baf83146",
         "url": "https://news.yahoo.co.jp/articles/c4b8de07e27b8668ff7e544e6b9f4c8e666e1807",
-        "status": "reserved"
+        "status": "failed",
+        "http_status": 503
       },
       {
         "day": "2026-12-08",
         "owner": "47969801330-1",
         "fingerprint": "5eda0a99f8c09077f3624cc855ab8a6914e4a4dec8ed896e6a0aab6d6b1c163f",
         "url": "https://news.yahoo.co.jp/articles/a079499893d0884e810a9956b3ba57996ae71cab",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
