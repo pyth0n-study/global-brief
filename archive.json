@@ -16011,7 +16011,12 @@
       "published_at": "2026-12-10 17:18:48",
       "first_seen": "2026-12-11T05:58:52.282106+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4014405010122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=1b0bc886ad8f5fe91736667fa20f3c44",
-      "watch_point": null
+      "watch_point": {
+        "text": "14〜15日に米南部フロリダ州で開く20カ国・地域（G20）首脳会議に合わせ、今年4回目となる米中首脳会談を開く予定だ。",
+        "evidence": "14〜15日に米南部フロリダ州で開く20カ国・地域（G20）首脳会議に合わせ、今年4回目となる米中首脳会談を開く予定だ。",
+        "generated_at": "2026-12-11T05:58:58.082836+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.nikkei.com/article/DGXZQOGR10CC40Q6A211C2000000/",
@@ -16875,21 +16880,21 @@
         "owner": "48724691047-1",
         "fingerprint": "0c2b708498c5def9e0f1f7ccdc254c122072458791d9072ea72d77b5df954339",
         "url": "https://www.nikkei.com/article/DGXZQOGN10CTB0Q6A211C2000000/",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-11",
         "owner": "48724691047-1",
         "fingerprint": "062ba221c7eb84b857e9e88c6e7ab56cd7fe87969bfeff7a5e395edccf3e8b2f",
         "url": "https://news.yahoo.co.jp/articles/5a893c440d8a641d729bbe72aef5139033cc21eb",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-11",
         "owner": "48724691047-1",
         "fingerprint": "ccc2bc7cb5f1294ff4b9781baa4984bea5c86e9b51eb061431263420979fef12",
         "url": "https://news.yahoo.co.jp/articles/4b7119602f29f619c192440a30e7d62d873a46ae",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
