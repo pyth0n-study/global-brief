@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T03:21:00.683151+00:00",
-  "count": 1563,
+  "updated_at": "2026-12-11T05:58:52.296252+00:00",
+  "count": 1583,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -15822,6 +15822,206 @@
         "generated_at": "2026-12-10T03:21:07.411050+00:00",
         "model": "gemini-3.5-flash-lite"
       }
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/110d41d92c560569610dee81f41e8bd6db733312",
+      "title": "米11月の消費者物価指数 前年同月比3.7％上昇 食品など除く指数2.9％上昇(テレビ朝日系（ANN）)",
+      "description": "アメリカの11月の消費者物価指数は、前の年の同じ月に比べて3.7％上昇しました。 アメリカ労働省が10日に発表した11月の消費者物価指数は、前の年の同じ月に比べて3.7％上昇し、事前の市場予想と同じで",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-10 14:59:12",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000101-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/2034a8ed1cd5fad312c66b7f93199faeb78b1b57",
+      "title": "「命かけてもいい」母が解放訴え…北海道新聞記者 ロシアが3カ月勾留延長(テレビ朝日系（ANN）)",
+      "description": "ロシアで拘束されている北海道新聞の今井裕紀記者（34）が法廷で「妻と娘にパパは元気だと伝えてほしい」と呼びかけました。9日、今井記者が出廷した地区裁判所で、勾留の3カ月延長が決まりました。拘置所で、モ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-10 14:42:16",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-90206367-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/26c56d593b4c5dcf88f57e72f7cb1652bb5065f2",
+      "title": "プーチン氏 JTなど経営権を“接収”の外国企業「利益をウクライナに流している」(テレビ朝日系（ANN）)",
+      "description": "ロシアのプーチン大統領がJT（日本たばこ産業）など経営権を移管された外国企業について、「ロシアから搾取し利益をウクライナに流していた」などと主張しました。 プーチン大統領は10日、記者会見でJTのロシ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-10 17:05:52",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000004-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/57dd0657276bb02ca5cc822b081d54c52ed1d552",
+      "title": "拘束された日本人記者への言及は…プーチン大統領が年末会見(テレビ朝日系（ANN）)",
+      "description": "ロシアで年末恒例のプーチン大統領の記者会見が行われました。注目された、日本人記者への言及はあったのでしょうか。【画像】拘束された日本人記者への言及は…プーチン大統領が年末会見",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-10 16:00:37",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-90206373-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/5a893c440d8a641d729bbe72aef5139033cc21eb",
+      "title": "イスラエル新政権イラン政策も転換 ネタニヤフ氏強硬路線から他国との関係改善へ(テレビ朝日系（ANN）)",
+      "description": "イスラエルで新政権樹立を目指す元軍参謀総長のアイゼンコット氏は、国際社会から孤立を深めたネタニヤフ政権の政策から脱却するとしています。 アイゼンコット氏は連立合意の中で、イランによる核開発を阻止するこ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-10 15:33:04",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000000-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/5c7d19a9f921660765c3231aef3f7b0ec186022b",
+      "title": "ピレイ氏、米中ロ首脳のICCけん制に反発(共同通信)",
+      "description": "【オスロ共同】ピレイ元国連人権高等弁務官は演説で、米中ロの首脳が先月の会談で国際刑事裁判所（ICC）をけん制したことに反発した。国家元首であっても戦争犯罪などの責任から免れることはできないと指摘した。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-10 14:01:56",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/6ac9b41f70f4bb684e9e35ca9a741742b5e28a8f",
+      "title": "米のICC制裁「恥ずべきこと」 ノーベル平和賞授賞式でピレイ氏が大国の圧力に警鐘(テレビ朝日系（ANN）)",
+      "description": "ノーベル平和賞を受賞したナビ・ピレイ氏は10日の授賞式で、アメリカ政府がICC（国際刑事裁判所）に制裁を科したことについて「恥ずべきものだ」と強く批判しました。 今年のノーベル平和賞は、元国連人権高等",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-10 15:35:21",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000002-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/92736f11121ef254cff902ea82d8523c68166620",
+      "title": "イスラエル国会、新政権信任問う本会議開催(共同通信)",
+      "description": "【エルサレム共同】イスラエル国会は10日、中道政党ヤシャルのアイゼンコット党首が率いる新連立政権の信任投票を行う本会議を開いた。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-10 15:34:49",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/aea9d961c58ad5d37914b12ccf9ad21bd5558d74",
+      "title": "今日の歴史（12月11日）(聯合ニュース)",
+      "description": "1952年：国際民間航空機関（ICAO）に加盟1968年：ソウル・光化門が41年ぶりに復元1969年：江陵発ソウル行き大韓航空機が北朝鮮工作員によりハイジャックされ北朝鮮に着陸 ※後に乗客乗員50人の",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-10 15:00:00",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/d92a719b613650a0ecd2d97b9118defda1b6cb51",
+      "title": "2027年の世界は「観測史上最も暑い」英気象庁予測 温暖化と最強エルニーニョの影響(テレビ朝日系（ANN）)",
+      "description": "地球温暖化に加えてエルニーニョ現象の影響で来年の世界の平均気温が観測史上、最も高くなるという予測が発表されました。 イギリス気象庁は10日、2027年の世界の平均気温が産業革命前の平均を約1.7℃上回",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-10 17:04:53",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00000003-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/18c6ca153b4c4f8dcc71c6b4949b6e1a",
+      "title": "イスラエル国会 新政権の信任投票へ",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-10 17:06:47",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/6f0f5a5070fa289af61b0e0dcce4380c",
+      "title": "硤合憲三氏にノーベル化学賞を授与",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-10 15:40:57",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/f069cb702a2f4562686a2872b7d87d44",
+      "title": "プーチン氏 JTの一時管理解除に条件",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-10 17:08:52",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOCB100QD0Q6A211C2000000/",
+      "title": "[FT]米中、AIで協力できるか 「人類の存続」は共通利益",
+      "description": "人工知能（AI）に関する警告は頻度を増し、切迫の度を強めている。米国家安全保障局（NSA）は2日、AIの進歩が銀行や政府のインフラの安全を守る暗号システムを脅かしていると警告した。英国のバーナム首相も「重大な臨界点」に近づきつつあると警告した。英雇用・年金省が11月下旬にAIを駆使した大規模なサイバー攻撃を受けたことを踏まえたものだ。バーナム氏は、AIを制御するための国際的なガードレール（安",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-10 17:00:00",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4008684010122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=391&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=e41b722e47190e5a6109ff7e59ea0ff1",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOCB27BB20X21C26A1000000/",
+      "title": "中国レアアース規制 首脳合意でも動かず",
+      "description": "中国政府は米国と合意したレアアース（希土類）・磁石の輸出規制の停止期限を2027年1月まで延長するとこのほど発表した。しかし米国などの企業は依然、必要なものを必要な時に確保できずにいる。背景にあるのは米中の解釈の違いだ。中国は民生用途に限って輸出を認め、軍事利用の可能性があるものは規制すべきだと考える。米国は中国側の措置をレアアース供給の正常化に向けた約束と捉えている。中国の輸出許可制度も問",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-10 17:00:00",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGN0504G0V01C26A2000000/",
+      "title": "米当局、「バーゼル3」の米国版規則を最終決定 金融危機以来の緩和",
+      "description": "【ニューヨーク=秋田咲】米連邦準備理事会（FRB）などの米金融規制当局は10日、国際金融規制「バーゼル3」を米国内で導入するための規則を賛成多数で決定した。金融危機後に強めてきた銀行規制を緩和する。 銀行の融資拡大などにつながるとの期待がある一方、金融システムの安定性が損なわれかねないとの懸念も残る。FRBと米連邦預金保険公社（FDIC）、米通貨監督庁（OCC）が3月に米銀の自己資本規制を見",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-10 16:56:16",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4008771010122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=065ddadb39a77b17d62c3c2368da4b81",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGN0805S0Y6A201C2000000/",
+      "title": "米消費者物価、11月3.7%上昇 ホテルなどサービスにインフレ圧力",
+      "description": "【ワシントン=川手伊織】米労働省が10日発表した11月の消費者物価指数（CPI）は前年同月比3.7%上昇した。直近で1年前と比較できる9月と同じ伸びだった。ガソリン高は落ち着いてきたものの、サービス分野のインフレ圧力は根強い。市場予想は3.7%だった。2025年秋の政府閉鎖のため同年10月分のデータがなく、労働省は26年10月分の前年同月比変化率を公表できなかった。クリーブランド連銀が試算値と",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-10 14:00:53",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4001233009122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=79209e89bcc59fe3cb91e1820eb341a0",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGN1006E0Q6A211C2000000/",
+      "title": "米国の失業保険申請、4週平均で19.1万件 57年ぶり低水準",
+      "description": "【ワシントン=野一色遥花】米労働省が10日発表した失業保険統計（季節調整済み）によると、企業による解雇の基調を示す新規失業保険申請件数の4週間移動平均は前の週の改定値から2250件減り、19万1750件となった。1969年6月以来、57年6カ月ぶりの低水準となった。申請件数は6月に23万件に達した後、減少傾向にある。米連邦準備理事会（FRB）のウォーシュ議長は9日、米連邦公開市場委員会（FO",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-10 16:44:57",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4007763010122026000000-2.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=4cc2b4713f708650a2a19f3bf653fabc",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGN10CTB0Q6A211C2000000/",
+      "title": "トランプ氏、来年1月期限の米中貿易休戦「延長する」 延長幅は触れず",
+      "description": "【ワシントン=川手伊織】トランプ米大統領は10日、2027年1月に期限を迎える中国との貿易休戦を「延長する」と語った。ホワイトハウスで記者団に延長するか問われて答えた。米中間で意見の隔たりがある延長幅など詳細には触れなかった。14〜15日に米南部フロリダ州で開く20カ国・地域（G20）首脳会議に合わせ、今年4回目となる米中首脳会談を開く予定だ。閣僚級協議も含めて具体的な内容を詰めていくとみられ",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-10 17:18:48",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4014405010122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=1b0bc886ad8f5fe91736667fa20f3c44",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR10CC40Q6A211C2000000/",
+      "title": "2027年、世界は「観測史上最も暑い年」に 英気象庁が予測",
+      "description": "【ロンドン=千葉大史】英気象庁は10日、2027年の世界の平均気温の最新予測を発表した。観測史上最も暑い年になるのは「ほぼ確実」だと指摘した。大気中の温暖化ガス濃度の上昇や、異常気象などを招くエルニーニョ現象が高気温に拍車をかける。27年の世界平均気温が産業革命前の水準と位置付けられる1850〜1900年の平均に比べて1.58〜1.82度高くなることが見込まれ、中央値は1.7度になると予測した",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-10 16:17:49",
+      "first_seen": "2026-12-11T05:58:52.282106+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4014204010122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=4e4dcdf1fd249d3d24079cec0b4feb38",
+      "watch_point": null
     }
   ],
   "watch_trial": {
@@ -16715,17 +16915,6 @@
         "source": "Wikidata",
         "url": "https://www.wikidata.org/w/index.php?title=Q7817&oldid=2555598525"
       },
-      "Q180687": {
-        "qid": "Q180687",
-        "label": "消費者物価指数",
-        "description": "末端価格の変動を表す指数",
-        "fetched_at": "2026-11-07T17:03:54.293251+00:00",
-        "english_label": "consumer price index",
-        "revision": 2558184430,
-        "fetched_day": "2026-11-08",
-        "source": "Wikidata",
-        "url": "https://www.wikidata.org/w/index.php?title=Q180687&oldid=2558184430"
-      },
       "Q261703": {
         "qid": "Q261703",
         "label": "小池百合子",
@@ -16983,11 +17172,26 @@
           ],
           "role": "俳優"
         }
+      },
+      "Q180687": {
+        "qid": "Q180687",
+        "label": "消費者物価指数",
+        "description": "末端価格の変動を表す指数",
+        "fetched_at": "2026-12-11T05:58:52.302502+00:00",
+        "english_label": "consumer price index",
+        "revision": 2567648683,
+        "fetched_day": "2026-12-11",
+        "source": "Wikidata",
+        "url": "https://www.wikidata.org/w/index.php?title=Q180687&oldid=2567648683"
       }
     },
     "lookups": {
       "ICC": {
-        "checked_at": "2026-12-10T03:21:00.689406+00:00",
+        "checked_at": "2026-12-11T05:58:52.302502+00:00",
+        "status": "unresolved"
+      },
+      "AI": {
+        "checked_at": "2026-12-11T05:58:52.302502+00:00",
         "status": "unresolved"
       },
       "UAE": {
@@ -16996,10 +17200,6 @@
       },
       "ICJ": {
         "checked_at": "2026-12-10T03:21:00.689406+00:00",
-        "status": "unresolved"
-      },
-      "AI": {
-        "checked_at": "2026-12-09T11:42:36.159954+00:00",
         "status": "unresolved"
       },
       "マイケル・ケイン": {
