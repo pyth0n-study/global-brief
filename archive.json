@@ -6701,7 +6701,12 @@
       "published_at": "2026-11-13 14:26:55",
       "first_seen": "2026-11-14T06:43:47.883248+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3878422013112026000000-1.jpg?ixlib=js-3.8.0&w=696&h=463&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=6300187370a5998de3cce24e8ed72759",
-      "watch_point": null
+      "watch_point": {
+        "text": "2027年初めに両国の外相と国防相による「2プラス2」会合の初会合を開く方針でも一致した。",
+        "evidence": "2027年初めに両国の外相と国防相による「2プラス2」会合の初会合を開く方針でも一致した。",
+        "generated_at": "2026-12-12T05:58:04.162555+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://jp.wsj.com/articles/behind-the-nvidia-affair-sits-a-vast-chinese-spying-machine-8c3fb943",
@@ -16056,7 +16061,12 @@
       "published_at": "2026-12-11 15:54:15",
       "first_seen": "2026-12-12T05:57:57.172838+00:00",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-10296888-abemav-000-1-view.png?fmt=jpeg&q=85&exp=10800",
-      "watch_point": null
+      "watch_point": {
+        "text": "中国では半導体などのハイテク製品を中心に海外への輸出が好調で、今年の貿易黒字は過去最大になる見通しと報じられています。",
+        "evidence": "中国では半導体などのハイテク製品を中心に海外への輸出が好調で、今年の貿易黒字は過去最大になる見通しと報じられています。",
+        "generated_at": "2026-12-12T05:58:02.961301+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://news.yahoo.co.jp/articles/aaa6e683e51d4a1570576ca41893bf7a4f8f4577",
@@ -17101,21 +17111,21 @@
         "owner": "48938983552-1",
         "fingerprint": "d385b112c2e82ed5f50c507202ecbf49862491ab86c27f27b019fefaed0d7ccf",
         "url": "https://news.yahoo.co.jp/articles/870b86032040c3ad0a430c0b5dc9ee8525a81614",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-12",
         "owner": "48938983552-1",
         "fingerprint": "d3dd6f2146a0828a44bb28e231b970d44d33493fdffc2312eef62002c86b0154",
         "url": "https://news.yahoo.co.jp/articles/bdbab733efc2ee334e734b7658f55e372b898a96",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-12",
         "owner": "48938983552-1",
         "fingerprint": "713a4e216cba75ec004a00e591b77eef496eaa1058e83f80597dcbb1833da527",
         "url": "https://www.nikkei.com/article/DGXZQOGS13C5J0T11C26A1000000/",
-        "status": "reserved"
+        "status": "accepted"
       }
     ]
   },
