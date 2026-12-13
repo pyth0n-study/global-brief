@@ -5841,7 +5841,12 @@
       "published_at": "2026-11-11 14:56:46",
       "first_seen": "2026-11-12T07:25:18.347142+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3865179011112026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=0031975d7e415a6fa18702c552bc0ebb",
-      "watch_point": null
+      "watch_point": {
+        "text": "交渉に参加した米国のウィットコフ和平交渉担当特使とトランプ米大統領の娘婿クシュナー氏は12日にロシアを訪問しプーチン大統領と会談する。",
+        "evidence": "交渉に参加した米国のウィットコフ和平交渉担当特使とトランプ米大統領の娘婿クシュナー氏は12日にロシアを訪問しプーチン大統領と会談する。",
+        "generated_at": "2026-12-13T04:41:17.297880+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.nikkei.com/article/DGXZQOGR11BVP0R11C26A1000000/",
@@ -6241,7 +6246,12 @@
       "published_at": "2026-11-12 17:00:00",
       "first_seen": "2026-11-13T06:57:20.675902+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3816637002112026000000-2.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=29a7ce8af40f5a550742c839ddd74ca9",
-      "watch_point": null
+      "watch_point": {
+        "text": "今後の競争の軸はモデルの規模ではなく、特性が異なるモデルを用途に応じて使い分け、連携させる技術へと移る。",
+        "evidence": "今後の競争の軸はモデルの規模ではなく、特性が異なるモデルを用途に応じて使い分け、連携させる技術へと移る。",
+        "generated_at": "2026-12-13T04:41:15.678251+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.nikkei.com/article/DGXZQOGM12C2K0S6A111C2000000/",
@@ -17332,21 +17342,21 @@
         "owner": "49067826728-1",
         "fingerprint": "dfccd22554e78a9e5dc9d4fde7a0bfda09273d6d5027cd6c8f17f7454756983b",
         "url": "https://www.nikkei.com/article/DGXZQOCB309QE0Q6A031C2000000/",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-13",
         "owner": "49067826728-1",
         "fingerprint": "1915fb19f2eefd8b59a63c8f78ece5140b928d117c616cd157510dd3eab7ed00",
         "url": "https://www.nikkei.com/article/DGXZQOGR06BXZ0W6A101C2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-13",
         "owner": "49067826728-1",
         "fingerprint": "6cc936d349ec24c05bf971af33dcd90411edb1bb336fc2a91407f45640cc8079",
         "url": "https://www.nikkei.com/article/DGXZQOGR11ASN0R11C26A1000000/",
-        "status": "reserved"
+        "status": "accepted"
       }
     ]
   },
