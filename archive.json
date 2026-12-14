@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T04:41:10.524285+00:00",
-  "count": 1623,
+  "updated_at": "2026-12-14T03:51:51.434003+00:00",
+  "count": 1643,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -16446,6 +16446,206 @@
       "published_at": "2026-12-12 14:55:11",
       "first_seen": "2026-12-13T04:41:10.510289+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4021939012122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=147cb2cfee00bc4b2ec0842cbb6108c2",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/06c9566999f2924573e0a08a93baeca87e591f68",
+      "title": "タイの桟橋で事故、日本人含む20人負傷(共同通信)",
+      "description": "【バンコク共同】タイの首都バンコク中心部を流れるチャオプラヤ川で13日、フェリーが桟橋に衝突する事故があり、日本人5人を含む約20人が負傷した。けがの程度は不明。地元メディアが伝えた。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-13 13:36:37",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/4f3a1a5ada93fb00e28042089b1ffe0803f43c50",
+      "title": "バンコクの代表河川でフェリー事故 日本人含む約20人搬送 着岸時に橋に接触か(テレビ朝日系（ANN）)",
+      "description": "タイ・バンコクを流れるチャオプラヤ川でフェリーが桟橋に衝突する事故がありました。日本人を含む乗客らおよそ30人が病院に搬送されています。 現地当局などによりますと、13日正午前、バンコクのチャオプラヤ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-13 10:51:08",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00000042-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/75163f3ad41139a81cc4580548ee431524d15d0f",
+      "title": "高市総理がG20へ出発 トランプ氏と会談模索(ABEMA TIMES)",
+      "description": "高市総理大臣は、G20首脳会議に出席するため、アメリカに向けて出発しました。 G20では経済成長やエネルギーをテーマに議論が行われ、高市総理は、中国を念頭に重要鉱物の輸出規制や途上国の債務問題について",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-13 10:39:15",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-10297072-abemav-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/7fcfa404c386330aecb68d8fd194b4be2a04573f",
+      "title": "今日の歴史（12月14日）(聯合ニュース)",
+      "description": "1926年：独立運動家の金九（キム・グ）が大韓民国臨時政府の最高責任者・国務領に就任1950年：国連が朝鮮戦争の休戦委員団設置を決議1959年：在日朝鮮人の北朝鮮帰還事業で最初の帰還船が新潟港から出港",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-13 15:00:01",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/9708024fa5cf3bfb7464cc6443d62d51196c1c3f",
+      "title": "タイ桟橋衝突邦人5人けが バンコクの川でフェリー(共同通信)",
+      "description": "【バンコク共同】タイの首都バンコク中心部を流れるチャオプラヤ川で13日午前、フェリーが桟橋に衝突する事故があり、日本人5人を含む約20人が負傷した。けがの程度は不明。地元メディアが伝えた。警察が詳しい",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-13 14:07:00",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/b8eef7068cd893d0e3627c23663e047883321426",
+      "title": "【ロシア軍が戦果水増しか】ウクライナが無人化で“反転攻勢”死傷者25％減の背景(テレビ朝日系（ANN）)",
+      "description": "ロシアによるウクライナへの全面侵攻が来年2月で丸5年を迎える中、ロシア軍が戦果を水増しし、プーチン大統領に誤った戦況を報告している可能性が浮上した。ロシア軍のゲラシモフ参謀総長は12月9日、ウクライナ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-13 13:21:48",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00000047-ann-000-1-thumb.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/be15d2e5bdbd850fef9819cc56a890d26a2d6012",
+      "title": "マカオ、改造スーツケースにコカイン隠して密輸企図の60代ドイツ人の男逮捕(マカオ新聞)",
+      "description": "マカオ司法警察局は12月11日、港珠澳大橋マカオイミグレーション施設で同月10日、コカイン密輸事案を1件摘発し、ドイツ人の男（60代）を逮捕したと発表。 同局によれば、同局として「情報主導」の方針に基",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-13 13:40:00",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00015004-macau-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/dcc11166d48fa433a4b063f6a36046eb19806df7",
+      "title": "野生のゾウが荷台の人間を鼻で投げ落とし、さらに蹴りつける…タイの森林地帯で撮影された衝撃映像(ニューズウィーク日本版)",
+      "description": "タイ中部のプラチュワップキーリーカン県で、野生のゾウがピックアップトラックに乗っていた人を襲う衝撃的な映像が撮影された。【映像】野生のゾウがトラックの荷台から人を投げ落とし、さらに蹴りつける恐怖の瞬間",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-13 12:31:15",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00010007-newsweek-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/e305ec43577d547e5969f87862c987e5002f51af",
+      "title": "野外で男女が堂々とわいせつな行為…「子供が行きかう場所」での出来事、動画が拡散され当局も対応に乗り出す（海外）(ニューズウィーク日本版)",
+      "description": "ブラジルで、ある男女の不適切な行為を捉えた動画がSNSで拡散され、物議を醸している。2人は周囲の目を気にする様子もなく、日中に堂々と屋外でわいせつな行為に及んでおり、現地の複数のメディアがこの騒動を取",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-13 12:11:05",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00010006-newsweek-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/ea0262cf9adc54a7e45036464832f510dc86e921",
+      "title": "自分より巨大な獲物を丸のみ…腹が風船のように膨らみ、内臓まで透けて見える深海魚の異様な姿(ニューズウィーク日本版)",
+      "description": "黒く細長い体に、風船のように膨らんだ腹部。皮膚は透け、腸などの内臓まではっきりと見える。深海で撮影された奇妙な魚の映像が、今年秋以降、海外の科学メディアで相次いで取り上げられている。【映像】腹部が異様",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-13 10:50:06",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00010005-newsweek-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/2f9bf853a7530dd812e46f4fd8b8dc15",
+      "title": "露が新型ICBM配備「核戦力を強化」",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-13 10:57:34",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/2ffcfc6e5748c3229dba2ce11fbae03e",
+      "title": "露拘束の今井記者に支援者らが手紙",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-13 13:26:33",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/5199fdb40b3ea01f36a612b0b0fa66fb",
+      "title": "タイでフェリー衝突 邦人5人けが",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-13 14:53:11",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/69b4786a6725c17536a09064fd0088a3",
+      "title": "グレタさんの告白 女性活動家に波紋",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-13 11:52:32",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/a5e364fbd88dc1e59b1442f4f58a5fdd",
+      "title": "イスラエル外相 孤立解消目指す考え",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-13 13:14:26",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/aa2a58c2dd0e3bf5c3297557c7c5ad93",
+      "title": "韓国で就職苦戦 日本企業選ぶ若者も",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-13 12:45:12",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/ec73bf8da1afaceb01739fb0a46dc189",
+      "title": "ロシア軍 戦果を誇張して報告か",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-13 15:49:31",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/f1ab456e68fbb74f10909fbbde01419f",
+      "title": "セルビアの工場爆発 死者は13人に",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-13 12:56:30",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.cnn.co.jp/fringe/35256281.html",
+      "title": "化石発見の巨大クジラ、史上最も重い動物か 推定体重85～340トン 23年研究",
+      "description": "南米ペルーで化石が発見された太古の巨大クジラについて、史上最も重い動物だった可能性があるとの研究結果が2023年、科学誌ネイチャーに発表された。 この生物は絶滅した「ペルケトゥス・コロッスス」。論文の筆頭著者ジオバンニ・ビアヌッチ氏によると、推定体重は85～340トンに上り、これまで紛れもなく世界最大の動物と考えられていたシロナガスクジラと同等か、それ以上の水準だという。 発見されたペルケトゥスの部分骨...",
+      "source": "Cnn",
+      "published_at": "2026-12-13 10:43:00",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://www.cnn.co.jp/storage/2026/12/13/69e0f49008247036414c6e8dad90c36b/image__27_.jpg",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR122KS0S6A211C2000000/",
+      "title": "ウクライナの子どもに日本の絵本 両国の官民支援、パリで贈呈の催し",
+      "description": "【パリ=児玉章吾】ウクライナの子どもたちに日本の絵本をプレゼントする催しが12日、パリ日本文化会館で開かれた。フランス国内に住む日本の子どもたちが、日本とウクライナの官民の支援によりウクライナ語に翻訳された絵本を手渡した。贈呈したのは絵本作家の故いわむらかずおさんの「もりのあかちゃん」など5作品。ロシアの侵略を受けるウクライナでは出版社の倉庫",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-13 11:51:50",
+      "first_seen": "2026-12-14T03:51:51.423318+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022635013122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=4509bf061321fc6c1a691e809e79b07a",
       "watch_point": null
     }
   ],
