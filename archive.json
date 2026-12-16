@@ -17046,7 +17046,12 @@
       "published_at": "2026-12-15 15:20:54",
       "first_seen": "2026-12-16T06:00:23.453888+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4037258015122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=391&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=756856f5756bffb9996a6aac09b08fb1",
-      "watch_point": null
+      "watch_point": {
+        "text": "米国が仲介した大規模な捕虜交換の一環で、16日も実施する見通しだ。",
+        "evidence": "米国が仲介した大規模な捕虜交換の一環で、16日も実施する見通しだ。",
+        "generated_at": "2026-12-16T06:00:33.093385+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     }
   ],
   "watch_trial": {
@@ -18007,21 +18012,21 @@
         "owner": "49730973291-1",
         "fingerprint": "d5453edea8c07f389dcba934bab24b75b904fdcfc3ebad01d81d69f28230803c",
         "url": "https://www.nikkei.com/article/DGXZQOGN15BO80V11C26A2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-16",
         "owner": "49730973291-1",
         "fingerprint": "ac8679ef18e941c21497c558743e06990cfd65a064ae4b2ebc9695fe7c3179bf",
         "url": "https://www.nikkei.com/article/DGXZQOGR15BOZ0V11C26A2000000/",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-16",
         "owner": "49730973291-1",
         "fingerprint": "1d225d1b2be2ec143379930c13c2b509e84030459a3c4d08dec9fa81fa7e70c2",
         "url": "https://www.nikkei.com/article/DGXZQOGR15B3D0V11C26A2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
