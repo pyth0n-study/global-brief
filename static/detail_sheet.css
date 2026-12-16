@@ -134,3 +134,33 @@ main[data-layout="immersive"]>article.has-photo.wide-photo>img {
 .detail-japan-quote {
   padding: 14px 16px; border-left: 3px solid #c9e7ab; background: #ffffff0d;
 }
+
+/* --- 2026-12-16 layout fix: headline block at the bottom --- */
+/* immersive_feed.css wide-photo rules reorder children (h1 order:-1,
+   credit margin-top:auto), which pushed the headline/buttons to the top
+   once the photo became a full-screen absolute layer. Reset the order so
+   count -> headline -> nav -> credit sit at the bottom over the photo. */
+main[data-layout="immersive"]>article.has-photo,
+main[data-layout="immersive"]>article.has-photo.wide-photo { justify-content: flex-end; }
+main[data-layout="immersive"]>article.has-photo.wide-photo>h1 { order: 0; margin: 13px 0 20px; }
+main[data-layout="immersive"]>article.has-photo.wide-photo>nav { order: 0; margin-top: 0; }
+main[data-layout="immersive"]>article.has-photo.wide-photo>.credit { order: 0; margin-top: 18px; padding-top: 0; }
+main[data-layout="immersive"]>article.has-photo.wide-photo>.count { order: 0; }
+main[data-layout="immersive"]>article.has-photo.wide-photo>.status { order: 0; }
+/* No-photo cards: the fallback visual repeats the headline inside a
+   decorative frame. Keep the frame/gradient, hide the duplicated text;
+   the real headline at the bottom is the one to read. */
+article>.visual svg text { display: none; }
+
+/* Recall card must fit one screen: compact type, clamped options. */
+article.recall-card { justify-content: center; overflow: hidden; padding-top: 100px; padding-bottom: 28px; }
+.recall-inner { max-height: 100%; overflow: hidden; }
+.recall-kicker { margin-bottom: 10px; }
+.recall-question { margin-bottom: 18px; }
+.recall-question p { font-size: clamp(16px, 2.2vw, 21px); margin-bottom: 10px; line-height: 1.45; }
+.recall-choices { gap: 8px; }
+.recall-choices button {
+  min-height: 44px; padding: 10px 14px; border-radius: 0;
+  font-size: clamp(13px, 1.6vw, 15px); line-height: 1.5;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+}

@@ -22,7 +22,7 @@ def _content(article):
     text = (text or '').strip()
     if '。' in text:
         text = text.split('。')[0] + '。'
-    return _short(text, 72)
+    return _short(text, 48)
 
 
 def _question(article, pool):
