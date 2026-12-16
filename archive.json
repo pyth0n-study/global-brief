@@ -18001,6 +18001,27 @@
         "url": "https://news.yahoo.co.jp/articles/b84b531a708c00e1edaee075f2302f00ec317b35",
         "status": "failed",
         "http_status": 503
+      },
+      {
+        "day": "2026-12-16",
+        "owner": "49730973291-1",
+        "fingerprint": "d5453edea8c07f389dcba934bab24b75b904fdcfc3ebad01d81d69f28230803c",
+        "url": "https://www.nikkei.com/article/DGXZQOGN15BO80V11C26A2000000/",
+        "status": "reserved"
+      },
+      {
+        "day": "2026-12-16",
+        "owner": "49730973291-1",
+        "fingerprint": "ac8679ef18e941c21497c558743e06990cfd65a064ae4b2ebc9695fe7c3179bf",
+        "url": "https://www.nikkei.com/article/DGXZQOGR15BOZ0V11C26A2000000/",
+        "status": "reserved"
+      },
+      {
+        "day": "2026-12-16",
+        "owner": "49730973291-1",
+        "fingerprint": "1d225d1b2be2ec143379930c13c2b509e84030459a3c4d08dec9fa81fa7e70c2",
+        "url": "https://www.nikkei.com/article/DGXZQOGR15B3D0V11C26A2000000/",
+        "status": "reserved"
       }
     ]
   },
