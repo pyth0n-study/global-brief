@@ -17251,7 +17251,12 @@
       "published_at": "2026-12-16 09:00:06",
       "first_seen": "2026-12-16T21:14:34.067136+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4037518016122026000000-2.jpg?ixlib=js-3.8.0&w=696&h=435&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=6c4c791ddf44612f8a0633283c36fcb9",
-      "watch_point": null
+      "watch_point": {
+        "text": "【ベルリン=杜師康佑】独フォルクスワーゲン（VW）の労使交渉が越年する。",
+        "evidence": "【ベルリン=杜師康佑】独フォルクスワーゲン（VW）の労使交渉が越年する。",
+        "generated_at": "2026-12-16T21:14:39.977008+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     }
   ],
   "watch_trial": {
@@ -18233,21 +18238,21 @@
         "owner": "49906463213-1",
         "fingerprint": "32abe9c13b932d6e9fe48aa6ad53072d7347a40247e4543293e12349f0672725",
         "url": "https://www.nikkei.com/article/DGXZQOGR15CCH0V11C26A2000000/",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-17",
         "owner": "49906463213-1",
         "fingerprint": "2da8f435e3e94dd02712370f8fc16be58054307a2098646ee2b2683101f03d25",
         "url": "https://news.yahoo.co.jp/articles/cda912326b86b18b981de8a28ef9588036a82a0c",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-17",
         "owner": "49906463213-1",
         "fingerprint": "d6c463fbde0c9ba9388d9e8c696ab554d49b7676f31da1e39cd6ee28c8caea02",
         "url": "https://www.nikkei.com/article/DGXZQOCB15BFN0V11C26A2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
