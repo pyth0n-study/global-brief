@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T06:00:23.475689+00:00",
-  "count": 1683,
+  "updated_at": "2026-12-16T21:14:34.079348+00:00",
+  "count": 1703,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -17052,6 +17052,206 @@
         "generated_at": "2026-12-16T06:00:33.093385+00:00",
         "model": "gemini-3.5-flash-lite"
       }
+    },
+    {
+      "url": "http://j.people.com.cn/n3/2026/1216/c94475-20530152.html",
+      "title": "氷雪テーマパーク・第28回哈爾浜氷雪大世界が16日にオープン",
+      "description": "黒竜江省哈爾浜（ハルビン）市の世界最大規模を誇る氷雪テーマパーク・第28回哈爾浜氷雪大世界が12月16日午前10時、正式にオープンした。 正式にオープンした第28回哈爾浜氷雪大世",
+      "source": "人民網日本語版 People's",
+      "published_at": "2026-12-16 09:00:34",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "http://j.people.com.cn/NMediaFile/2026/1216/FOREIGN1797407265230I7TSBL71MT.jpg",
+      "watch_point": null
+    },
+    {
+      "url": "http://j.people.com.cn/n3/2026/1216/c94475-20530203.html",
+      "title": "山東大学が中国初のエンジニアリングロボット学科を設置",
+      "description": "山東大学で最近、中国の高等教育機関で初となるエンジニアリングロボット学科が正式に発足させた。 エンジニアリングロボットは、ロボット技術や人工知能（AI）、センシング・制御を、土木や機械といった工学分野",
+      "source": "人民網日本語版 People's",
+      "published_at": "2026-12-16 09:00:34",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "http://j.people.com.cn/n3/2026/1216/c94638-20530078.html",
+      "title": "空港跡地を市民が憩う公園に 雲南省昆明市",
+      "description": "上空から撮影した巫家壩中央公園（12月15日、ドローンによる撮影・胡超）。 雲南省昆明市は近年、都市再開発の一環として、同市官渡区の巫家壩空港跡地に巫家壩中央公園を段階的に建設している。2025年1",
+      "source": "人民網日本語版 People's",
+      "published_at": "2026-12-16 09:00:34",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "http://j.people.com.cn/NMediaFile/2026/1216/FOREIGN1797403380038PFPZMY109S.jpg",
+      "watch_point": null
+    },
+    {
+      "url": "http://j.people.com.cn/n3/2026/1216/c94638-20530086.html",
+      "title": "被災地に次々届く救援物資 甘粛省会寧県M5.8地震",
+      "description": "甘粛省白銀市会寧県で12月14日早朝にマグニチュード（M）5.8の地震が発生した後、各方面からの救助隊が次々と被災地入りして、救援・救助活動を展開している。新華網が伝えた。 中央政府からの災害救援物資",
+      "source": "人民網日本語版 People's",
+      "published_at": "2026-12-16 09:00:34",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "http://j.people.com.cn/NMediaFile/2026/1216/FOREIGN1797408718736VRA5FMMXEO.jpg",
+      "watch_point": null
+    },
+    {
+      "url": "http://j.people.com.cn/n3/2026/1216/c94638-20530185.html",
+      "title": "韓国生まれの双子パンダの赤ちゃん「睿宝」と「輝宝」が無事帰国",
+      "description": "中国と韓国のジャイアントパンダに関する国際協力合意に規定に基づき、双方の友好的な協議を経て、韓国のテーマパーク「エバーランド」で飼育されていた双子のジャイアントパンダの「睿宝（ルイバオ）」と「輝宝（フ",
+      "source": "人民網日本語版 People's",
+      "published_at": "2026-12-16 09:00:34",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "http://j.people.com.cn/NMediaFile/2026/1216/FOREIGN17974087984803I0C03KFTU.jpg",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/08cdddeb03d1adb209207cecde736972db4e1eb6",
+      "title": "韓国 きょうのニュース（12月16日）(聯合ニュース)",
+      "description": "◇李大統領がトランプ氏と会談へ ペルー訪問後に再訪米 韓国の李在明（イ・ジェミョン）大統領は18日（日本時間19日午前）、米南部フロリダ州でトランプ米大統領と首脳会談を行う。李大統領は同地での20カ国",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 09:00:01",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00546787-yonh-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/1defe6deee08d036386dc7e7c227a0042a747e75",
+      "title": "再選の台北市長 中台の緊張緩和訴え 「平和的な対話を」上海副市長ら招き(テレビ朝日系（ANN）)",
+      "description": "台北市長選挙で先月、再選を果たした蒋万安市長が上海市幹部を招き、台湾と中国本土との緊張緩和を呼び掛けました。蒋万安 台北市長「台湾海峡で航空機や艦船の轟音や対峙（たいじ）が少なくなればなるほど、両都市",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 08:43:34",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000066-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/27a20f92e8ff6a0c44c00738cc30cdd834e79aa9",
+      "title": "「国に帰れ」…米国で人種差別に回し蹴りで対応した韓国系男性(中央日報日本語版)",
+      "description": "米ボストンの地下鉄の駅で人種差別をしながら絡んできた男に向かって回し蹴りで撃退する動画が話題だ。回し蹴りをした男性は韓国系の州兵で、自分のような被害者がなくなることを望む思いから動画を公開したと明らか",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 08:57:42",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000065-cnippou-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/5be4df3dbaa23cb9056010631e98b227d702e860",
+      "title": "インドネシア、九州本島分焼失か 森林火災、今年1～11月(共同通信)",
+      "description": "【ジャカルタ共同】森林火災が相次ぐインドネシアで、山火事の独立系監視サイト、ヌサンタラ・アトラスは16日までに、衛星画像から今年1～11月に九州本島とほぼ同じ面積の推定約3万5千平方キロが焼失したと分",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 09:01:13",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/7376ea141f67845c022bad11ac00d4bec4547666",
+      "title": "北朝鮮が発射したのは短距離弾道ミサイル(共同通信)",
+      "description": "【ソウル共同】韓国軍合同参謀本部は16日、北朝鮮が黄海に向けて発射したのは短距離弾道ミサイルを含む数発だと発表した。北朝鮮北西部の平安北道定州付近から発射されたとしている。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 09:09:02",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/91447082ed7df81d18a17a631a7096bdcb400f44",
+      "title": "北朝鮮が黄海に向け飛翔体発射 韓国軍が詳細分析(共同通信)",
+      "description": "【ソウル共同】韓国軍合同参謀本部は16日、北朝鮮が黄海に向けて飛翔体を発射したと明らかにした。韓国軍が飛距離などについて詳しく分析している。 北朝鮮は10日午後にも、首都平壌付近から日本海に向けて短距",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 09:08:41",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/9433b77adf587a6577710fc6d2d4425a1ebd4823",
+      "title": "世界で投獄中の記者、341人 中国最多45人、ロシア3位(共同通信)",
+      "description": "【ニューヨーク共同】米ニューヨークに本部を置く民間団体、ジャーナリスト保護委員会（CPJ）は16日、世界各国で当局により投獄されているジャーナリストが今月1日時点で341人に上ったと発表した。45人を",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 09:00:01",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/a6b43bba9c496319305637fe7080a08a00c09f96",
+      "title": "10億ウォンの住宅にかかる税金、ソウルは海外主要都市より低い…30億ウォンなら東京やロンドン上回る(中央日報日本語版)",
+      "description": "ソウルの住宅税負担が海外の主要都市より低いが、高額の住宅であるほどその格差が急速に縮まることがわかった。取得価格が10億ウォン（約1億2012万円）の住宅の税金は比較対象10都市で最も少なかったが、3",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 08:32:33",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000064-cnippou-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/bbc88b78e7b3b97db74f0ee74f75230e3794c5d7",
+      "title": "G20にオンラインで参加してウクライナ侵攻を正当化するプーチン…その裏で「ロシアの影響力低下」が浮き彫りに(ニューズウィーク日本版)",
+      "description": "ドナルド・トランプ米大統領は12月15日、中央アジアと南コーカサス地方の貿易活性化に向けた交通インフラの整備に関する宣言に署名した。【動画】北朝鮮兵が「下品なビデオ」を見ている...ロシア軍参加で「ネ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 09:00:15",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00010009-newsweek-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/bf753a45f630008a9394be8f66d4ff50725dc2b0",
+      "title": "見捨てられたルワンダの物乞い女性…その「たましいの傷」はなぜ日本の読者の心を動かすのか(ニューズウィーク日本版)",
+      "description": "「生きる」ことは普遍的なテーマである。生きていると、「たましいの傷」としか喩えようのない深い苦しみを経験することがある。大切な誰かや何かを失う悲しみ。理不尽な扱いを受ける苦しみ。寄る辺ない孤独。【動画",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 08:40:10",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00010008-newsweek-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/c3b4ff5cd50a896092eee02d0acdf8d2a37f9b1a",
+      "title": "再選の台北市長 中台の緊張緩和訴え 上海副市長ら招き「平和的な対話を」(テレビ朝日系（ANN）)",
+      "description": "台北市長選挙で先月、再選を果たした蒋万安（しょう・ばんあん）市長が上海市幹部を招き、台湾と中国本土との緊張緩和を呼びかけました。蒋万安・台北市長「台湾海峡で航空機や艦船の轟音や対峙が少なくなればなるほ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 08:45:09",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00010024-annd-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/e3c829b8fba81f7dc45290b84be73fc7e40acccb",
+      "title": "「AI翻訳」の事実隠した書籍出版で波紋 出版社共同代表が辞任＝韓国(聯合ニュース)",
+      "description": "【ソウル聯合ニュース】韓国で、人工知能（AI）を利用して翻訳した書籍を実在しない架空の翻訳者が訳した書籍として出版し、批判を浴びている出版社、クルハンアリの共同代表が辞任したことが16日、分かった。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 08:40:47",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00546785-yonh-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/f43c703bd2ab0466a6ba347125f48ff47c2874f7",
+      "title": "ウクライナ侵攻めぐり欧州と溝…トランプ氏“孤立”浮き彫りに 物流構想「トランプ・ルート」とは(テレビ朝日系（ANN）)",
+      "description": "G20首脳会議の舞台、アメリカ・フロリダ州で、日本時間16日午前に今年4度目となる米中首脳会談が行われた。中国との蜜月ぶりをアピールするトランプ大統領だが、ヨーロッパとの溝が目立ち、“孤立”も浮き彫り",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 09:00:36",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-90206770-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/73471f1a79ba7a1ce3a8113ff531597b",
+      "title": "北朝鮮 黄海に未詳の飛翔体を発射",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-16 08:52:11",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR15CCH0V11C26A2000000/",
+      "title": "VWの労使交渉不調、労組はスト示唆 「時給1.1万円」が経営を圧迫",
+      "description": "【ベルリン=杜師康佑】独フォルクスワーゲン（VW）の労使交渉が越年する。労働組合は賃上げ凍結などの会社案に反対し、ストライキを示唆する。ドイツの自動車産業の労務費は世界一高い。労使がコスト削減で合意できなければ自滅を招きかねない。VWとドイツ最大の労働組合IGメタルは15日、ドイツ東部ツウィッカウで年内最後の団体交渉を開いた。経営側が示したのは2027年から28年にかけての賃上げ凍結や特別手当",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-16 09:00:06",
+      "first_seen": "2026-12-16T21:14:34.067136+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4037518016122026000000-2.jpg?ixlib=js-3.8.0&w=696&h=435&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=6c4c791ddf44612f8a0633283c36fcb9",
+      "watch_point": null
     }
   ],
   "watch_trial": {
@@ -18366,6 +18566,10 @@
       }
     },
     "lookups": {
+      "VW": {
+        "checked_at": "2026-12-16T21:14:34.085724+00:00",
+        "status": "unresolved"
+      },
       "ICC": {
         "checked_at": "2026-12-16T06:00:23.482161+00:00",
         "status": "unresolved"
@@ -18471,6 +18675,6 @@
         "status": "unresolved"
       }
     },
-    "deferred_until": "2026-12-07T09:35:34.448196+00:00"
+    "deferred_until": "2026-12-16T22:14:34.085724+00:00"
   }
 }
