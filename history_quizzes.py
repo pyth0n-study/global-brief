@@ -1,4 +1,8 @@
-"""Conservative year questions from explicitly delimited source chronologies."""
+"""Conservative event-content questions from explicitly delimited chronologies.
+
+The year is given as a hint in the question; the answer is what happened,
+never the year itself (nobody remembers bare years outside exams).
+"""
 from collections import Counter
 from datetime import datetime, timezone
 import hashlib
@@ -58,30 +62,33 @@ def history_cover_for_article(article):
 def history_quiz_for_article(article):
     from headline_quizzes import clean_headline
     title = clean_headline(article.get('title', ''))
-    if not history_date(title): return None
+    date = history_date(title)
+    if not date: return None
     url = article.get('url', '')
     if urlparse(url).scheme not in {'https', 'http'} or not urlparse(url).netloc: return None
     text = article.get('description') or ''
     records = history_records(text)
-    # The last entry is often truncated in the feed description; two complete
-    # entries plus a third year in the chronology are enough for 3 choices.
-    all_years = [m[1] for m in YEAR.finditer(text) if 1000 <= int(m[1]) <= datetime.now(timezone.utc).year]
-    if len(records) < 2 or len(set(all_years)) < 3: return None
+    # The last entry is often truncated in the feed description, so two
+    # complete entries are enough: ask which event happened in a given
+    # year, with the other years' events (same date) as distractors.
     unique = [r for r in records if sum(other[1] == r[1] for other in records) == 1]
     if len(unique) < 2: return None
     # A named actor or a concrete target makes the event identifiable.
     questions = [r for r in unique if NAMED_ROLE.search(r[1]) or EXPLICIT_EVENT.fullmatch(r[1])]
     if not questions:
         # Daily history must always yield a quiz when the chronology parses;
-        # any bounded, unambiguous entry can be asked by year.
+        # any bounded, unambiguous entry can be asked by its content.
         questions = [r for r in unique if len(r[1]) >= 12 or re.search(r'[0-9ァ-ヺ]', r[1])]
         if not questions: return None
     seed = int(hashlib.sha256((title + text).encode()).hexdigest()[:8], 16)
     year, body, evidence = questions[seed % len(questions)]
-    other_years = [y + '年' for y in dict.fromkeys(all_years) if y != year]
-    options = other_years[:2]
-    answer = seed % 3
-    options.insert(answer, year + '年')
-    return dict(kind='history', term='歴史クイズ', question='この出来事があった年は？\n' + body,
+    distractors = [r[1] for r in unique if r[1] != body]
+    # Deterministic rotation so the same article always shows the same quiz.
+    start = seed % len(distractors)
+    options = (distractors[start:] + distractors[:start])[:2]
+    answer = seed % (len(options) + 1)
+    options.insert(answer, body)
+    return dict(kind='history', term='歴史クイズ',
+                question=f'{year}年{date}に起きた出来事はどれ？',
                 options=options, answer=answer, evidence=evidence,
                 explanation='説明文の原文：' + evidence, source='記事の出典を確認', url=url)
