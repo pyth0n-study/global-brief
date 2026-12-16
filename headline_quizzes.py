@@ -72,3 +72,45 @@ def headline_quiz_for_article(article):
                 options=options, answer=answer, evidence=title, category=group,
                 explanation='取得した見出しの原文：' + title,
                 source='見出しの出典を確認', url=article.get('url', ''))
+
+
+FALLBACK_POOL = {
+    'katakana': ['エネルギー', 'インフレ', 'ミサイル', 'ワクチン', 'サミット', 'オリンピック', 'スマートフォン', '半導体'],
+    'kanji': ['大統領', '首相官邸', '国境警備', '経済制裁', '停戦交渉', '議会選挙', '貿易交渉', '安全保障'],
+    'quoted': ['再移住', '核の傘', '脱炭素', '人手不足', '物価高騰', '和平合意', '領土問題', '気候変動'],
+}
+
+def fallback_quiz_for_article(article):
+    """Last resort so a no-photo card is never blank: mask one salient
+    word in the headline (quoted phrase, katakana or kanji compound)."""
+    title = clean_headline(article.get('title'))
+    if not 10 <= len(title) <= 130 or re.search(r'[<>\n\r]', title):
+        return None
+    if title.startswith(('今日の歴史', 'きょうの歴史')):
+        return None
+    candidates = []
+    for m in re.finditer(r'「([^」]{2,12})」', title):
+        candidates.append((0, m.start(1), m.group(1), m.start(1), m.end(1), 'quoted'))
+    for m in re.finditer(r'[ァ-ヺー]{3,10}', title):
+        candidates.append((1, m.start(), m.group(), m.start(), m.end(), 'katakana'))
+    for m in re.finditer(r'[一-龯]{3,6}', title):
+        candidates.append((2, m.start(), m.group(), m.start(), m.end(), 'kanji'))
+    seed = int(hashlib.sha256(title.encode()).hexdigest()[:8], 16)
+    for _, _, word, start, end, kind in sorted(candidates):
+        if len(title) - len(word) < 6:
+            continue
+        pool = [w for w in FALLBACK_POOL[kind] if w != word and w not in title]
+        if len(pool) < 2:
+            continue
+        wrong = [pool[seed % len(pool)], pool[(seed + 3) % len(pool)]]
+        if wrong[0] == wrong[1]:
+            continue
+        options = wrong[:]
+        answer = seed % 3
+        options.insert(answer, word)
+        masked = title[:start] + '［　？　］' + title[end:]
+        return dict(kind='headline', term='見出しクイズ', question=masked,
+                    options=options, answer=answer, evidence=title, category='fallback',
+                    explanation='取得した見出しの原文：' + title,
+                    source='見出しの出典を確認', url=article.get('url', ''))
+    return None

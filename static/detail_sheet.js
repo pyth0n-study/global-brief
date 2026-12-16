@@ -65,7 +65,8 @@ window.__gbInitDetail = root => {
     const questions = [...card.querySelectorAll('.recall-question')];
     const progress = card.querySelector('.recall-progress');
     let answered = 0;
-    const update = () => { progress.textContent = answered + ' / ' + questions.length + '問回答済み'; };
+    const bar = card.querySelector('.recall-progress-bar i');
+    const update = () => { progress.textContent = answered + ' / ' + questions.length + '問回答済み' + (answered === questions.length ? ' — おつかれさま！' : ''); if (bar) bar.style.width = (answered / questions.length * 100) + '%'; };
     update();
     questions.forEach(question => {
       const answer = Number(question.dataset.answer);

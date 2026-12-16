@@ -164,3 +164,35 @@ article.recall-card { justify-content: center; overflow: hidden; padding-top: 10
   font-size: clamp(13px, 1.6vw, 15px); line-height: 1.5;
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
 }
+
+/* Recall card readability: separated question blocks, numbered, roomier choices. */
+.recall-inner { max-width: 820px; }
+.recall-kicker { font-size: 13px; font-weight: 700; margin-bottom: 14px; }
+.recall-question {
+  background: #ffffff0d; border: 1px solid #ffffff1f;
+  padding: 16px 18px 14px; margin-bottom: 14px;
+}
+.recall-question p { display: flex; gap: 10px; align-items: baseline; margin-bottom: 12px; }
+.recall-qnum {
+  flex-shrink: 0; font-size: 12px; font-weight: 800; letter-spacing: .08em;
+  color: #17382b; background: #d5ebbd; padding: 3px 8px;
+}
+.recall-choices { gap: 9px; counter-reset: recall-choice; }
+.recall-choices button {
+  position: relative; padding: 12px 16px 12px 46px; min-height: 50px;
+  background: #ffffff08; border: 1px solid #ffffff2e; line-height: 1.55;
+}
+.recall-choices button::before {
+  counter-increment: recall-choice;
+  content: counter(recall-choice, upper-alpha);
+  position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
+  font-weight: 800; color: #c9e7ab;
+}
+.recall-choices button:hover:not(:disabled) { background: #ffffff16; border-color: #c9e7ab88; }
+.recall-progress-bar { height: 6px; background: #ffffff1c; margin-top: 4px; }
+.recall-progress-bar i { display: block; height: 100%; width: 0; background: #d5ebbd; transition: width .35s ease; }
+.recall-progress { margin-top: 8px; font-size: 13px; }
+@media (max-height: 760px) {
+  .recall-question { padding: 12px 14px 10px; margin-bottom: 10px; }
+  .recall-choices button { min-height: 42px; padding-top: 9px; padding-bottom: 9px; }
+}

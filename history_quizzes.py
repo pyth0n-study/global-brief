@@ -7,7 +7,7 @@ from unicodedata import normalize
 from urllib.parse import urlparse
 
 YEAR = re.compile(r'(?<!\d)([12]\d{3})年[：:]')
-COMPLETE = re.compile(r'(?:宣言|発表|締結|設立|発足|就任|訪問|来韓|来日|独立|加盟|開幕|開催|初選出|選出|承認|結成|実施|開通|完工|国交樹立|創設|逮捕|潜入)(?:した|する|された|される)?[。．]?$')
+COMPLETE = re.compile(r'(?:宣言|発表|締結|設立|発足|就任|訪問|来韓|来日|独立|加盟|開幕|開催|初選出|選出|承認|結成|実施|開通|完工|国交樹立|創設|逮捕|潜入|公布|可決|制定|施行|合意|署名|派遣|撤退|解放|占領|侵攻|停戦|終戦|優勝|当選|辞任|解散|死去|誕生|開業|閉鎖|移送|開始|終了|決定|採択|批准|発効|導入|廃止|成立|誕生)(?:した|する|された|される|し)?[。．、]?$')
 NAMED_ROLE = re.compile(r'.{2,}(?:首相|大統領|外相)(?:が|は)')
 EXPLICIT_EVENT = re.compile(
     r'(?:.{2,}(?:団|党|組合|協会|機構|委員会)(?:を)?結成'
@@ -63,15 +63,22 @@ def history_quiz_for_article(article):
     if urlparse(url).scheme not in {'https', 'http'} or not urlparse(url).netloc: return None
     text = article.get('description') or ''
     records = history_records(text)
-    if len(records) < 3: return None
+    # The last entry is often truncated in the feed description; two complete
+    # entries plus a third year in the chronology are enough for 3 choices.
+    all_years = [m[1] for m in YEAR.finditer(text) if 1000 <= int(m[1]) <= datetime.now(timezone.utc).year]
+    if len(records) < 2 or len(set(all_years)) < 3: return None
     unique = [r for r in records if sum(other[1] == r[1] for other in records) == 1]
-    if len(unique) < 3: return None
+    if len(unique) < 2: return None
     # A named actor or a concrete target makes the event identifiable.
     questions = [r for r in unique if NAMED_ROLE.search(r[1]) or EXPLICIT_EVENT.fullmatch(r[1])]
-    if not questions: return None
+    if not questions:
+        # Daily history must always yield a quiz when the chronology parses;
+        # any bounded, unambiguous entry can be asked by year.
+        questions = [r for r in unique if len(r[1]) >= 12 or re.search(r'[0-9ァ-ヺ]', r[1])]
+        if not questions: return None
     seed = int(hashlib.sha256((title + text).encode()).hexdigest()[:8], 16)
     year, body, evidence = questions[seed % len(questions)]
-    other_years = [r[0] + '年' for r in unique if r[0] != year]
+    other_years = [y + '年' for y in dict.fromkeys(all_years) if y != year]
     options = other_years[:2]
     answer = seed % 3
     options.insert(answer, year + '年')

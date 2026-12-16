@@ -52,7 +52,7 @@ HEADLINE_ALIASES = {
     'GBR': ('英首相', '英政府', '英議会'),
     'USA': ('米大統領', '米政府', '米議会', '米首都', '米アトランタ', '米ニューヨーク', '米ロサンゼルス', '米ワシントン'),
     'FRA': ('仏大統領', '仏政府'),
-    'DEU': ('独首相', '独政府'),
+    'DEU': ('独首相', '独政府', '独・', '独AfD', '独議会'),
 }
 
 # New short forms require an explicit role and a word boundary. Never match
@@ -133,6 +133,10 @@ def prepare_article(article, prefer_acronym=False):
     if not quiz and not item['term_quiz']:
         from history_quizzes import history_quiz_for_article
         item['term_quiz'] = history_quiz_for_article(item)
+    if not quiz and not item['term_quiz']:
+        # Never leave a no-photo card blank.
+        from headline_quizzes import fallback_quiz_for_article
+        item['term_quiz'] = fallback_quiz_for_article(item)
     from wikidata_notes import notes_for_article
     item['knowledge_notes'] = notes_for_article(item)
     from acronym_quizzes import acronym_quiz_for_article

@@ -15,7 +15,16 @@ class HistoryTests(unittest.TestCase):
   self.assertRegex(q['question'],r'(首相|大統領)が')
   self.assertEqual(q,history_quiz_for_article(ARTICLE))
  def test_unfinished_ambiguous_future_and_unstructured_hidden(self):
-  for text in [TEXT.replace('初選出','会議に出'),TEXT.replace('初選出','選出された見込み'),TEXT.replace('1995年','2995年'),TEXT.replace('1995年','1991年'),TEXT.replace('初選出','選出。別の事実を発表'), '説明：'+TEXT, TEXT.replace('来韓','来韓<script>')]:
+  # An ambiguous entry is excluded, but the remaining chronology still quizzes.
+  q=history_quiz_for_article(dict(ARTICLE,description=TEXT.replace('初選出','会議に出')))
+  self.assertIsNotNone(q); self.assertNotIn('会議に出',q['question'])
+  q=history_quiz_for_article(dict(ARTICLE,description=TEXT.replace('初選出','選出された見込み')))
+  self.assertIsNotNone(q); self.assertNotIn('見込み',q['question'])
+  q=history_quiz_for_article(dict(ARTICLE,description=TEXT.replace('1995年','2995年')))
+  self.assertIsNotNone(q); self.assertNotIn('2995年',q['options'])
+  q=history_quiz_for_article(dict(ARTICLE,description=TEXT.replace('初選出','選出。別の事実を発表')))
+  self.assertIsNotNone(q); self.assertNotIn('別の事実',q['question'])
+  for text in [TEXT.replace('1995年','1991年'),'説明：'+TEXT, TEXT.replace('来韓','来韓<script>')]:
    self.assertIsNone(history_quiz_for_article(dict(ARTICLE,description=text)),text)
   self.assertIsNone(history_quiz_for_article(dict(ARTICLE,title='今日の国際ニュース')))
   self.assertIsNone(history_quiz_for_article(dict(ARTICLE,url='javascript:alert(1)')))

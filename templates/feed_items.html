@@ -2,14 +2,14 @@
 {% if entry.recall %}
 <article class="recall-card" aria-label="振り返りクイズ">
 <div class="recall-inner">
-<div class="recall-kicker">振り返り</div>
+<div class="recall-kicker">振り返りクイズ</div>
 {% for q in entry.questions %}
 <div class="recall-question" data-answer="{{ q.answer }}">
-<p>{{ q.question }}</p>
+<p><span class="recall-qnum">Q{{ loop.index }}</span>{{ q.question }}</p>
 <div class="recall-choices">{% for option in q.options %}<button type="button">{{ option }}</button>{% endfor %}</div>
 </div>
 {% endfor %}
-<div class="recall-progress" role="status" aria-live="polite"></div>
+<div class="recall-progress-bar" aria-hidden="true"><i></i></div><div class="recall-progress" role="status" aria-live="polite"></div>
 </div>
 </article>
 {% else %}
