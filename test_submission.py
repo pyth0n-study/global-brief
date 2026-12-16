@@ -50,7 +50,7 @@ class SubmissionTests(unittest.TestCase):
             self.assertEqual(script_response.status_code, 200)
             script_response.close()
             self.assertIn('class="detail-open"', page)
-            self.assertIn('背景ガイド', page)
+            self.assertNotIn('背景ガイド', page)
             self.assertNotIn('<button type="button" data-kind="description"', page)
             listing = client.get('/articles').get_data(as_text=True)
             self.assertIn('縦型で読む', listing)

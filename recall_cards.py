@@ -16,22 +16,35 @@ def _short(title, limit=42):
     return title if len(title) <= limit else title[:limit] + '…'
 
 
+def _content(article):
+    points = article.get('detail_points') or []
+    text = points[0] if points else (article.get('summary') or article.get('description_excerpt') or article.get('description') or '')
+    text = (text or '').strip()
+    if '。' in text:
+        text = text.split('。')[0] + '。'
+    return _short(text, 72)
+
+
 def _question(article, pool):
-    correct = _short(article.get('display_title') or article.get('title'))
+    """Ask what the story was about, not which headline was shown."""
+    correct = _content(article)
+    if len(correct) < 12:
+        return None
     distractors = []
     for other in pool:
-        text = _short(other.get('display_title') or other.get('title'))
-        if text and text != correct and text not in distractors:
+        text = _content(other)
+        if len(text) >= 12 and text != correct and text not in distractors:
             distractors.append(text)
         if len(distractors) == 2:
             break
     if len(distractors) < 2:
         return None
+    title = _short(article.get('display_title') or article.get('title'), 34)
     digest = hashlib.sha256(correct.encode()).digest()[0]
     answer = digest % 3
     options = distractors[:]
     options.insert(answer, correct)
-    return dict(question='さっき見たニュースはどれ？', options=options,
+    return dict(question=f'「{title}」の内容として正しいのは？', options=options,
                 answer=answer, source=article.get('source', ''))
 
 

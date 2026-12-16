@@ -103,3 +103,34 @@ article.recall-card { justify-content: center; }
 
 /* Infinite scroll end card */
 .feed-end{align-items:flex-start}
+
+/* --- 2026-12-16 fixes: full-screen photo, square button, readable sheet --- */
+/* Photo always fills the whole card; headline overlays it. Overrides the
+   wide-photo shrink rules in immersive_feed.css without touching that file. */
+main[data-layout="immersive"]>article.has-photo,
+main[data-layout="immersive"]>article.has-photo.wide-photo { justify-content: flex-end; padding-top: 110px; }
+main[data-layout="immersive"]>article>img,
+main[data-layout="immersive"]>article.has-photo.wide-photo>img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; margin: 0; order: 0; flex: none; z-index: 0;
+}
+@media(max-width:600px){
+  main[data-layout="immersive"]>article.has-photo.wide-photo>img { width: 100%; margin-inline: 0; }
+  article.has-photo.wide-photo::before { display: none; }
+}
+/* Square button, matching the other actions. */
+.detail-open { border-radius: 0; }
+.detail-close { border-radius: 0; }
+/* Readable sheet: clear sections with spacing and dividers. */
+.detail-sheet { padding: 32px clamp(22px, 4vw, 44px) 36px; }
+.detail-section { margin-top: 30px; padding-top: 22px; border-top: 1px solid #ffffff26; }
+.detail-section > h3 { font-size: 13px; margin-bottom: 14px; }
+.detail-points { list-style: none; padding: 0; display: grid; gap: 12px; }
+.detail-points li {
+  padding: 14px 16px; border: 1px solid #ffffff22; background: #ffffff0d;
+  font-size: 16px; line-height: 1.85;
+}
+.detail-section p { font-size: 16px; line-height: 1.95; margin-bottom: 14px; }
+.detail-japan-quote {
+  padding: 14px 16px; border-left: 3px solid #c9e7ab; background: #ffffff0d;
+}

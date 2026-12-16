@@ -51,25 +51,10 @@
 {% endif %}
 <section class="detail-section"><h3>日本との接点</h3>
 {% if item.japan_connection %}
-{% if item.japan_connection.evidence %}{% for quote in item.japan_connection.evidence %}<p>「{{ quote }}」</p>{% endfor %}{% endif %}
+{% if item.japan_connection.evidence %}{% for quote in item.japan_connection.evidence %}<p class="detail-japan-quote">「{{ quote }}」</p>{% endfor %}{% endif %}
 {% if item.japan_connection.relation %}<p>{{ item.japan_connection.relation }}</p>{% endif %}
 <p>{{ item.japan_connection.limit }}</p>
 {% if item.japan_connection.sources %}<div class="detail-sources">{% for source in item.japan_connection.sources %}<a href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.label }} ↗</a>{% endfor %}</div>{% endif %}
-{% endif %}
-</section>
-<section class="detail-section"><h3>背景ガイド</h3>
-{% if item.detail_guide %}
-<div class="detail-guide-title">{{ item.detail_guide.title }}</div>
-<p>{{ item.detail_guide.overview }}</p>
-{% if item.detail_guide.moments %}
-<details class="detail-moments"><summary>年表を見る</summary>
-{% for moment in item.detail_guide.moments %}
-<div class="detail-moment"><strong>{{ moment.year }} · {{ moment.title }}</strong><p>{{ moment.body }}</p>{% if moment.source %}<a href="{{ moment.source }}" target="_blank" rel="noopener noreferrer">出典：{{ moment.publisher }} ↗</a>{% endif %}</div>
-{% endfor %}
-</details>
-{% endif %}
-{% else %}
-<p class="detail-guide-pending">この記事の背景ガイドは準備中です。手作業で作成して追加した時点でここに表示されます（いまは4テーマ分）。</p>
 {% endif %}
 </section>
 <div class="detail-credit">記事出典：<a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.source }} ↗</a></div>

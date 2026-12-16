@@ -10,7 +10,7 @@ from recall_cards import build_feed_items
 
 
 def rows(count):
-    return [dict(title=f'ブラジルの選挙 {i}', description='結果が発表されました。',
+    return [dict(title=f'ブラジルの選挙 {i}', description=f'ブラジルの選挙{i}では新しい結果が発表され、関係者が反応を示しました。',
                  source='配信元', url=f'https://example.com/{i}',
                  publishedAt=f'2026-10-{(i % 28) + 1:02} {i % 24:02}:00:00')
             for i in range(count)]
@@ -47,7 +47,8 @@ class InfiniteFeedTests(unittest.TestCase):
         self.assertEqual(len({a['url'] for a in collected}), total)
 
     def test_recall_cards_keep_global_numbering_on_appended_pages(self):
-        articles = [dict(title=f'見出し{i}', display_title=f'見出し{i}', source='配信元')
+        articles = [dict(title=f'見出し{i}', display_title=f'見出し{i}', source='配信元',
+                         detail_points=[f'見出し{i}のニュースでは重要な出来事が報じられました。'])
                     for i in range(20)]
         items = build_feed_items(articles, start=20)
         numbers = [i['feed_number'] for i in items if not i.get('recall')]

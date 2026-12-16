@@ -5,7 +5,8 @@ from recall_cards import build_feed_items
 
 def articles(count):
     return [dict(title=f'ニュース{index}の見出しです', display_title=f'ニュース{index}の見出しです',
-                 source='テスト通信') for index in range(1, count + 1)]
+                 source='テスト通信',
+                 detail_points=[f'ニュース{index}では重要な出来事が起きたと報じられた。']) for index in range(1, count + 1)]
 
 
 class RecallCardsTest(unittest.TestCase):
