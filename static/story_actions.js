@@ -1,5 +1,5 @@
-(() => {
-  const groups = [...document.querySelectorAll('.story-actions')];
+window.__gbInitStoryActions = root => {
+  const groups = () => [...document.querySelectorAll('.story-actions')];
   const saved = () => {
     const items = JSON.parse(localStorage.getItem('bookmarks') || '[]');
     if (!Array.isArray(items)) throw new Error('Invalid bookmarks');
@@ -30,7 +30,7 @@
       list.textContent = 'このブラウザの保存データを読み込めませんでした。';
     }
   };
-  if (panel && opener) {
+  if (panel && opener && !panel.dataset.gbBound) { panel.dataset.gbBound='1';
     opener.addEventListener('click', () => { renderSaved(); panel.showModal(); });
     panel.querySelector('.saved-stories-close').addEventListener('click', () => panel.close());
     panel.addEventListener('click', event => {
@@ -42,7 +42,7 @@
   const sync = () => {
     try {
       const ids = new Set(saved().map(item => item.hash));
-      groups.forEach(group => {
+      groups().forEach(group => {
         const on = ids.has(group.dataset.hash), button = group.querySelector('.story-save');
         button.setAttribute('aria-pressed', String(on));
         button.setAttribute('aria-label', on ? '保存を解除' : 'あとで読むに保存');
@@ -50,7 +50,8 @@
     } catch (_) { /* Storage may be unavailable; report it on the next action. */ }
     renderSaved();
   };
-  groups.forEach(group => {
+  root.querySelectorAll('.story-actions:not([data-gb-bound])').forEach(group => {
+    group.dataset.gbBound='1';
     let timer;
     const message = text => {
       clearTimeout(timer);
@@ -68,7 +69,8 @@
         message(index >= 0 ? '保存を解除しました' : '保存しました');
       } catch (_) { message('このブラウザでは保存できませんでした'); }
     });
-    group.querySelector('.story-share').addEventListener('click', async event => {
+    const shareButton = group.querySelector('.story-share');
+    if (shareButton) shareButton.addEventListener('click', async event => {
       const button = event.currentTarget;
       const url = new URL('/', location.origin);
       url.searchParams.set('article', group.dataset.hash);
@@ -88,6 +90,8 @@
       } finally { button.disabled = false; }
     });
   });
-  addEventListener('storage', event => { if (event.key === 'bookmarks') sync(); });
+  if (!window.__gbStorageBound) { window.__gbStorageBound = true;
+    addEventListener('storage', event => { if (event.key === 'bookmarks') sync(); }); }
   sync();
-})();
+};
+window.__gbInitStoryActions(document);

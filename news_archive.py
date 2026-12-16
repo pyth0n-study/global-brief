@@ -88,7 +88,7 @@ def seed_archive(db_path=None):
     archive_articles(payload['articles'], payload['captured_at'], db_path, update=False)
 
 
-def read_archive(country='', theme='', db_path=None):
+def read_archive(country='', theme='', db_path=None, limit=200, offset=0):
     clauses, args = [], []
     for kind, value in [('country', country), ('theme', theme)]:
         if value:
@@ -97,6 +97,12 @@ def read_archive(country='', theme='', db_path=None):
     query = 'SELECT a.* FROM archive_articles a'
     if clauses:
         query += ' WHERE ' + ' AND '.join(clauses)
-    query += ' ORDER BY COALESCE(published_at,first_seen) DESC,url LIMIT 200'
+    query += ' ORDER BY COALESCE(published_at,first_seen) DESC,url LIMIT ? OFFSET ?'
+    args.extend([int(limit), int(offset)])
     with closing(connect(db_path)) as db:
         return [dict(row) for row in db.execute(query, args)]
+
+
+def count_archive(db_path=None):
+    with closing(connect(db_path)) as db:
+        return db.execute('SELECT COUNT(*) FROM archive_articles').fetchone()[0]

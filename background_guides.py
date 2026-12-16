@@ -25,3 +25,29 @@ def guides_for(country='', theme=''):
     if (not country or country in war['countries']) and (not theme or theme == war['theme']):
         guides.insert(0, war)
     return guides
+
+
+# Article matching for the detail sheet: a guide is shown only when the
+# headline clearly belongs to its country/theme. No match means the sheet
+# says the guide is still being prepared instead of showing an unrelated one.
+_GUIDE_RULES = [
+    ('brazil_elections', ('ブラジル',), ('選挙', '大統領選', '開票')),
+    ('china_trade', ('中国',), ('貿易', 'WTO', '関税', '輸出規制')),
+    ('japan_china_diplomacy', ('日中',), ()),
+]
+
+
+def guide_for_article(article):
+    title = article.get('title') or ''
+    guides = {guide['id']: guide for guide in guides_for()}
+    if 'ロシア' in title and 'ウクライナ' in title:
+        war = [g for g in guides.values() if set(g.get('countries', [])) >= {'russia', 'ukraine'}]
+        if war:
+            return war[0]
+    if '日本' in title and '中国' in title and '日中関係の基本文書' in [g['title'] for g in guides.values()]:
+        return guides.get('japan_china_diplomacy')
+    for guide_id, countries, themes in _GUIDE_RULES:
+        if any(country in title for country in countries) and \
+                (not themes or any(theme in title for theme in themes)):
+            return guides.get(guide_id)
+    return None

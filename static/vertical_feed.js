@@ -2,7 +2,7 @@
 (() => {
   const feed = document.querySelector('main[data-story-feed]');
   if (!feed) return;
-  const stories = [...feed.querySelectorAll('article')];
+  const stories = () => [...feed.querySelectorAll('article')];
   // Story transitions always animate, including visits with an old OFF preference.
   const immersive = feed.dataset.layout === 'immersive';
   // Give the media all space left by this story's actual headline and controls.
@@ -11,7 +11,7 @@
   const fitMedia = () => {
     cancelAnimationFrame(fitFrame);
     fitFrame = requestAnimationFrame(() => {
-      for (const story of stories) {
+      for (const story of stories()) {
         const style = getComputedStyle(story);
         let contentHeight = 0;
         for (const child of story.children) {
@@ -28,20 +28,32 @@
   };
   const sizeObserver = new ResizeObserver(fitMedia);
   sizeObserver.observe(feed);
-  stories.forEach(story => [...story.children].forEach(child => {
-    if (child.matches('h1,nav,.credit,.count,.status,.thinking-teaser')) sizeObserver.observe(child);
-  }));
+  const observeStories = root => root.querySelectorAll('article').forEach(story =>
+    [...story.children].forEach(child => {
+      if (child.matches('h1,nav,.credit,.count,.status,.thinking-teaser')) sizeObserver.observe(child);
+    }));
+  observeStories(feed);
+  // Cards appended by infinite scroll get the same media fitting.
+  new MutationObserver(records => {
+    let added = false;
+    for (const record of records) for (const node of record.addedNodes) {
+      if (node.nodeType === 1 && node.matches('article')) { observeStories(node.parentNode); added = true; }
+    }
+    if (added) fitMedia();
+  }).observe(feed, {childList: true});
   document.fonts?.ready.then(fitMedia);
   fitMedia();
   let locked = false, delta = 0;
-  const current = () => stories.reduce((best, story, i) =>
-    Math.abs(story.offsetTop - feed.scrollTop) < Math.abs(stories[best].offsetTop - feed.scrollTop) ? i : best, 0);
+  const current = list => list.reduce((best, story, i) =>
+    Math.abs(story.offsetTop - feed.scrollTop) < Math.abs(list[best].offsetTop - feed.scrollTop) ? i : best, 0);
   const move = direction => {
-    if (locked || !stories.length) return;
-    const target = Math.max(0, Math.min(stories.length - 1, current() + direction));
-    if (target === current()) return;
+    const list = stories();
+    if (locked || !list.length) return;
+    const from = current(list);
+    const target = Math.max(0, Math.min(list.length - 1, from + direction));
+    if (target === from) return;
     locked = true;
-    const start = feed.scrollTop, end = stories[target].offsetTop;
+    const start = feed.scrollTop, end = list[target].offsetTop;
     // Native smooth scroll can be snapped immediately by the browser.
     // Temporarily release snapping and animate the whole viewport explicitly.
     feed.style.scrollSnapType = 'none';

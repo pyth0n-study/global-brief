@@ -1,4 +1,5 @@
-document.querySelectorAll('[data-term-config]').forEach(quiz => {
+window.__gbInitTermQuizzes = root => {
+root.querySelectorAll('[data-term-config]:not([data-gb-bound])').forEach(quiz => { quiz.dataset.gbBound='1';
   const article = quiz.closest('article');
   const config = JSON.parse(quiz.dataset.termConfig);
   const cover = config.kind === 'history' && article.querySelector('button.history-cover');
@@ -53,3 +54,5 @@ document.querySelectorAll('[data-term-config]').forEach(quiz => {
   article.addEventListener('photo-unavailable', show);
   show();
 });
+};
+window.__gbInitTermQuizzes(document);

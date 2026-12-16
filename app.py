@@ -37,7 +37,7 @@ _social_posts = {}
 def submission_route_guard():
     # Keep legacy/debug routes closed; explicitly expose the article interactions.
     if os.environ.get('ENABLE_LEGACY_APP') != '1' and request.endpoint not in {
-        'submission.home', 'submission.about', 'submission.background', 'static', *SOCIAL_ENDPOINTS
+        'submission.home', 'submission.about', 'submission.background', 'submission.feed_page', 'static', *SOCIAL_ENDPOINTS
     }:
         return 'Not found', 404
     if request.endpoint in SOCIAL_ENDPOINTS:

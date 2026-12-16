@@ -69,6 +69,32 @@ for term, alias, question, options, answer, explanation, source, url in ABBREVIA
                       answer=answer, explanation=explanation, source=source, url=url))
 
 
+# Fallback terms: when a story has no photo and no country/headline quiz,
+# these dictionary entries still produce a quiz automatically. Growing this
+# dictionary grows coverage; each entry is reviewed general knowledge.
+TERMS += [
+    dict(term='GDP', pattern=r'(?<![A-Za-z])GDP(?![A-Za-z])|国内総生産', question='GDPが表すのは？',
+         options=['国の借金の総額', '国内で生み出された付加価値の合計', '輸出額から輸入額を引いた額'], answer=1,
+         explanation='GDP（国内総生産）は、一定期間に国内で生み出された付加価値の合計で、経済の規模や成長を測る代表的な指標です。',
+         source='内閣府：国民経済計算', url='https://www.esri.cao.go.jp/jp/sna/about/about.html'),
+    dict(term='関税', pattern=r'関税', question='関税とは何にかかる税金？',
+         options=['輸入される商品', '国内の給与所得', '海外旅行の航空券'], answer=0,
+         explanation='関税は、外国から輸入される商品にかかる税金です。税率を上げると輸入品の価格が上がりやすくなります。',
+         source='財務省：関税制度', url='https://www.mof.go.jp/policy/customs_tariff/'),
+    dict(term='経済制裁', pattern=r'経済制裁|制裁', question='経済制裁の目的として正しいのは？',
+         options=['相手国の経済活動を制限して圧力をかける', '相手国へ援助を増やす', '自国の通貨を切り下げる'], answer=0,
+         explanation='経済制裁は、貿易や金融取引などを制限して相手国に圧力をかける措置です。',
+         source='外務省：経済制裁', url='https://www.mofa.go.jp/mofaj/gaiko/seisai.html'),
+    dict(term='停戦', pattern=r'停戦', question='停戦とはどういう状態？',
+         options=['戦争が正式に終結した', '戦闘を一時的に止める取り決め', '軍隊を解散した'], answer=1,
+         explanation='停戦は、戦闘を一時的に止める取り決めです。戦争そのものの終結や和平合意とは区別されます。',
+         source='国連：平和維持', url='https://peacekeeping.un.org/en'),
+    dict(term='インフレ', pattern=r'インフレ', question='インフレーション（インフレ）とは？',
+         options=['物価が継続的に上がること', '株価が下がること', '失業率が上がること'], answer=0,
+         explanation='インフレは、モノやサービスの価格が全体として継続的に上がる状態です。お金の価値は相対的に下がります。',
+         source='日本銀行：物価の安定', url='https://www.boj.or.jp/mopo/outline/price_stability.htm'),
+]
+
 def term_quiz_for_article(article):
     # Do not use descriptions: a passing mention need not be the article's topic.
     title = unicodedata.normalize('NFKC', clean_headline(article.get('title', '')))

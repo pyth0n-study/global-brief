@@ -1,0 +1,105 @@
+/* Detail sheet, recall cards, and action simplification.
+   Scroll/snap rules live in immersive_feed.css and vertical_feed.js and are
+   intentionally not touched here. */
+
+.detail-open {
+  min-height: 48px;
+  padding: 13px 26px;
+  border-radius: 30px;
+  background: #d5ebbd;
+  color: #17382b;
+  border: 1px solid #d5ebbd;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.story-like[aria-pressed="true"] { color: #ffb3c2; border-color: #ffb3c2; }
+.story-like[aria-pressed="true"] svg { fill: #ffb3c2; }
+.story-like-count { font-size: 11px; margin-left: 2px; }
+.story-actions .story-like { width: auto; min-width: 44px; padding: 11px 12px; display: flex; gap: 4px; align-items: center; }
+
+.detail-sheet {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(860px, calc(100vw - 24px));
+  max-height: 88dvh;
+  padding: 28px clamp(20px, 4vw, 40px);
+  border: 1px solid #ffffff32;
+  border-radius: 20px;
+  background: #0e222df8;
+  color: #f0f6f4;
+  box-shadow: 0 20px 80px #000a;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.detail-sheet::backdrop { background: #000a; backdrop-filter: blur(5px); }
+.detail-sheet-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.detail-sheet-top h2 { margin: 0; font-size: clamp(20px, 3vw, 28px); line-height: 1.5; }
+.detail-close {
+  flex-shrink: 0;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 5px;
+  font-size: 26px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.detail-section { margin-top: 24px; }
+.detail-section > h3 {
+  margin: 0 0 10px;
+  font-size: 12px;
+  letter-spacing: .14em;
+  color: #c9e7ab;
+}
+.detail-points { margin: 0; padding-left: 1.2em; font-size: 16px; line-height: 1.9; }
+.detail-section p { font-size: 15px; line-height: 1.9; margin: 0 0 10px; }
+.detail-guide-title { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+.detail-guide-pending { color: #bfd0d6; }
+.detail-moments { margin-top: 12px; }
+.detail-moments summary { cursor: pointer; color: #d5ebbd; font-size: 14px; padding: 8px 0; }
+.detail-moment { padding: 10px 0; border-top: 1px solid #ffffff1c; }
+.detail-moment strong { color: #ead2a0; }
+.detail-moment a, .detail-sources a { color: #b8ccc1; font-size: 11px; }
+.detail-sources { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; }
+.detail-credit { margin-top: 26px; padding-top: 14px; border-top: 1px solid #ffffff1c; font-size: 12px; color: #c4ccc6; }
+.detail-credit a { color: inherit; }
+
+/* Recall card: full-screen, roomy, no extra copy. */
+article.recall-card { justify-content: center; }
+.recall-inner { position: relative; z-index: 2; width: 100%; max-width: 900px; margin-inline: auto; }
+.recall-kicker { font-size: 12px; letter-spacing: .2em; color: #c9e7ab; margin-bottom: 18px; }
+.recall-question { margin-bottom: 34px; }
+.recall-question p { font-size: clamp(20px, 3vw, 28px); font-weight: 700; margin: 0 0 16px; }
+.recall-choices { display: grid; gap: 12px; }
+.recall-choices button {
+  min-height: 60px;
+  padding: 16px 20px;
+  border-radius: 14px;
+  font-size: clamp(15px, 2vw, 18px);
+  text-align: left;
+  cursor: pointer;
+}
+.recall-choices button.right { background: #d5ebbd; color: #17382b; border-color: #d5ebbd; }
+.recall-choices button.wrong { border-color: #ffaf91; color: #ffcfba; }
+.recall-choices button:disabled { opacity: .75; cursor: default; }
+.recall-choices button.right:disabled { opacity: 1; }
+.recall-progress { font-size: 12px; color: #c4d3d8; margin-top: 6px; }
+
+/* History cover: centered gold frame, large pill action. */
+.history-cover { align-items: center; text-align: center; }
+.history-cover-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 14px 34px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #e8cf9a, #c9a45c);
+  color: #2a2110;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+/* Infinite scroll end card */
+.feed-end{align-items:flex-start}
