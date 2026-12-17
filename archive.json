@@ -18653,6 +18653,13 @@
         "fingerprint": "d6c463fbde0c9ba9388d9e8c696ab554d49b7676f31da1e39cd6ee28c8caea02",
         "url": "https://www.nikkei.com/article/DGXZQOCB15BFN0V11C26A2000000/",
         "status": "insufficient"
+      },
+      {
+        "day": "2026-12-18",
+        "owner": "50120039958-1",
+        "fingerprint": "b89c115299a1fa1fe8fc0432e6977279acff52adfd07a6d53a679764bccf4294",
+        "url": "https://news.yahoo.co.jp/articles/d08c37c1003a7c819fb81fc225fc61aa015a9de6",
+        "status": "reserved"
       }
     ]
   },
