@@ -17356,7 +17356,12 @@
       "published_at": "2026-12-16 16:17:44",
       "first_seen": "2026-12-17T06:08:53.235640+00:00",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000002-ann-000-1-view.jpg?exp=10800",
-      "watch_point": null
+      "watch_point": {
+        "text": "フランスやウクライナなど有志国は16日、ミサイル攻撃などに対抗するため低コストで大量生産できる新たな迎撃システムを来年中に稼働させる方針を確認しました。",
+        "evidence": "フランスやウクライナなど有志国は16日、ミサイル攻撃などに対抗するため低コストで大量生産できる新たな迎撃システムを来年中に稼働させる方針を確認しました。",
+        "generated_at": "2026-12-17T17:57:56.688477+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://news.yahoo.co.jp/articles/d32928cbfddc14ff93af79ce491ea59f8da496bf",
@@ -18659,7 +18664,7 @@
         "owner": "50120039958-1",
         "fingerprint": "b89c115299a1fa1fe8fc0432e6977279acff52adfd07a6d53a679764bccf4294",
         "url": "https://news.yahoo.co.jp/articles/d08c37c1003a7c819fb81fc225fc61aa015a9de6",
-        "status": "reserved"
+        "status": "accepted"
       }
     ]
   },
