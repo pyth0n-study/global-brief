@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T21:14:34.079348+00:00",
-  "count": 1703,
+  "updated_at": "2026-12-17T06:08:53.253910+00:00",
+  "count": 1723,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -17257,6 +17257,206 @@
         "generated_at": "2026-12-16T21:14:39.977008+00:00",
         "model": "gemini-3.5-flash-lite"
       }
+    },
+    {
+      "url": "https://jp.wsj.com/articles/u-s-envoys-oversee-largest-ukraine-russia-prisoner-swap-c35718e9",
+      "title": "米特使、ウクライナ戦争最大の捕虜交換を監督",
+      "description": "米特使のクシュナー氏とウィットコフ氏はベラルーシを訪問し、ウクライナ戦争で最大規模の捕虜交換の監督に当たった。",
+      "source": "Wsj日本版",
+      "published_at": "2026-12-16 16:32:00",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/08eecbaf4b04264afb1a76c4008b9f940cc8c273",
+      "title": "習主席、米国訪問終え帰国の途(共同通信)",
+      "description": "【マイアミ共同】米南部マイアミを訪問中の中国の習近平国家主席は16日、米国訪問の日程を終え、帰国の途に就いた。新華社が伝えた。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 15:38:49",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/3f0c05da9a0b1a2021cb8f5041d26c9b68654821",
+      "title": "米警察がエヌビディア半導体回収 320億円相当、盗難被害(共同通信)",
+      "description": "【ワシントン共同】米西部カリフォルニア州フォンタナの警察当局は15日、盗まれた貨物車2台の中から半導体大手エヌビディアの半導体を発見し、回収したとX（旧ツイッター）で発表した。推定価格は2億ドル（約3",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 15:20:24",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/4d0a801d2356292da9d860ab8e036de0e2044a2e",
+      "title": "今日の歴史（12月17日）(聯合ニュース)",
+      "description": "1949年：日本と通商協定批准1962年：大統領中心制と国会一院制を骨子とした第5回改憲案が国民投票により78.8％の賛成多数で可決1963年：第3共和国が樹立され、朴正熙（パク・チョンヒ）氏が第5代",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 15:00:01",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/6a30a9409db1cc1197fdb9ef9d28ce067d634f43",
+      "title": "米国の4州、AI大手を提訴 安全立証前の公開停止要求(共同通信)",
+      "description": "【ニューヨーク共同】米東部ロードアイランド州や西部ニューメキシコ州など4州の司法長官は16日、オープンAIやディープシークなど米国と中国の大手人工知能（AI）企業を相手取り、安全性を立証するまで高リス",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 15:15:43",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/a87b6b5250a055ba7880ccf8caa0d99e518eff56",
+      "title": "タイ国王の母に「最後の別れ」 去年10月に死去 各国代表と共に秋篠宮ご夫妻も参列(テレビ朝日系（ANN）)",
+      "description": "タイで去年亡くなった国王の母の火葬が行われ、秋篠宮ご夫妻が参列されました。 ワチラロンコン国王の母であるシリキット王太后は去年10月、93歳で亡くなりました。 16日、「火葬の儀」が行われ、各国の王室",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 16:40:43",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000003-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/abb1c41e12d92e75c9faf941fe0cd2b8717e727b",
+      "title": "米4州が米中のAI大手を提訴(共同通信)",
+      "description": "【ニューヨーク共同】米東部ロードアイランド州など4州は16日、オープンAIやディープシークなど米中の大手人工知能（AI）企業を相手取り、安全性を立証するまで高リスクなAIの訓練や公開を停止するよう求め",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 14:34:25",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/b3ed8afe309eb3b0ea11189b4e3b968be5ca5138",
+      "title": "AI規制めぐる“隔たり”鮮明に…“全面公開”G20閉幕 “非公開”米中会談の成果は(テレビ朝日系（ANN）)",
+      "description": "",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 14:48:17",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-90206819-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/c57e7029e5cecc7d703ff5fee040f32af8476caa",
+      "title": "ロシア・ウクライナが捕虜交換 2日間で2千人余が解放 年内にさらに700人(テレビ朝日系（ANN）)",
+      "description": "ロシアとウクライナが先月合意した大規模な捕虜交換が2日続けて行われ、前日に続いてさらに双方から500人余りが解放されました。 16日、ベラルーシとウクライナの国境で行われた捕虜交換にはアメリカからウィ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 16:09:45",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000001-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/d08c37c1003a7c819fb81fc225fc61aa015a9de6",
+      "title": "有志国 新防空システム来年稼働へ ゼレンスキー大統領パリ訪問 欧州の「自立」訴え(テレビ朝日系（ANN）)",
+      "description": "フランスやウクライナなど有志国は16日、ミサイル攻撃などに対抗するため低コストで大量生産できる新たな迎撃システムを来年中に稼働させる方針を確認しました。 ゼレンスキー大統領は16日、パリを訪問し、7月",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 16:17:44",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000002-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/d32928cbfddc14ff93af79ce491ea59f8da496bf",
+      "title": "イスラエル軍 シリアで国連施設を砲撃 3人死亡「意図しない着弾で遺憾」原因調査へ(テレビ朝日系（ANN）)",
+      "description": "イスラエル軍は部隊が駐留するシリアの南部で国連施設に誤って砲撃したと発表しました。少なくとも3人が死亡しています。 イスラエル軍は16日、シリア南部での作戦中に発射された砲弾が誤って国連施設に命中した",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-16 17:12:42",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/46b379912768895068ca964456470a65",
+      "title": "米4州 OpenAIなどAI大手を提訴",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-16 16:15:26",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/5c6533399fdcb1b33476b0d0e3181676",
+      "title": "イスラエル軍 シリアで誤射3人死亡",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-16 18:05:15",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/9356bb90a4f21395db15b2980b16cbda",
+      "title": "露の外国兵採用工作を検知 米AI3社",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-16 15:31:01",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/b206b879aa98a7fb13932a0f96ef9bd5",
+      "title": "露とウが捕虜交換 計2004人解放",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-16 14:38:42",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGM16C750W6A211C2000000/",
+      "title": "台湾外交部、トランプ発言巡る中国の発表批判 「事実ねじ曲げている」",
+      "description": "【台北=羽田野主】台湾外交部（外務省）は16日に談話を出し、トランプ米大統領が「米国の対台湾政策は変わらない。台湾地区の指導者の考え方や行動を支持しな",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-16 14:19:44",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4043758016122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=463&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=e201f5c71c029f798e59452353934608",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGN1900Z0Z11C26A1000000/",
+      "title": "中国の人工衛星、宇宙でミサイル迎撃実験の疑い 米中ロで進む軍事利用",
+      "description": "【ヒューストン=赤木俊介】大国による人工衛星の軍事利用が広がっている。米中ロは人工衛星を使った兵器を開発中で、中国は10月に宇宙兵器の実験を実施した。人工衛星が偵察や通信だけではなく兵器として使用される現実味が増している。中国が宇宙兵器実験、米司令官「ベールは取り払われた」「宇宙空間から兵器を使う大胆さに驚かされた」。米太平洋軍のパパロ司令官は5日の講演で、中国が防空・ミサイル防衛に使う宇宙",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-16 17:49:24",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4007585009122026000000-1.png?ixlib=js-3.8.0&w=696&h=391&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=5ce3730328f57e1b7fdec66f01fdb46f",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR16BCW0W6A211C2000000/",
+      "title": "英BBC受信料、視聴しない世帯も負担へ 「ネトフリ課税」は断念",
+      "description": "【ロンドン=千葉大史、藤生貴子】英政府は16日、公共放送BBCの収益確保へ新たな受信料の徴収策を発表した。2028年からテレビを視聴しない人も含めた全世帯に支払い義務を課す。反発を招いた米ネットフリックスなど動画配信サービス利用者からの徴収は断念した。若年層のテレビ離れや動画配信サービス普及に対応する。現在はテレビの視聴者やBBCの動画配信サービスの利用者に年180ポンド（約3万7000円）の",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-16 15:59:50",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4043533016122026000000-2.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=36db4f495f691ba0c27b3fac79d26e4b",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR16CER0W6A211C2000000/",
+      "title": "ロシア政府系機関、核使用の是非を世論調査 独立系メディア",
+      "description": "ロシア政府系調査機関の全ロシア世論調査センターがウクライナ侵略での勝利を念頭に、核兵器使用の是非を国民に問う非公開の調査を始めた。ロシア独立系メディアのモスクワ・タイムズが16日、入手した調査画面などを基に報じた。プーチン政権が核使用を巡る国内世論の許容度を探っている可能性がある。調査では「ロシアは勝利を収めるために核兵器を使用してもよい」と「いかなる状況で",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-16 15:44:49",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4043872016122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=493&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=15580187349e336cd290e2f3fbcd5ff3",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR16CNZ0W6A211C2000000/",
+      "title": "駐米英大使の機密文書流出か、「米ロ首脳の友情がウクライナ和平阻害」",
+      "description": "【ロンドン=千葉大史】英紙タイムズは15日、ターナー駐米英大使がバーナム英首相向けの機密文書でトランプ米大統領とロシアのプーチン大統領の「友情」がウクライナ和平を阻害していると説明したと報じた。英政府は流出の経緯について調査を始めた。同紙によると、文書は20カ国・地域首脳会議（G20サミット）前の概況説明の資料として作成された。11月の米中間選挙大敗後のトランプ氏は「レームダック（死に体）とい",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-16 17:54:40",
+      "first_seen": "2026-12-17T06:08:53.235640+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4044000016122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=e0b0aecedf095cf30d4cd138ca445349",
+      "watch_point": null
     }
   ],
   "watch_trial": {
@@ -18488,17 +18688,6 @@
         "source": "Wikidata",
         "url": "https://www.wikidata.org/w/index.php?title=Q12638&oldid=2568003860"
       },
-      "Q1065": {
-        "qid": "Q1065",
-        "label": "国際連合",
-        "description": "政府間組織",
-        "fetched_at": "2026-12-04T13:27:49.434495+00:00",
-        "english_label": "United Nations",
-        "revision": 2577351222,
-        "fetched_day": "2026-12-04",
-        "source": "Wikidata",
-        "url": "https://www.wikidata.org/w/index.php?title=Q1065&oldid=2577351222"
-      },
       "Q7184": {
         "qid": "Q7184",
         "label": "北大西洋条約機構",
@@ -18589,19 +18778,30 @@
         "fetched_day": "2026-12-16",
         "source": "Wikidata",
         "url": "https://www.wikidata.org/w/index.php?title=Q5440396&oldid=2547029892"
+      },
+      "Q1065": {
+        "qid": "Q1065",
+        "label": "国際連合",
+        "description": "政府間組織",
+        "fetched_at": "2026-12-17T06:08:53.262182+00:00",
+        "english_label": "United Nations",
+        "revision": 2583569023,
+        "fetched_day": "2026-12-17",
+        "source": "Wikidata",
+        "url": "https://www.wikidata.org/w/index.php?title=Q1065&oldid=2583569023"
       }
     },
     "lookups": {
+      "AI": {
+        "checked_at": "2026-12-17T06:08:53.262182+00:00",
+        "status": "unresolved"
+      },
       "VW": {
         "checked_at": "2026-12-16T21:14:34.085724+00:00",
         "status": "unresolved"
       },
       "ICC": {
         "checked_at": "2026-12-16T06:00:23.482161+00:00",
-        "status": "unresolved"
-      },
-      "AI": {
-        "checked_at": "2026-12-15T10:10:18.686715+00:00",
         "status": "unresolved"
       },
       "ビビアン・トー": {
