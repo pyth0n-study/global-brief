@@ -37,7 +37,8 @@ class PublicFeedTests(unittest.TestCase):
         with patch('submission.load_home_feed', return_value=payload):
             html = app.test_client().get('/').get_data(as_text=True)
         self.assertIn('https://example.com/photo.jpg', html)
-        self.assertIn('class="detail-open"', html)
+        self.assertIn('class="headline-detail-open"', html)
+        self.assertNotIn('class="detail-open"', html)
         self.assertIn('inline-quiz', html)
         self.assertIn('data-layout="immersive"', html)
         self.assertNotIn('背景資料 · 新着ニュースではありません', html)

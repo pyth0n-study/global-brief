@@ -2,17 +2,9 @@
    Scroll/snap rules live in immersive_feed.css and vertical_feed.js and are
    intentionally not touched here. */
 
-.detail-open {
-  min-height: 48px;
-  padding: 13px 26px;
-  border-radius: 30px;
-  background: #d5ebbd;
-  color: #17382b;
-  border: 1px solid #d5ebbd;
-  font-weight: 700;
-  font-size: 14px;
-  cursor: pointer;
-}
+/* The headline itself opens the detail sheet (no "詳しく" button). */
+.headline-detail-open { cursor: pointer; }
+.headline-detail-open:focus-visible { outline: 3px solid #d3edb8; outline-offset: 3px; }
 
 .story-like[aria-pressed="true"] { color: #ffb3c2; border-color: #ffb3c2; }
 .story-like[aria-pressed="true"] svg { fill: #ffb3c2; }
@@ -118,8 +110,7 @@ main[data-layout="immersive"]>article.has-photo.wide-photo>img {
   main[data-layout="immersive"]>article.has-photo.wide-photo>img { width: 100%; margin-inline: 0; }
   article.has-photo.wide-photo::before { display: none; }
 }
-/* Square button, matching the other actions. */
-.detail-open { border-radius: 0; }
+/* Square close button, matching the other actions. */
 .detail-close { border-radius: 0; }
 /* Readable sheet: clear sections with spacing and dividers. */
 .detail-sheet { padding: 32px clamp(22px, 4vw, 44px) 36px; }

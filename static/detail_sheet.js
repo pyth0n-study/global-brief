@@ -1,11 +1,17 @@
 window.__gbInitDetail = root => {
-  // Detail sheet ("詳しく"): open, close via ×, backdrop click, and Esc
-  // (native <dialog> behavior).
+  // Detail sheet: opened by tapping the headline (no separate button),
+  // closed via ×, backdrop click, and Esc (native <dialog> behavior).
   root.querySelectorAll('[data-detail-open]:not([data-gb-bound])').forEach(button => {
     const sheet = document.getElementById(button.dataset.detailOpen);
     if (!sheet) return;
     button.dataset.gbBound='1';
     button.addEventListener('click', () => sheet.showModal());
+    button.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        sheet.showModal();
+      }
+    });
     sheet.querySelector('.detail-close').addEventListener('click', () => sheet.close());
     sheet.addEventListener('click', event => {
       const rect = sheet.getBoundingClientRect();
