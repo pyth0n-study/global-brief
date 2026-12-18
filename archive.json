@@ -19073,6 +19073,13 @@
         "url": "https://news.yahoo.co.jp/articles/e2cdc2a39ef4bd6126a852bef021c568d5b77293",
         "status": "failed",
         "http_status": 503
+      },
+      {
+        "day": "2026-12-19",
+        "owner": "50352871390-1",
+        "fingerprint": "5fc4ee14742c43684d43418a85f3d1198c05b3cdfae2f4e69a406ea66f003afd",
+        "url": "https://news.yahoo.co.jp/articles/322bd5c15e0349c4474f9d6bd0260c47714fb533",
+        "status": "reserved"
       }
     ]
   },
