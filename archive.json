@@ -17901,7 +17901,12 @@
       "published_at": "2026-12-18 05:05:00",
       "first_seen": "2026-12-18T17:45:39.981592+00:00",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00080083-chosun-000-8-view.jpg?exp=10800",
-      "watch_point": null
+      "watch_point": {
+        "text": "韓国の進歩（革新）系与党「共に民主党」が、半導体好況に伴う税収の上振れ分を全国民に「Kボーナス」「国民配当金」の形で支給する案を検討している。",
+        "evidence": "韓国の進歩（革新）系与党「共に民主党」が、半導体好況に伴う税収の上振れ分を全国民に「Kボーナス」「国民配当金」の形で支給する案を検討している。",
+        "generated_at": "2026-12-18T17:45:49.885660+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://news.yahoo.co.jp/articles/3db7df17be5666fd56ce0145fac355fd164600f2",
@@ -19079,7 +19084,7 @@
         "owner": "50352871390-1",
         "fingerprint": "5fc4ee14742c43684d43418a85f3d1198c05b3cdfae2f4e69a406ea66f003afd",
         "url": "https://news.yahoo.co.jp/articles/322bd5c15e0349c4474f9d6bd0260c47714fb533",
-        "status": "reserved"
+        "status": "accepted"
       }
     ]
   },
