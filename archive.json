@@ -18865,6 +18865,13 @@
         "fingerprint": "b89c115299a1fa1fe8fc0432e6977279acff52adfd07a6d53a679764bccf4294",
         "url": "https://news.yahoo.co.jp/articles/d08c37c1003a7c819fb81fc225fc61aa015a9de6",
         "status": "accepted"
+      },
+      {
+        "day": "2026-12-18",
+        "owner": "50233668444-1",
+        "fingerprint": "f3f7bececdb66bd8255778b5fce96ef374919dd213ee7e07d4962676ab823e90",
+        "url": "https://news.yahoo.co.jp/articles/e2cdc2a39ef4bd6126a852bef021c568d5b77293",
+        "status": "reserved"
       }
     ]
   },
