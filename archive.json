@@ -19285,6 +19285,13 @@
         "fingerprint": "5fc4ee14742c43684d43418a85f3d1198c05b3cdfae2f4e69a406ea66f003afd",
         "url": "https://news.yahoo.co.jp/articles/322bd5c15e0349c4474f9d6bd0260c47714fb533",
         "status": "accepted"
+      },
+      {
+        "day": "2026-12-19",
+        "owner": "50448968905-1",
+        "fingerprint": "6a86a85bb754a3276f37204f8a99038d18382ae8e3ac06812094c25d119a3eca",
+        "url": "https://www.nikkei.com/article/DGXZQOGR148XS0U6A211C2000000/",
+        "status": "reserved"
       }
     ]
   },
