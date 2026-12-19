@@ -19497,6 +19497,27 @@
         "fingerprint": "6a86a85bb754a3276f37204f8a99038d18382ae8e3ac06812094c25d119a3eca",
         "url": "https://www.nikkei.com/article/DGXZQOGR148XS0U6A211C2000000/",
         "status": "accepted"
+      },
+      {
+        "day": "2026-12-20",
+        "owner": "50515649535-1",
+        "fingerprint": "5e705290c411aeb2a94aeb2482fa6ad9a8ea90aaa0f59135dff7659d74195e35",
+        "url": "https://www.cnn.co.jp/usa/35256646.html",
+        "status": "reserved"
+      },
+      {
+        "day": "2026-12-20",
+        "owner": "50515649535-1",
+        "fingerprint": "29b926c71bb3674d81db7a5f5578ca0d0631d5a32bf837251f0bfdb68e657362",
+        "url": "https://news.yahoo.co.jp/articles/a512c24657514649dabecf62bfe12135162af86c",
+        "status": "reserved"
+      },
+      {
+        "day": "2026-12-20",
+        "owner": "50515649535-1",
+        "fingerprint": "36f86b9583398d933490a99cd177782af2d3714d7488f237af1a357625581297",
+        "url": "https://news.yahoo.co.jp/articles/ee73224f20b43a43297f0d00d0698967e0c80d9c",
+        "status": "reserved"
       }
     ]
   },
