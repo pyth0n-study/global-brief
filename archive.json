@@ -18471,7 +18471,12 @@
       "published_at": "2026-12-19 05:08:00",
       "first_seen": "2026-12-19T17:11:51.743946+00:00",
       "image": "https://www.cnn.co.jp/storage/2026/12/19/5e38c32e5b17226f6ac22caa8b4b907e/2026-07-31t200758z-16775392-rc27pmayep67-rtrmadp-3-usa-trump.jpg",
-      "watch_point": null
+      "watch_point": {
+        "text": "それでもトランプ政権は意に介さず、今度はキューバで同じ手を打つことを検討している様子だ。",
+        "evidence": "それでもトランプ政権は意に介さず、今度はキューバで同じ手を打つことを検討している様子だ。",
+        "generated_at": "2026-12-19T17:11:57.169817+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     }
   ],
   "watch_trial": {
@@ -19503,21 +19508,22 @@
         "owner": "50515649535-1",
         "fingerprint": "5e705290c411aeb2a94aeb2482fa6ad9a8ea90aaa0f59135dff7659d74195e35",
         "url": "https://www.cnn.co.jp/usa/35256646.html",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-20",
         "owner": "50515649535-1",
         "fingerprint": "29b926c71bb3674d81db7a5f5578ca0d0631d5a32bf837251f0bfdb68e657362",
         "url": "https://news.yahoo.co.jp/articles/a512c24657514649dabecf62bfe12135162af86c",
-        "status": "reserved"
+        "status": "failed",
+        "http_status": 503
       },
       {
         "day": "2026-12-20",
         "owner": "50515649535-1",
         "fingerprint": "36f86b9583398d933490a99cd177782af2d3714d7488f237af1a357625581297",
         "url": "https://news.yahoo.co.jp/articles/ee73224f20b43a43297f0d00d0698967e0c80d9c",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
