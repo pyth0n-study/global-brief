@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:45:39.998481+00:00",
-  "count": 1783,
+  "updated_at": "2026-12-19T05:28:16.453885+00:00",
+  "count": 1803,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -18067,6 +18067,206 @@
       "first_seen": "2026-12-18T17:45:39.981592+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4053138018122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=4c0355b5ccd72dcb455b99f46af8014e",
       "watch_point": null
+    },
+    {
+      "url": "https://jp.wsj.com/articles/why-u-s-allies-want-nuclear-powered-subs-3bd7eb46",
+      "title": "米同盟国が原子力潜水艦を求める理由",
+      "description": "",
+      "source": "Wsj日本版",
+      "published_at": "2026-12-18 14:16:00",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/1d0a5e066c20b79c41e559e8be1027afad694167",
+      "title": "「高市首相の取り組みを支持」 米当局者、安保3文書を評価、日米同盟の近代化を強調(産経新聞)",
+      "description": "【ワシントン＝杉本康士】米当局者は18日、日本政府が閣議決定した新たな国家安全保障戦略など安保関連3文書について「私たちは高市首相の侵略抑止に向けた取り組みを支持する」と表明した。産経新聞の取材に対し",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-18 15:13:24",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000000-san-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/39f252626f42f23d5ffdd8d898c24c7821c3ba36",
+      "title": "中国外務省、3文書改定に反発する談話発表(共同通信)",
+      "description": "【北京共同】中国外務省は18日、日本政府が安全保障関連3文書を改定したことに関し「専守防衛の原則から著しく逸脱し、地域の平和と安定を脅かしている」と非難する談話を発表した。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-18 15:00:12",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/73a74feaa5d06fe4c970af6e886b71fae5984502",
+      "title": "今日の歴史（12月19日）(聯合ニュース)",
+      "description": "1932年：中国・上海で日本軍に爆弾を投げつけた独立運動家の尹奉吉（ユン・ボンギル）が日本の金沢市で銃殺1949年：李承晩（イ・スンマン）氏を支援するため右翼の若者らが大韓青年団結成1962年：スイス",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-18 15:00:02",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/8d6ed0ed120846395a7428a9e668349717413396",
+      "title": "マカオ当局がコタイ地区のIR併設カジノ対象に抜き打ち検査実施…冬のホリデーシーズン控え(マカオ新聞)",
+      "description": "マカオ司法警察局は12月16日、カジノ規制を所管する博彩監察協調局（DICJ）と合同で、同月15日夜にコタイ地区にある2つの統合型リゾート（IR）併設カジノを対象とした抜き打ち検査を実施したと発表した",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-18 13:30:00",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00015004-macau-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/c10e35ce9f47671311930196082e02ed939e77d3",
+      "title": "専守防衛を逸脱と中国 「軍拡の道開かれた」(共同通信)",
+      "description": "【北京共同】中国外務省は18日、安全保障関連3文書を改定した日本政府を非難し「専守防衛の原則から著しく逸脱し、地域の平和と安定を脅かしている」とする談話を発表した。国営通信新華社は、防衛費が大幅に増額",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-18 15:27:46",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/c1570f07435a15a1874155bfaf2b8d1d0cc49c71",
+      "title": "フィリピンのドゥテルテ副大統領、罷免され公職追放 2028年大統領選に出られず(BBC News)",
+      "description": "フィリピン上院は17日、説明のつかない財産を蓄積したとして弾劾裁判にかけていたサラ・ドゥテルテ副大統領（48）に対し、有罪の評決を言い渡した。ドゥテルテ氏は罷免され、公職に就くことを禁止された。202",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-18 13:56:00",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-59815175-bbc-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/c46ee4792979851a2bbea0bda9f52b94368ded15",
+      "title": "民家に侵入しようとした体長4.5メートルの巨大ヘビ...太すぎる体が鉄格子に挟まり、まさかの事態に(ニューズウィーク日本版)",
+      "description": "タイの首都バンコクのバンボン地区で、巨大なニシキヘビが民家の鉄製の門に挟まる騒動が発生した。タイの大手メディア「タイラット」が12月14日、現場の映像を公開した。【映像】体長4.5メートルの巨大ヘビが",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-18 13:00:39",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00010021-newsweek-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/e35fb5211466f94c1b45a332fa0ac925a45a6378",
+      "title": "子ども7人 女性8人死亡 不法移民船がイタリアの島で転覆 死者不明今年1200人超(テレビ朝日系（ANN）)",
+      "description": "アフリカからの不法移民を乗せたボートが地中海で転覆し、子ども7人、女性8人が死亡しました。同じルートの死者・不明者は今年だけで1200人を超えています。 ロイター通信によりますと、18日の午前1時ごろ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-18 17:07:12",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/2c08f748a03f0041824ce302bfe4b818",
+      "title": "米当局者 日本の安保3文書を評価",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-18 16:23:00",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/7cd725f6972b729d0ec56af44c32595b",
+      "title": "中国で15年以来のMERS確認 1人死亡",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-18 15:18:44",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/86e1a9ef99d8d50c948653ac2a78efe4",
+      "title": "日本の安保3文書改定に露「軍事化」",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-18 13:48:28",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/c4fc37896fd679df92f5374440eb3e29",
+      "title": "米大統領 日本の防衛費に異論なしか",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-18 13:33:52",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/c9870ce8a7bbf7b4dcf5c790a759e7ef",
+      "title": "ペルー大使公邸事件30年 残る貧困",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-18 13:27:41",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.cnn.co.jp/fringe/35256622.html",
+      "title": "人体で最大、新しい「器官」を発見？ 18年米研究",
+      "description": "「人体の新しい器官を発見した」――。米ニューヨーク大学などの研究チームが、体内の「間質」と呼ばれる空間の構造と分布に関する詳細を研究し、2018年にそんな論文を発表した。人体で最大の器官かもしれないとの見方も示していたが、この説に対して異論を唱える専門家もいた。 間質は、全身の組織と組織の間の液体で満たされた空間をさす。間質組織や間質液については従来から知られていたが、この研究では、それまで認識され...",
+      "source": "Cnn",
+      "published_at": "2026-12-18 13:06:00",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://www.cnn.co.jp/storage/2026/12/18/6b6751d6933088d8b5b39a689cdbe2ca/180327112034-new-human-organ-interstitium.jpg",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOCB18CHY0Y6A211C2000000/",
+      "title": "ロシア、「明白な軍事化」 安保3文書改定で非難",
+      "description": "ロシアのペスコフ大統領報道官は18日、日本の安全保障関連3文書の改定による防衛費増額などについて「軍事化のプロセスであることは明白だ」と非難した。日本側のこうした動きを「考慮に入れている」とも述べた。ロシア紙イズベスチヤ（電子版）が伝えた。ペスコフ",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-18 13:05:52",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4057258018122026000000-2.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=db027cf74bd14f411b48f6215f6a8dad",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOCB18CQS0Y6A211C2000000/",
+      "title": "中国でMERS感染者3人 新疆ウイグル自治区、1人は死亡",
+      "description": "【北京=共同】中国新疆ウイグル自治区ウルムチ市の疾病予防コントロールセンターは18日、同市内で3人の中東呼吸器症候群（MERS）感染者が出たと発表した。うち女性1人は重い合併症を患い、死亡した。3人は11月30日以降に相次いで原因不明の肺炎症状が確認さ",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-18 13:59:17",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4057409018122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=4a2bb851777ab8b1ade79df1f302cc80",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOCD132840T11C26A2000000/",
+      "title": "シンガポール、中立外交に試練 へニー・センダー氏",
+      "description": "シンガポールは一貫して東洋と西洋を結ぶ橋渡し役という中立的な国家像を打ち出してきた。自らを東南アジア諸国連合（ASEAN）加盟国の模範であり、同地域の代弁者とも位置づけてきた。発言に説得力を与えるのが、政府系投資機関が保有する数千億ドルの資産だ。資金はアジア各地に投資され、各国は感謝してきた。ローレンス・ウォン首相も、建国の父リー・クアンユー初代首相の長男であるリー・シェンロン前首相も、太平",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-18 17:00:00",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022955013122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=915&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=a519157d16b5bc9d4beac63cdcbac4ea",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGM26AAV0W6A121C2000000/",
+      "title": "50代の「配達詩人」が描くデリバリーの苦労と希望 『低処飛行』",
+      "description": "「翼を広げたら高く飛ばないといけないと誰が言ったのか。低い場所を飛ぶのも飛行だ」。こんな一節から始まる詩を冒頭に収めた詩集『低処飛行』が2026年に話題となった。作者の王計兵氏はネットで注文した食事などを電動バイクで運ぶデリバリーサービスの配達員。7月に中国の文学界で権威があるとされる魯迅文学賞の詩歌部門に選ばれ、中国では「外売（配達）詩人」と呼ばれる。中国メディアによると、王氏は1969年",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-18 17:00:00",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3943889027112026000000-1.png?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=3e578849f186441874ec9a300f7c0820",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR148XS0U6A211C2000000/",
+      "title": "大工の道から中銀の｢頭脳｣に ECB次期専務理事、ブルネルマイヤー氏",
+      "description": "2027年6月、欧州中央銀行（ECB）の専務理事に就任する。16日の欧州連合（EU）首脳会議で選ばれ、チーフエコノミストを引き継ぐ予定だ。欧州議会の公聴会で「物価安定で信頼を得ることが強靱（きょうじん）な欧州への貢献になる」と決意を示した。ドイツ・バイエルン州で大工を家業とする家に生まれ、16歳まで父の後を継ぐ予定だった。東西ドイツの経済格差に疑問を持ち経済学の道に。1999年から米プリンスト",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-18 17:00:00",
+      "first_seen": "2026-12-19T05:28:16.434530+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4031003015122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=463&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=e5cb7d3fb27014ff1d89b7adba1c3bdf",
+      "watch_point": null
     }
   ],
   "watch_trial": {
@@ -19424,6 +19624,10 @@
       }
     },
     "lookups": {
+      "ニー・センダー": {
+        "checked_at": "2026-12-19T05:28:16.461332+00:00",
+        "status": "unresolved"
+      },
       "パン・ヨンチョル": {
         "checked_at": "2026-12-18T17:45:40.005039+00:00",
         "status": "unresolved"
@@ -19537,6 +19741,6 @@
         "status": "unresolved"
       }
     },
-    "deferred_until": "2026-12-18T18:45:40.005039+00:00"
+    "deferred_until": "2026-12-19T06:28:16.461332+00:00"
   }
 }
