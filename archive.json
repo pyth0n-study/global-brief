@@ -18266,7 +18266,12 @@
       "published_at": "2026-12-18 17:00:00",
       "first_seen": "2026-12-19T05:28:16.434530+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4031003015122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=463&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=e5cb7d3fb27014ff1d89b7adba1c3bdf",
-      "watch_point": null
+      "watch_point": {
+        "text": "16日の欧州連合（EU）首脳会議で選ばれ、チーフエコノミストを引き継ぐ予定だ。",
+        "evidence": "16日の欧州連合（EU）首脳会議で選ばれ、チーフエコノミストを引き継ぐ予定だ。",
+        "generated_at": "2026-12-19T05:28:22.366457+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     }
   ],
   "watch_trial": {
@@ -19291,7 +19296,7 @@
         "owner": "50448968905-1",
         "fingerprint": "6a86a85bb754a3276f37204f8a99038d18382ae8e3ac06812094c25d119a3eca",
         "url": "https://www.nikkei.com/article/DGXZQOGR148XS0U6A211C2000000/",
-        "status": "reserved"
+        "status": "accepted"
       }
     ]
   },
