@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T05:19:11.993815+00:00",
-  "count": 1843,
+  "updated_at": "2026-12-20T17:24:57.007250+00:00",
+  "count": 1863,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -18677,6 +18677,206 @@
       "first_seen": "2026-12-20T05:19:11.976767+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4058511019122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=f2125de17c4ae96e06e025c04e828e4c",
       "watch_point": null
+    },
+    {
+      "url": "https://jp.wsj.com/articles/putin-loves-trumps-latest-peace-gambitand-europe-is-spooked-39b505c2",
+      "title": "トランプ新和平案にプーチン氏は上機嫌 欧州は戦々恐々",
+      "description": "米特使が欧州大陸の安全保障を見直す案をロシアに打診。同盟国からは「米国は今もわれわれの味方なのか」と疑問の声が上がった。",
+      "source": "Wsj日本版",
+      "published_at": "2026-12-20 04:35:00",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/0d11fcf93e9a5257ee54175f3caf5654aa959d36",
+      "title": "ネタニヤフ前首相が呼びかけイスラエル新政権に抗議デモ 米国は1兆円余の武器売却へ(テレビ朝日系（ANN）)",
+      "description": "イスラエルで新政権の発足から1週間余り、ネタニヤフ前首相が呼び掛けた反政府デモで激しい衝突が起きるなど、国内の対立が深まっています。 イスラエルの商業都市テルアビブでは19日、新政権に抗議するデモが行",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 03:13:03",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000018-ann-000-1-thumb.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/2f752512b8e5518c855043209ad621e30ca09052",
+      "title": "米紙が報じる「日本製鉄のUSスチール買収から1年 猛反対した米側の態度に訪れた“大きな変化”」(クーリエ・ジャポン)",
+      "description": "猛反対を押し切り、日本製鉄がUSスチールを買収してから1年が経った。工場閉鎖や雇用喪失を危惧していた現地の空気は一変し、巨額投資と日本人エンジニアたちの緻密な現場改善により、老朽化した製鉄所にかつてな",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 05:15:00",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000006-courrier-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/3af43b4ce99161737a09a2b3ac7aa0573f08cdd3",
+      "title": "東武特急「日光詣スペーシア」 台北駅での展示を延長 来年8月まで／台湾(中央社フォーカス台湾)",
+      "description": "（台北中央社）台北駅東側の広場に展示されている東武特急「日光詣スペーシア」の先頭車両について、台湾鉄路（台鉄）は20日までに、展示期間を来年8月まで延長すると発表した。車両の展示は台鉄と東武鉄道の友好",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 04:44:32",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000001-ftaiwan-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/44c44ac83c5ffc390092a9046e14a14dd9a13555",
+      "title": "テスラの無人タクシー、「回避行動」後に防護壁に衝突…事故地域での運行を中断(ハンギョレ新聞)",
+      "description": "15日（現地時間）、米国テキサス州オースティン郊外で、テスラのロボタクシー（無人タクシー）「サイバーキャブ（Cybercab）」が道路のガードレール（防護壁）に衝突する事故を起こした。現地警察は、今回",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 04:09:08",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00057988-hankyoreh-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/5b72699e219fab35c3d1841b1e534ac1f18297db",
+      "title": "米東部でクリスマス前に巨大嵐 移動予定の数百万人に影響の恐れ(AP通信)",
+      "description": "デモイン、アイオワ州、12月20日 (AP) ー クリスマスを目前に控えた数日間、米東部の大半が悪天候に見舞われる見通しだ。雪や大雨、突風が発生する可能性があり、休暇中の移動を計画する数百万人に影響が",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 04:03:46",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010004-aptsushinv-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/600258b4570df983af1fc4a7b79184e5a43eb5e2",
+      "title": "アイゼンコット政権最大のデモ 数千人がテルアビブ幹線道路封鎖(AP通信)",
+      "description": "テルアビブ、イスラエル、12月20日 (AP) ー イスラエルで19日夜、反政府デモ隊の数千人がテルアビブの主要幹線道路を封鎖し、かがり火をたいた。ガディ・アイゼンコット首相が今月初めに就任して以降で",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 04:02:10",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010003-aptsushinv-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/676e84c4f6e3d3b0ff5b60b376b2004f0a4f6c98",
+      "title": "日米関係は最大級の「地政学」大逆転…当初は、日本を二度と軍事大国にさせないつもりだったのに(ニューズウィーク日本版)",
+      "description": "85年前の12月7日、ハワイの真珠湾上空は、黒煙に厚く覆われていた。ほんの数時間前までアメリカ太平洋艦隊の誇りだった艦艇に旧日本軍の戦闘機が機銃掃射を浴びせたのだ。【グラフ】敵から友へ：米世論、日本へ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 03:11:21",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010004-newsweek-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/7e973c975edb044b819b523f38681bb7b4ead054",
+      "title": "治安部隊とハシナ支持派が衝突 亡命先から帰国を前に緊張高まる(AP通信)",
+      "description": "ゴパルガンジ、バングラデシュ、12月20日 (AP) ー バングラデシュで19日、追放されたシェイク・ハシナ元首相の支持派と治安部隊が衝突し、少なくとも5人が死亡、60人超が負傷した。 銃創を負った人",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 03:55:50",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010002-aptsushinv-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/9d3dd7ce91e74ecb4231b606d4b9c62cba3ca3de",
+      "title": "中国で11年ぶりにMERS感染者発生…3人感染、1人死亡(中央日報日本語版)",
+      "description": "中国で11年ぶりに中東呼吸器症候群（MERS）感染者が発生し、1人が死亡した。中国国営新華社通信などによると、中国保健当局は18日に新疆ウイグル自治区のウルムチでMERS感染者が3人発生し、このうち1",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 03:41:35",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000008-cnippou-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/b165df24cd2fb3aaff16b8e6855f6b4fd8960c57",
+      "title": "工場爆発捜査で破壊工作視野に セルビア当局が国際的協力要請へ(AP通信)",
+      "description": "ベオグラード、セルビア、12月20日 (AP) ー セルビアのチュピッチ大統領代行は19日、1週間前に16人が死亡し、1700人超が負傷、広範な被害をもたらした火薬工場での一連の爆発をめぐる捜査につい",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 03:52:43",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010001-aptsushinv-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/cda431537f9fa44cf17daf5064bb4314051db6bb",
+      "title": "李大統領「ピースメーカーの役割後押し…韓米同盟の黄金期開く」(中央日報日本語版)",
+      "description": "韓国の李在明（イ・ジェミョン）大統領は18日、トランプ米大統領との首脳会談を終えた後、「（韓半島に）持続可能な平和が定着するようにピースメーカーの役割を積極的に後押ししたい」と明らかにした。李大統領は",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 03:15:44",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000007-cnippou-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/e367b8b4fe90d7da21341c3f94f12088b309388f",
+      "title": "IQ54なのに現役入隊…除隊1カ月前に判明した韓国兵務庁のあきれたミス(中央日報日本語版)",
+      "description": "韓国で知能指数（IQ）54の男性が兵務庁の電算入力ミスにより1年以上現役軍服務をした事実がわかった。韓国兵務庁によると、2024年に当時21歳だった男性は兵役身体検査過程で知能検査の必要性が提起され委",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 04:24:44",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/e6f85ab1ee83d46656b761d7b9f5a979310d256b",
+      "title": "飲料水供給の河川への鉱山排水 チリ環境裁判所が操業停止命令(AP通信)",
+      "description": "サンティアゴ、チリ、12月20日 (AP) ー 南米チリの国家災害予防対応庁は19日、同国のアンデス山脈にある英鉱業大手アングロ・アメリカンの操業施設で新たな流出が発生したと発表した。一連の事案に加わ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 03:45:07",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00010000-aptsushinv-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/fa830ee61063d217de805ff9647484d111f1e86c",
+      "title": "トランプ政権、ソマリア難民数千人を強制退去の対象に(CNN.co.jp)",
+      "description": "（CNN） トランプ米政権は18日夜、難民として米国に入ったソマリア人数千人の強制退去を可能にしたと発表した。トランプ大統領はこれまで、ソマリア系住民を「ごみ」と呼び、自国に帰るべきだと語るなど、攻撃",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-20 04:00:00",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-35256665-cnn-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/58b3f00bedcf69f22cb4afab0963071e",
+      "title": "中国で11年ぶりMERS感染者 1人死亡",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-20 04:03:54",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/958d0c536589adbb75575eb669317654",
+      "title": "飼い主が幸せなら猫も幸せ 研究成果",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-20 05:05:41",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/a0c90ec1bc5b429255f7ef09df1a8d9d",
+      "title": "ガザ攻撃で11人死亡 新首相を非難",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-20 04:30:28",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.cnn.co.jp/usa/35256665.html",
+      "title": "トランプ政権、ソマリア難民数千人を強制退去の対象に",
+      "description": "トランプ米政権は18日夜、難民として米国に入ったソマリア人数千人の強制退去を可能にしたと発表した。トランプ大統領はこれまで、ソマリア系住民を「ごみ」と呼び、自国に帰るべきだと語るなど、攻撃的な発言を繰り返してきた。 ルビオ国務長官によると、国務省は合法的な永住資格を取得していないソマリア人が「外交上、深刻な悪影響を及ぼす」と判断。これを受け、国土安全保障省が「米社会に溶けこんでいないソマリア人数...",
+      "source": "Cnn",
+      "published_at": "2026-12-20 04:00:00",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://www.cnn.co.jp/storage/2026/12/20/8ae3a21057ce38eb40c734e625f11da0/t/1200/800/d/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXh0cHVyejYwMDA1M2I2dGtvcGpubTFo-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHRwanMwbTAwMHkyN204ZzR0bDJ5NzA_.jpg",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOCB200MA0Q6A221C2000000/",
+      "title": "イスラエル新政権に大規模抗議デモ ネタニヤフ氏呼びかけ、29人負傷",
+      "description": "【エルサレム=共同】イスラエル各地で19日、発足間もないアイゼンコット新政権への大規模抗議デモが行われた。新政権がアラブ系政党の協力を得ていることに反発するユダヤ系右派中心のデモで、参加者は数千人とされる。商都テルアビブでは主要高速道路を封鎖したり、線路に侵入して列車運行を妨害したりして混乱が拡大、警備の警官29人が負傷した。地元紙が報じた。退陣したネタニヤフ前首相が参加を呼びかけていた。",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-20 03:12:21",
+      "first_seen": "2026-12-20T17:24:56.993375+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4059126020122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=463&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=e7b6960f07484ebf3091a35107e73c13",
+      "watch_point": null
     }
   ],
   "watch_trial": {
@@ -20052,6 +20252,10 @@
       }
     },
     "lookups": {
+      "MERS": {
+        "checked_at": "2026-12-20T17:24:57.014372+00:00",
+        "status": "unresolved"
+      },
       "LNG": {
         "checked_at": "2026-12-19T17:11:51.766815+00:00",
         "status": "unresolved"
@@ -20173,6 +20377,6 @@
         "status": "unresolved"
       }
     },
-    "deferred_until": "2026-12-20T06:19:12.000466+00:00"
+    "deferred_until": "2026-12-20T18:24:57.014372+00:00"
   }
 }
