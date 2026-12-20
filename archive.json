@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T17:11:51.760880+00:00",
-  "count": 1823,
+  "updated_at": "2026-12-20T05:19:11.993815+00:00",
+  "count": 1843,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -18477,6 +18477,206 @@
         "generated_at": "2026-12-19T17:11:57.169817+00:00",
         "model": "gemini-3.5-flash-lite"
       }
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/086a06061634db3697d4594c770aa0f40ecc5640",
+      "title": "「国民の命を守ることに直結」日本の35億ドル追加支援にゼレンスキー大統領が謝意(テレビ朝日系（ANN）)",
+      "description": "日本がウクライナに対し35億ドルの追加支援を表明したことを受け、ゼレンスキー大統領は「国民の命を守ることに直結する」と謝意を示しました。 ゼレンスキー大統領は19日、SNSに「ウクライナの財政基盤を強",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-19 12:41:02",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000061-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/0b81f2a7aca3bb71e41d945cba245904a09ccf48",
+      "title": "生放送中にドレスのお尻部分が突然破れる...人気女性司会者を襲ったまさかのハプニング、本人が映像を公開(ニューズウィーク日本版)",
+      "description": "ドイツの人気テレビ司会者ローラ・ヴァイペルト（30）が、生放送の最中にドレスのお尻部分が破れるというハプニングに見舞われた。【映像】「こんなこと初めて」...ドレスのお尻部分が破れた人気女性司会者、本",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-19 12:30:57",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010004-newsweek-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/25c68b6b64a53d4e96ab816d57d326810af57692",
+      "title": "ウクライナで人気のザルジニー元司令官が駐英大使辞表提出、次期大統領選準備の憶測も(産経新聞)",
+      "description": "ウクライナメディアは18日、ウクライナ軍元総司令官のザルジニー駐英大使が辞表を提出したと報じた。ザルジニー氏は国民の人気が高く、次期大統領候補として名が挙がる。ゼレンスキー大統領との確執がたびたび報じ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-19 15:19:00",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000000-san-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/5b6ba35d6b6de6814d2b800aca2c7352865b7ef6",
+      "title": "イスラエル首相 ガザ駐留「非常に長期間続く」(ABEMA TIMES)",
+      "description": "イスラエルのアイゼンコット首相は、去年10月の停戦発効後も続く、パレスチナ・ガザ地区でのイスラエル軍の駐留について、「非常に長期間続く」と述べました。【映像】ガザ地区 駐留継続「近い将来に終了するとは",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-19 10:45:32",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-10299009-abemav-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/7c29be74f56b83ed0b1db4d0b5cec06a84361b47",
+      "title": "色丹島、地震で住宅17棟が損傷 18日夜、北海道東方沖で発生(共同通信)",
+      "description": "【モスクワ共同】北海道東方沖で18日夜に起きたマグニチュード（M）7.4の地震に関連し、タス通信は19日、北方領土・色丹島の集合住宅計17棟などで損傷が確認されたと報じた。地元当局者の話としている。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-19 11:42:20",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/7eb36c83f1745ecb225e32ce0cdfd0434798ec3a",
+      "title": "敷地内に侵入したゾウが高齢の警備員を襲撃...インドの宗教施設で撮影された恐怖の映像(ニューズウィーク日本版)",
+      "description": "インド北部ウッタラカンド州のアシュラム（宗教的な修行施設）で、高齢の警備員がゾウに襲われ、踏みつけられて死亡する事件が発生した。【映像】宗教施設の敷地内で高齢の警備員を襲うゾウ、その恐怖の瞬間インドの",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-19 11:20:13",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010003-newsweek-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/a4c68cb73872d613d2392dbe63562f7a78e3bf9a",
+      "title": "香港の「The CHOYA Ginza BAR」、規模を拡張 梅酒人気を背景に(みんなの経済新聞ネットワーク)",
+      "description": "香港でCHOYAブランドで展開する梅酒専門バー「The CHOYA Ginza BAR Hong Kong」（Shop A, 8／F, Lee Theatre Plaza, 99 Percival S",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-19 12:40:37",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000017-minkei-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/e2897f424adcdd9c5ec9f5f6f766514be0036063",
+      "title": "マカオ司法警察局が市内の茶楼めぐり高齢者に特殊詐欺の防犯啓発展開(マカオ新聞)",
+      "description": "マカオ司法警察局は12月17日、親族や知人などを装った電話で接触し、金銭をだまし取る「猜猜我是誰（私が誰かわかる？）」と呼ばれる特殊詐欺が再び増加傾向にある状況を踏まえ、市内各地の茶楼（伝統的な飲茶レ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-19 13:40:00",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015000-macau-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/f13c4871db6ddce8b44c7696ca81e44606106c07",
+      "title": "今日の歴史（12月20日）(聯合ニュース)",
+      "description": "1974年：朴正熙（パク・チョンヒ）大統領の妻、陸英修（ユク・ヨンス）氏を射殺した在日韓国人・文世光（ムン・セグァン）の死刑を執行1979年：戒厳司令部の普通軍法会議が、金載圭（キム・ジェギュ）元中央",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-19 15:00:01",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/fa7f86b857c8ca70fb830df244cc70e64b3164ce",
+      "title": "約80年禁じられた酒はどんな味？ メキシコの山里でバカノラを(ナショナル ジオグラフィック日本版)",
+      "description": "■今行くべき理由 テキーラやメスカルなどのアガベスピリッツ（リュウゼツラン属の多肉植物アガベを原料とする蒸留酒）への世界的な需要が高まるなか、メキシコ政府は、同じアガベスピリッツながらテキーラなどに比",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-19 11:01:31",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010000-nknatiogeo-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/080710b972de25f71967f8176d945daf",
+      "title": "ウ大統領 日本の追加支援に謝意",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-19 11:17:29",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/444e50b0c61140732a5e500c7f582b39",
+      "title": "米保険大手のCEO射殺事件 男に判決",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-19 10:56:09",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/451ac37bf053c56406dbb0a5cab26ed8",
+      "title": "18日の地震 色丹島で甚大な被害も？",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-19 12:53:08",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/7ba7cc5dd044323173b3541d8f407d22",
+      "title": "笑顔の高市首相 米が写真公開",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-19 13:49:03",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/d0d39957b2c0b72e5c1a4e91f4e87275",
+      "title": "露 秘密警察の初代議長に復権の動き",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-19 12:35:17",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.cnn.co.jp/fringe/35256652.html",
+      "title": "男性が空港のモニター乗っ取り、プレステつなぎ遊ぶ 注意され「ゲームオーバー」 20年米",
+      "description": "男性が空港のモニターに自分の端末を接続してゲームをプレーし、係員から注意を受ける――。米オレゴン州のポートランド国際空港で2020年、そんな出来事があった。 この様子を撮影してツイッターに投稿したユーザーは、「信じられない光景だった」と語った。男性はゲーム中、ヘッドセットで他のプレーヤーに話しかけている様子も見られたという。 このモニターには通常、空港の地図が映し出され、利用客にレストランやトイレの...",
+      "source": "Cnn",
+      "published_at": "2026-12-19 13:11:00",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://www.cnn.co.jp/storage/2026/12/19/cf4514ea65394cdcbd3ee2a83af2455f/200117124556-gamer-airport-monitor-trnd.jpg",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOCB192HT0Z11C26A2000000/",
+      "title": "イスラエル首相、軍のガザ駐留「長期間続く」 強硬路線を維持",
+      "description": "【エルサレム=共同】イスラエルのアイゼンコット首相は18日、パレスチナ自治区ガザで昨年10月の停戦発効後も続くイスラエル軍の駐留について「長期間続く。近い将来に終結する見通しはない」と述べた。イスラム組織ハマスの解体に向けて武力行使が必要になる可能性にも言及し、強硬路線を維持する姿勢を示した。ガザとの境界に近い自治体の首長らとの会談で語った。ガザでは米政権主導の和平計画に基づき、治安維持を担",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-19 11:16:16",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4058695019122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=467&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=b5bda2e3e93e36605cdada601de334c7",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR1304C0T11C26A2000000/",
+      "title": "｢戦争防ぐため防衛投資を｣ NATO前事務総長、ハイブリッド戦争に警鐘",
+      "description": "【ブリュッセル=辻隆史】ストルテンベルグ北大西洋条約機構（NATO）前事務総長は日本経済新聞のインタビューで、「戦争を防ぐために防衛投資を増やす必要がある」と述べた。軍事力と非軍事的な手段を合わせたハイブリッド戦争が世界で常態化することに警鐘を鳴らした。ブリュッセルで取材に答えた。ストルテンベルグ氏は2014年10月から24年10月まで事務総長を務め、25年2月に母国ノルウェーの財務相に就いた",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-19 17:00:00",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022029013122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=0cf54c074c841c26e5ec66364e25a840",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR1309L0T11C26A2000000/",
+      "title": "「平和と戦争の境界線が曖昧に」 NATO前事務総長インタビュー要旨",
+      "description": "【ブリュッセル=辻隆史】ストルテンベルグ北大西洋条約機構（NATO）前事務総長は日本経済新聞のインタビューで、ロシアや中国の脅威が大きくなるなかで各国は防衛費の増額が避けられないとの考えを示した。詳細は以下の通り。防衛投資なければ「代償はるかに大きく」――財政上の制約があるなか、防衛費の増額は多くの国にとって難しい課題だ。「防衛への投資を増やすには代償を伴うということを受け入れなければなら",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-19 17:00:00",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022080013122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=493&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=1904798342b19e4cde036480e0d79cb8",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR191RX0Z11C26A2000000/",
+      "title": "フランス27年予算、3年ぶり年内成立へ 大統領選控え極右「黙認」",
+      "description": "【パリ=児玉章吾】フランスの2027年予算が3年ぶりに年内成立する見通しとなった。国民議会（下院）は18日、内閣不信任決議案を否決し、政府予算案を承認した。来春の大統領選を前に政権担当能力を示したい極右政党が事実上容認した。フランスでは大統領と首相が行政権を分担し、内政は主に首相の率いる内閣が担う。与党は過半数を下回るため、政府は憲法49条3項に基づき採決を省略した。反対する野党が提出した内閣",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-19 11:32:47",
+      "first_seen": "2026-12-20T05:19:11.976767+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4058511019122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=f2125de17c4ae96e06e025c04e828e4c",
+      "watch_point": null
     }
   ],
   "watch_trial": {
@@ -19748,17 +19948,6 @@
         "source": "Wikidata",
         "url": "https://www.wikidata.org/w/index.php?title=Q12638&oldid=2568003860"
       },
-      "Q7184": {
-        "qid": "Q7184",
-        "label": "北大西洋条約機構",
-        "description": "北米、欧州各国が加盟する政府間軍事同盟",
-        "fetched_at": "2026-12-09T11:42:36.159954+00:00",
-        "english_label": "NATO",
-        "revision": 2576860089,
-        "fetched_day": "2026-12-09",
-        "source": "Wikidata",
-        "url": "https://www.wikidata.org/w/index.php?title=Q7184&oldid=2576860089"
-      },
       "Q123351": {
         "qid": "Q123351",
         "label": "マイケル・ケイン",
@@ -19984,6 +20173,6 @@
         "status": "unresolved"
       }
     },
-    "deferred_until": "2026-12-19T18:11:51.766815+00:00"
+    "deferred_until": "2026-12-20T06:19:12.000466+00:00"
   }
 }
