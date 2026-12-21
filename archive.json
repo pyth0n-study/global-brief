@@ -18926,7 +18926,12 @@
       "published_at": "2026-12-20 11:54:49",
       "first_seen": "2026-12-21T05:54:46.073890+00:00",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
-      "watch_point": null
+      "watch_point": {
+        "text": "中国政府要人との面会を目指していて、関係改善につなげたい考えです。",
+        "evidence": "中国政府要人との面会を目指していて、関係改善につなげたい考えです。",
+        "generated_at": "2026-12-21T21:10:15.042186+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://news.yahoo.co.jp/articles/7dac8b0223d771921dd35a2e6e9be8f38d658e84",
@@ -19256,7 +19261,12 @@
       "published_at": "2026-12-21 08:45:00",
       "first_seen": "2026-12-21T21:10:07.535241+00:00",
       "image": "https://www.cnn.co.jp/storage/2026/12/18/c3b75cb78cfaf5fb9d5fa6cc5b5a6acf/c-gettyimages-2291477642.jpg",
-      "watch_point": null
+      "watch_point": {
+        "text": "米連邦議会上院の次期軍事委員長は20日、米国がキューバに対して軍事作戦を行う可能性が生じた場合、トランプ大統領は事前に議会と協議しなければならないと強く主張した。",
+        "evidence": "米連邦議会上院の次期軍事委員長は20日、米国がキューバに対して軍事作戦を行う可能性が生じた場合、トランプ大統領は事前に議会と協議しなければならないと強く主張した。",
+        "generated_at": "2026-12-21T21:10:14.285176+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.nikkei.com/article/DGXZQOCB218550R21C26A2000000/",
@@ -20351,21 +20361,21 @@
         "owner": "50899771661-1",
         "fingerprint": "39a46e2e62ebeb7764533a5dbc4d1b71ca855d3f293d7d3e16202e91b5f39376",
         "url": "https://news.yahoo.co.jp/articles/a78d3ee0dfa27f180b50b931ebea0dbc32b9d9f5",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-22",
         "owner": "50899771661-1",
         "fingerprint": "a39635d666dc623c0d162396c6695b7c9225a6ad5da63113c935f67af3a1b945",
         "url": "https://www.cnn.co.jp/usa/35256726.html",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-22",
         "owner": "50899771661-1",
         "fingerprint": "864bdeecff3be1db7a206f43f2322f8069751e565b7c16c0b42976fa2d765b9e",
         "url": "https://news.yahoo.co.jp/articles/792cea8ffa0562488d0ece4d4b9918a8adb2463f",
-        "status": "reserved"
+        "status": "accepted"
       }
     ]
   },
