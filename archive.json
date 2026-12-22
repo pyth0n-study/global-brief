@@ -20782,21 +20782,21 @@
         "owner": "51149097389-1",
         "fingerprint": "94d07a5c4ddb37f394ce0997ad9a2df96f4a2d4c67013f82bd70917e0d1c3a32",
         "url": "https://news.yahoo.co.jp/articles/bc23d097c0aa1f30afd30a8497b9cd131bb62d4a",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-23",
         "owner": "51149097389-1",
         "fingerprint": "1b3e0048f88d20cd26defe3187d79d69b4e823d94fb25f499539c89f3827fe65",
         "url": "https://news.yahoo.co.jp/articles/c8d80f37c4a9b60425c9a24f82cc143948788b7f",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-23",
         "owner": "51149097389-1",
         "fingerprint": "bcdcff64421992a478a62741802b4b89061ab7b8c0b9a4d8a4bd648f866be6dd",
         "url": "https://www.nikkei.com/article/DGXZQOGR21BKM0R21C26A2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
