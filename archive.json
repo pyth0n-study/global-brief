@@ -19856,7 +19856,12 @@
       "published_at": "2026-12-22 17:00:00",
       "first_seen": "2026-12-23T06:16:23.855216+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4037561016122026000000-2.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=6112fa943845d816b4e1debf7af9aa26",
-      "watch_point": null
+      "watch_point": {
+        "text": "27年1月から連邦議会の多数派を握る野党・民主党がこんな法案の検討を水面下で進める。",
+        "evidence": "27年1月から連邦議会の多数派を握る野党・民主党がこんな法案の検討を水面下で進める。",
+        "generated_at": "2026-12-23T19:09:03.363854+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.nikkei.com/article/DGXZQOGR22BPP0S6A221C2000000/",
@@ -21203,21 +21208,22 @@
         "owner": "51415047282-1",
         "fingerprint": "746e099f4f0bd364ae2f5a04fdfa65b74b68dcba430480dd9e99572b038017d7",
         "url": "https://www.nikkei.com/article/DGXZQOCD141090U6A211C2000000/",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-24",
         "owner": "51415047282-1",
         "fingerprint": "fd073ac899655f4e498a5684a3ea6603f11b784e969bb69d75e7b59af3d8fe37",
         "url": "https://www.nikkei.com/article/DGXZQOGR22C5W0S6A221C2000000/",
-        "status": "reserved"
+        "status": "failed",
+        "http_status": 503
       },
       {
         "day": "2026-12-24",
         "owner": "51415047282-1",
         "fingerprint": "6b2af11a21d71fe7893eaed54be2fc0ac4ffb0f30a103dede76b090196173666",
         "url": "https://www.nikkei.com/article/DGXZQOGR22BPP0S6A221C2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
