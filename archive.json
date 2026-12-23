@@ -21197,6 +21197,27 @@
         "fingerprint": "bcdcff64421992a478a62741802b4b89061ab7b8c0b9a4d8a4bd648f866be6dd",
         "url": "https://www.nikkei.com/article/DGXZQOGR21BKM0R21C26A2000000/",
         "status": "insufficient"
+      },
+      {
+        "day": "2026-12-24",
+        "owner": "51415047282-1",
+        "fingerprint": "746e099f4f0bd364ae2f5a04fdfa65b74b68dcba430480dd9e99572b038017d7",
+        "url": "https://www.nikkei.com/article/DGXZQOCD141090U6A211C2000000/",
+        "status": "reserved"
+      },
+      {
+        "day": "2026-12-24",
+        "owner": "51415047282-1",
+        "fingerprint": "fd073ac899655f4e498a5684a3ea6603f11b784e969bb69d75e7b59af3d8fe37",
+        "url": "https://www.nikkei.com/article/DGXZQOGR22C5W0S6A221C2000000/",
+        "status": "reserved"
+      },
+      {
+        "day": "2026-12-24",
+        "owner": "51415047282-1",
+        "fingerprint": "6b2af11a21d71fe7893eaed54be2fc0ac4ffb0f30a103dede76b090196173666",
+        "url": "https://www.nikkei.com/article/DGXZQOGR22BPP0S6A221C2000000/",
+        "status": "reserved"
       }
     ]
   },
