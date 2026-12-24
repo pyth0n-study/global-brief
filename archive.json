@@ -20271,7 +20271,12 @@
       "published_at": "2026-12-23 14:46:23",
       "first_seen": "2026-12-24T06:24:21.169553+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4080908023122026000000-2.jpg?ixlib=js-3.8.0&w=696&h=435&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=eb82983225cca7ee909e490cbde74ab5",
-      "watch_point": null
+      "watch_point": {
+        "text": "学生リストの広報担当者は日本経済新聞に「23日にショシュキッチ氏の首相選出について暫定大統領と協議する」と確認した。",
+        "evidence": "学生リストの広報担当者は日本経済新聞に「23日にショシュキッチ氏の首相選出について暫定大統領と協議する」と確認した。",
+        "generated_at": "2026-12-24T18:57:30.064547+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.nikkei.com/article/DGXZQOGR23CM00T21C26A2000000/",
@@ -21630,21 +21635,21 @@
         "owner": "51648269453-1",
         "fingerprint": "fba27741a81976137385e96640fbd66878feb7a7a4c8512b1992b0c582ce9259",
         "url": "https://www.nikkei.com/article/DGXZQOGR23COZ0T21C26A2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-25",
         "owner": "51648269453-1",
         "fingerprint": "3dad2a585fe4481efd249101dd430bac7f6f60d00762a2ad94bb583d4ba59d93",
         "url": "https://www.nikkei.com/article/DGXZQOGN2008V0Q6A221C2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-25",
         "owner": "51648269453-1",
         "fingerprint": "4b5829de86fa9f0f90998ffe542df3cf4c3a4ba9e434817f980b2d80c6db6653",
         "url": "https://www.nikkei.com/article/DGXZQOGR23CF30T21C26A2000000/",
-        "status": "reserved"
+        "status": "accepted"
       }
     ]
   },
