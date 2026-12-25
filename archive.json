@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T18:57:23.675476+00:00",
-  "count": 2023,
+  "updated_at": "2026-12-25T06:28:50.588597+00:00",
+  "count": 2043,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -20496,6 +20496,206 @@
       "published_at": "2026-12-24 06:54:40",
       "first_seen": "2026-12-24T18:57:23.658156+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4084007024122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.51&fp-y=0.38&h=630&w=1200&s=d5c21dcd66f82dd80a19338956b6dc86",
+      "watch_point": null
+    },
+    {
+      "url": "https://jp.wsj.com/articles/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-a9777397",
+      "title": "エヌビディア元提携先メガスピード、シンガポールが起訴へ",
+      "description": "シンガポール当局は米半導体大手エヌビディアの提携先だったメガスピード社を起訴することを明らかにした。",
+      "source": "Wsj日本版",
+      "published_at": "2026-12-24 13:53:00",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/10fec39b9aae853b19ae54611dca87d0eb892bbd",
+      "title": "欧州首脳ら「休暇停戦」を歓迎 「永続的な停戦」に向けた交渉参加の用意も表明(テレビ朝日系（ANN）)",
+      "description": "フランスやドイツ、イギリスなどヨーロッパの首脳らは共同声明を発表し、年末年始の期間、ロシアとウクライナの「完全かつ継続的な停戦」を呼び掛けました。 声明を発表したのはフランス、ドイツ、イタリア、ポーラ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-24 13:09:04",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000115-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/12432c9760083894eea596b34ba8b1e08b4ce46d",
+      "title": "プーチン氏、一時停戦は「おおむね順守」(共同通信)",
+      "description": "【キーウ共同】ロイター通信によると、ロシアのプーチン大統領は24日、ウクライナとの一時停戦について、軽微な違反はあったが、停戦はおおむね順守されているとの認識を示した。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-24 18:00:33",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/25ac1c91d5e4bc10df4af141f574a3016f726f8d",
+      "title": "今日の歴史（12月25日）(聯合ニュース)",
+      "description": "1960年：釜山国際市場で火災、234店舗が焼失1969年：第3漢江橋（漢南大橋）が完工1971年：ソウル・大然閣ホテルで火災、160人以上が死亡1978年：サッカーの車範根（チャ・ボムグン）選手が韓",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-24 15:00:02",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/4918289d000683573bd4f9e272a6553db18c780b",
+      "title": "ロシアが停戦違反とウクライナ大統領(共同通信)",
+      "description": "【キーウ共同】ウクライナのゼレンスキー大統領は24日、ロシアが前線地域で停戦に違反し、死傷者が出ているとX（旧ツイッター）で明らかにした。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-24 12:37:50",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/6744618861d47d85574822f6d3195a4544242423",
+      "title": "鉱山に閉じ込められた作業員を救出 南米ボリビアでエルニーニョ現象の影響で大雨(テレビ朝日系（ANN）)",
+      "description": "南米のボリビアで洪水によって作業員約30人が鉱山に閉じ込められましたが、2日経って26人が救出されました。 鉱山の中から23日、救助隊に両脇を抱えられながら出てくるのは約2日間、地下に閉じ込められてい",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-24 14:57:37",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000121-ann-000-1-thumb.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/a17e0d040cf196ab7adbfe06674a672c2d4fa9b3",
+      "title": "パキスタン 葬儀で爆発 27人死亡 30人以上けが タリバン支持勢力による報復か(テレビ朝日系（ANN）)",
+      "description": "パキスタンの葬儀会場で爆発があり、少なくとも27人が死亡、30人以上がけがをしています。 地元メディアによりますと、24日、アフガニスタンと接するパキスタン北西部のカイバル・パクトゥンクワ州で葬儀の集",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-24 13:53:16",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00000117-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/dcd1cc516a122fd0c4bbbf2fb4450ef7c517fd0b",
+      "title": "水深5600メートル超に「肉食のカイメン」も…漆黒の海底で撮影された驚くべき生命の世界(ニューズウィーク日本版)",
+      "description": "小型の甲殻類などを捕らえる肉食性のカイメン、奇妙な形をしたクラゲ、ピンク色のエビ、そして海底付近に生息する魚。これらの生物が撮影されたのは、太陽光が一切届かない水深5600メートル超の世界だ。【映像】",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-24 13:01:13",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261224-00010017-newsweek-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/0a14993bbb5454299d96113a2319ebfb",
+      "title": "ヘンリー王子 居住国を米→英へ変更",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-24 16:49:52",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/0e5296a561a6f20c8c583849b4c3a2bb",
+      "title": "京産大など「もやもや病」原因特定",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-24 12:50:42",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/183daed106bd5adaf0314a913cfe9c5a",
+      "title": "中国 元自衛官判決に「強い不満」",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-24 13:00:41",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/2b1698d182644859137d0ba9fca508fe",
+      "title": "キーウ市民 一時停戦も根強い不信感",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-24 11:57:07",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/6713ffa8a80e0edba3c7335a68c33531",
+      "title": "露ウXmas停戦開始も 双方が違反主張",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-24 16:32:06",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/6d8fd080321b613ecc599fe8e3c4d963",
+      "title": "なぜ突然のゴルフ場閉鎖相次ぐ 中国",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-24 13:30:18",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/b0cfd486393b8a11e1f269c2b38fd268",
+      "title": "サイバー攻撃 再び「現金」主役に？",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-24 12:45:55",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/c9a35537e7bef2ca611a69d0bf9ab5b1",
+      "title": "ネパール土石流 死者4500人超に増加",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-24 15:44:56",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/e9bf07ef50a735d6e185c3f19e68734f",
+      "title": "ペルー土砂崩れ 死者は50人超に",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-24 15:48:58",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGN03CZP0T01C26A2000000/",
+      "title": "26年の米銀破綻7行、9年ぶり高水準 金利上昇で不動産融資劣化",
+      "description": "【ニューヨーク=四方雅之】米国で銀行破綻が増えている。2026年は7行と9年ぶりの高水準になった。11月には融資のおよそ9割が集合住宅向けだった地銀が破綻した。米金利の上昇で不動産融資の劣化が進み、地銀の再編圧力が強まっている。米連邦預金保険公社（FDIC）によると、米銀の破綻は21〜22年にゼロ、23年に5行、24〜25年は各2行だった。26年（21日時点）の7行は、米南部ルイジアナ州地盤の",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-24 17:00:00",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3978816004122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=aa7600c2703a1a2e75b68b1e5f3a431c",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR24CDP0U6A221C2000000/",
+      "title": "ロシアとウクライナ、Xマス停戦「違反」と相互非難 米国が監視体制",
+      "description": "【ウィーン=金子夏樹】ロシアとウクライナは24日、クリスマスに合わせて始まった一時停戦をめぐり、相手の停戦違反を確認したとして相互に批判を展開した。大半の前線で攻撃件数は減っているが、停戦の実効性は不透明となっている。ウクライナ軍参謀本部は現地時間24日午後、停戦入りしてからロシア軍による攻撃が100件超あったと報告した。ウクライナ東部ドネツク州や南部ザポリージャ州などの前線で、砲撃や無人機（",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-24 15:40:12",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4087952024122026000000-2.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=3ddc39b1f21a711803e9230a08f4f565",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR24CIO0U6A221C2000000/",
+      "title": "ロシア外務省、日本企業幹部16人を入国禁止に テラドローン社長ら",
+      "description": "ロシア外務省は24日、ウクライナ侵略を受けた日本政府によるロシア制裁への対抗措置として、日本企業の幹部16人の入国を無期限に禁止すると発表した。ウクライナで事業を展開するドローン開発大手テラドローンの徳重徹社長らが対象になった。ロシアはウクライナに全面侵略を始めた2022年に当時の岸田文雄首相や林芳正外相、高市早苗自民党政調会長ら63人の入国を禁止した。その後も企業経営者や有識者、記者らを無期",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-24 17:35:28",
+      "first_seen": "2026-12-25T06:28:50.569808+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4088065024122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=463&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=847ff3272a2f5e091b094dde5edad63b",
       "watch_point": null
     }
   ],
