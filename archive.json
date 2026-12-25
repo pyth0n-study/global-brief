@@ -20706,7 +20706,12 @@
       "published_at": "2026-12-25 06:36:39",
       "first_seen": "2026-12-25T18:50:44.190015+00:00",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00010005-aptsushinv-000-1-view.jpg?exp=10800",
-      "watch_point": null
+      "watch_point": {
+        "text": "ベイルート、レバノン、12月25日 (AP) ー レバノンの首都ベイルートの殉教者広場で大型クリスマスツリーの修復作業が24日早朝も続けられ、当局は同日夕方の再点灯を目指している。",
+        "evidence": "ベイルート、レバノン、12月25日 (AP) ー レバノンの首都ベイルートの殉教者広場で大型クリスマスツリーの修復作業が24日早朝も続けられ、当局は同日夕方の再点灯を目指している。",
+        "generated_at": "2026-12-25T18:50:50.584635+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://news.yahoo.co.jp/articles/2b12a4cd4c703945ae79da39de70b91966b712c4",
@@ -20756,7 +20761,12 @@
       "published_at": "2026-12-25 06:28:07",
       "first_seen": "2026-12-25T18:50:44.190015+00:00",
       "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00000033-cnippou-000-1-view.jpg?exp=10800",
-      "watch_point": null
+      "watch_point": {
+        "text": "韓米両国は、戦時作戦統制権（戦作権）の移管に合わせて連合作戦計画を調整する案を検討している。",
+        "evidence": "韓米両国は、戦時作戦統制権（戦作権）の移管に合わせて連合作戦計画を調整する案を検討している。",
+        "generated_at": "2026-12-25T18:50:51.156651+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://news.yahoo.co.jp/articles/79bd21a219f24c73e6e9822fec26c5ff39d60a83",
@@ -22056,21 +22066,21 @@
         "owner": "51831946891-1",
         "fingerprint": "c8a66924b5111fac393d40d4f4eede4e780e8d12c6504372e9e39b7a57fd97e9",
         "url": "https://news.yahoo.co.jp/articles/02eb1e8db005f9527be823ee178b664364ac1f34",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-26",
         "owner": "51831946891-1",
         "fingerprint": "afdfc77dfa2cfedeb37a76b62fa036e59ca280fb9c2238fc1eb2bdf92c9df22a",
         "url": "https://news.yahoo.co.jp/articles/788fcd60ecfa9670f33d0671a8da2c1cfa150d2c",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-26",
         "owner": "51831946891-1",
         "fingerprint": "f540fbed457e53556b6291530e385b7063b7159460a1fa372414e4bb3f172fe9",
         "url": "https://www.nikkei.com/article/DGXZQOUA2531C0V21C26A2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
