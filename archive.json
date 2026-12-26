@@ -22487,21 +22487,21 @@
         "owner": "51984610215-1",
         "fingerprint": "7b43dbfadf58525dc21ca68dfaca9fdb196d14319585230c9f6b0c7ae5c949b6",
         "url": "https://news.yahoo.co.jp/articles/dbc612a24407bd53e2802d3a74d1d7ec98823ea0",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-27",
         "owner": "51984610215-1",
         "fingerprint": "4afecfa19687cbc3ab6ef112b09beaa4f328033fa6e290d819d263cbb736f08b",
         "url": "https://news.yahoo.co.jp/articles/2b12a4cd4c703945ae79da39de70b91966b712c4",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-27",
         "owner": "51984610215-1",
         "fingerprint": "b8caff269b02c9f467c7311578f4fa982ced500fb0ec4a2d20f9c93d9c9c95e6",
         "url": "https://www.cnn.co.jp/world/35257017.html",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
