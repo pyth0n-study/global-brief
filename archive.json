@@ -18646,7 +18646,12 @@
       "published_at": "2026-12-19 11:16:16",
       "first_seen": "2026-12-20T05:19:11.976767+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4058695019122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=467&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=b5bda2e3e93e36605cdada601de334c7",
-      "watch_point": null
+      "watch_point": {
+        "text": "近い将来に終結する見通しはない」と述べた。",
+        "evidence": "近い将来に終結する見通しはない」と述べた。",
+        "generated_at": "2026-12-27T18:08:12.363840+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.nikkei.com/article/DGXZQOGR1304C0T11C26A2000000/",
@@ -20241,7 +20246,12 @@
       "published_at": "2026-12-23 13:30:18",
       "first_seen": "2026-12-24T06:24:21.169553+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4080677023122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=4111eea12cc0fefc09dcd73d5f036d04",
-      "watch_point": null
+      "watch_point": {
+        "text": "2月5〜9日に開催し、憲法改正などを協議する。",
+        "evidence": "2月5〜9日に開催し、憲法改正などを協議する。",
+        "generated_at": "2026-12-27T18:08:11.589547+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.nikkei.com/article/DGXZQOGN2008V0Q6A221C2000000/",
@@ -22908,21 +22918,21 @@
         "owner": "52149936908-1",
         "fingerprint": "522d030e71a124516b5691b4991d11730bca183a5b97d885e40b8be217238a5f",
         "url": "https://news.yahoo.co.jp/articles/0b77d03d1df01a1edcb89ac82ee00f573ca5c501",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2026-12-28",
         "owner": "52149936908-1",
         "fingerprint": "de0c87bef573a870e576a9c6da97b90e949c24ce0896d3ab200697aa8c353556",
         "url": "https://www.nikkei.com/article/DGXZQOGM23BNC0T21C26A2000000/",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-28",
         "owner": "52149936908-1",
         "fingerprint": "46ced0c06f4aa9da0b75cc6b7d44f31e823990b407027b6b9b43fdec5bccee11",
         "url": "https://www.nikkei.com/article/DGXZQOCB192HT0Z11C26A2000000/",
-        "status": "reserved"
+        "status": "accepted"
       }
     ]
   },
