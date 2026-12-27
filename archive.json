@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T06:01:25.247473+00:00",
-  "count": 2123,
+  "updated_at": "2026-12-27T18:08:04.621430+00:00",
+  "count": 2143,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -21507,6 +21507,206 @@
       "first_seen": "2026-12-27T06:01:25.226637+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4056907018122026000000-9.jpg?ixlib=js-3.8.0&w=696&h=451&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=cf67775871f40b795b7c3aa0fa48204f",
       "watch_point": null
+    },
+    {
+      "url": "https://jp.wsj.com/articles/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-4f75e4e4",
+      "title": "米攻撃に備えるキューバ、空襲警報と校内避難訓練の日々",
+      "description": "",
+      "source": "Wsj日本版",
+      "published_at": "2026-12-27 05:27:00",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/166360864d72762a8d3329e80951abb28172c21b",
+      "title": "日本や韓国には「独自の美の文化」も…世界の男たちが「外見の最大化」に走る大ブームの正体(ニューズウィーク日本版)",
+      "description": "ピート・ヘグセス米国防長官が、国防総省の記者会見室の隣にメーク室の設置を指示──。CBSニュースが、そう報じたのは2025年4月のこと。当初の費用は4万ドルとされていたが、その後、計画は縮小されたとい",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 04:10:09",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00010002-newsweek-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/227f2f9ec5ea2c149cacb8939e4b76f95af2576a",
+      "title": "韓国大学入試に見直し議論 導入30年、「AI時代へ」(共同通信)",
+      "description": "【ソウル共同】韓国で人工知能（AI）搭載のスマートグラスなどを悪用したカンニングの発覚をきっかけに、日本の共通テストに当たる大学修学能力試験（修能）の見直し議論が起きている。激しい学歴社会の韓国で「人",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 06:06:16",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/240eb6d851716fb956c4066979b3461eded59079",
+      "title": "台鋼ホークス、元オリ・阿部翔太投手と契約 台湾プロ野球 中国語も披露(中央社フォーカス台湾)",
+      "description": "（台北中央社）台湾プロ野球・台鋼ホークスは27日、元オリックスの阿部翔太投手（34）と契約したと発表した。阿部はビデオメッセージで「優勝に貢献できるよう、全力で腕を振ってまいります」とコメント。中国語",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 04:28:33",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000001-ftaiwan-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/2752e6a93ae980272a1d81c42f87a83f4c7476d9",
+      "title": "外国人対象「コリアグランドセール」のポップアップ 釜山で28日から開催(聯合ニュース)",
+      "description": "【釜山聯合ニュース】韓国で開催中の「2027コリアグランドセール」の移動型ポップアップストアが28日に南部・釜山のロッテ百貨店釜山本店前にオープンする。 文化体育観光部が主催し、韓国訪問の年委員会が主",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 04:47:48",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00547497-yonh-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/2bc60873a230ab05843827efa0a277264428ffaa",
+      "title": "ヒズボラ軍事部門幹部宅を爆撃 イスラエル､レバノン首都付近攻撃(AP通信)",
+      "description": "ベイルート、レバノン、12月27日 (AP) ー イスラエル軍は26日、ベイルート近郊のレバノン山脈地域でシーア派武装組織ヒズボラの軍事部門幹部を攻撃したと発表した。レバノンの首都付近に対するイスラエ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 05:29:25",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00010000-aptsushinv-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/3c45d23b814e3b3aa6d19a4987a0f109e16b789f",
+      "title": "「私たちに、ただ自慢させてください！」【寄稿】(朝鮮日報日本語版)",
+      "description": "「夫が5項目以上当てはまれば、いい結婚をしたということ」というチェックリストが最近、韓国のソーシャルメディアで流行した。「けんかしても、ご飯は食べたかと聞いてくれる」「私が具合を悪くすると、夫の方がも",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 03:30:00",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00080076-chosun-000-12-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/3d5d192857f4e8818573d79dbd79b1cb253a807e",
+      "title": "12層より8層を先に…SKハイニックス、第7世代HBM4Eを早期量産(中央日報日本語版)",
+      "description": "SKハイニックスが第7世代広帯域メモリー（HBM）であるHBM4Eの量産に入った。SKハイニックスは27日、32ギガビット（Gb）DRAM8個を積んで作った32ギガバイト（GB）容量のHBM4Eの開発",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 03:31:41",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000008-cnippou-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/56debc5936eb4ce4d6b3a779128096df38201046",
+      "title": "アメリカで麻雀ブーム 独自ルール オールマイティー「ジョーカー牌」(テレビ朝日系（ANN）)",
+      "description": "アメリカで麻雀（マージャン）が独自の進化を遂げています。（「グッド!モーニング」2026年12月27日放送分より）【画像】「ジョーカーが8枚ある」アメリカ式麻雀",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 03:42:16",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-90207604-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/71d2e03c6585540846e8c842b6da4bf1e2e7d13e",
+      "title": "クリスマスの食料配布に殺到20人死亡 ナイジェリア 前日にも別の場所で19人が死亡(テレビ朝日系（ANN）)",
+      "description": "ナイジェリアでクリスマスの食料などの配布に詰め掛けた女性らが相次いで倒れ、20人が死亡しました。前日にも群衆事故で19人が死亡しています。 ナイジェリア北東部のバウチ州で26日、食料など贈り物が配られ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 03:52:31",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/817359ac684c813572456cd5d7a54ae3c82aeba6",
+      "title": "英チャールズ国王、クリスマス演説でAIの危険性を警告「人間愛に代わることはできない」(中央日報日本語版)",
+      "description": "英国のチャールズ国王が25日、恒例のクリスマス演説で、技術発達にともなうリスクを警告し、人間愛の重要性を強調した。英国メディアはチャールズ国王が演説で人工知能（AI）という表現は使わなかったが、発言の",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 04:25:11",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000010-cnippou-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/8d404209bdbf5c9296031ea7dde91caa42bfdbd8",
+      "title": "イスラエルで反新政権の大規模デモ 100人逮捕 暴徒化し警察との衝突も…74人負傷(テレビ朝日系（ANN）)",
+      "description": "イスラエルで、先週に続きネタニヤフ前首相の支持者らによるアイゼンコット新政権への抗議デモがあり、暴徒化した参加者およそ100人が逮捕されました。 26日、イスラエルの商業都市テルアビブにネタニヤフ前首",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 04:13:00",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/a239cb0612ffb02f9117d9278f2412b8325236b5",
+      "title": "eバイクに電動スクーター、関連する負傷者の増加止まらず 医師が知っておいてほしいこと(CNN.co.jp)",
+      "description": "（CNN） eバイク（電動アシスト付きスポーツ自転車）や電動スクーターは、子どもから大人まで人気が高まっている。ある予測によれば、世界の市場規模は2026年に460億ドル（約7兆4000億円）を超え、",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 05:05:00",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-35257072-cnn-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/cabbf499896313781bf200baa7ddcae28bde0d7f",
+      "title": "1970年の少女失踪事件、75歳男を殺人容疑で逮捕 米コロラド州(CNN.co.jp)",
+      "description": "（CNN） 1970年2月26日、米コロラド州デンバー南郊のアラパホ郡コロンバインバレーで、帰宅途中の女子中学生が突然姿を消した。この事件の容疑者として先日、75歳の男が殺人などの疑いで逮捕された。マ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 03:15:00",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-35257071-cnn-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/f1bd1787098e18c3c855a5186569d13db3dafa1d",
+      "title": "米の暴風雨は週末に一時休止 東西両岸では週明けに再度打撃か (AP通信)",
+      "description": "ニューヨーク、ニューヨーク州、12月27日 (AP) ー 休暇シーズンの移動を数日間にわたり混乱させた荒天は、週末に入っておおむね小康状態となった。しかし、豪雨や強風、洪水、急激な気温低下からの復旧が",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 05:35:35",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00010001-aptsushinv-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/f1e567e87c94d3ea7155062ca105a3f032589fb8",
+      "title": "猟師が戦場に駆り出され…ロシアでクマの襲撃が始まった(中央日報日本語版)",
+      "description": "ロシアの猟師がウクライナの戦場に駆り出されたことで、ロシアでヒグマの襲撃による人命被害が増加していることがわかった。英日刊ガーディアンの報道によると、ロシアでは今年に入り最小35人がクマの襲撃で死亡し",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 04:01:09",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000009-cnippou-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/f8e17d104333fbfe11214ae3fc43264c4e8814b7",
+      "title": "株価暴落で韓国国民は一文無し、年末の飲食店街は閑散【12月23日付社説】(朝鮮日報日本語版)",
+      "description": "半導体好況のおかげで、韓国の今年の経済成長率は昨年（1.1％）の3倍を超える3.8％と予想されるほど指標は好調だが、庶民の体感景気はなお低迷にあえいでいる。第3四半期の民間消費が4年6カ月ぶりの最大幅",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-27 04:40:00",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00080075-chosun-000-11-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/e7f339e28945ae84652d0691b58e6876",
+      "title": "米で麻雀ブーム 背景に「心地よさ」",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-27 04:49:51",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/f84a3cfabce0238f56e8d811bca01f68",
+      "title": "2027年のトランプ政権 見通しは",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-27 04:11:09",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.cnn.co.jp/fringe/35257072.html",
+      "title": "eバイクに電動スクーター、関連する負傷者の増加止まらず 医師が知っておいてほしいこと",
+      "description": "eバイク（電動アシスト付きスポーツ自転車）や電動スクーターは、子どもから大人まで人気が高まっている。ある予測によれば、世界の市場規模は2026年に460億ドル（約7兆4000億円）を超え、35年には750億ドルに達すると見込まれている。 しかし、過去3年間でeバイクや電動スクーターに関連する負傷者数も着実に増加している。医学誌JAMAに掲載された新たな研究では、特に若年層の利用における安全性の懸念を指摘している。 こ...",
+      "source": "Cnn",
+      "published_at": "2026-12-27 05:05:00",
+      "first_seen": "2026-12-27T18:08:04.604147+00:00",
+      "image": "https://www.cnn.co.jp/storage/2026/12/27/6fd8e21ccf611a75c2039ead285ea0ac/gettyimages-1501139542.jpg",
+      "watch_point": null
     }
   ],
   "watch_trial": {
@@ -23008,16 +23208,16 @@
       }
     },
     "lookups": {
+      "AI": {
+        "checked_at": "2026-12-27T18:08:04.629240+00:00",
+        "status": "unresolved"
+      },
       "クリティ・ウパディヤヤ": {
         "checked_at": "2026-12-26T06:14:58.845566+00:00",
         "status": "unresolved"
       },
       "FIFA": {
         "checked_at": "2026-12-25T18:50:44.219761+00:00",
-        "status": "unresolved"
-      },
-      "AI": {
-        "checked_at": "2026-12-23T06:16:23.885249+00:00",
         "status": "unresolved"
       },
       "MERS": {
@@ -23137,6 +23337,6 @@
         "status": "unresolved"
       }
     },
-    "deferred_until": "2026-12-23T20:08:57.469167+00:00"
+    "deferred_until": "2026-12-27T19:08:04.629240+00:00"
   }
 }
