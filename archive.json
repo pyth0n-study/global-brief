@@ -22076,7 +22076,12 @@
       "published_at": "2026-12-28 10:30:00",
       "first_seen": "2026-12-28T22:43:49.360273+00:00",
       "image": "https://www.cnn.co.jp/storage/2026/12/28/abed4365ad64dc64cd26890f62141367/gettyimages-2310972335__2_.jpg",
-      "watch_point": null
+      "watch_point": {
+        "text": "また今後数日間でキューバがどのような報復措置を講じる可能性があるかといった部分も問われてくる。",
+        "evidence": "また今後数日間でキューバがどのような報復措置を講じる可能性があるかといった部分も問われてくる。",
+        "generated_at": "2026-12-28T22:43:55.385504+00:00",
+        "model": "gemini-3.5-flash-lite"
+      }
     },
     {
       "url": "https://www.cnn.co.jp/world/35257103.html",
@@ -23339,14 +23344,14 @@
         "owner": "52401584829-1",
         "fingerprint": "1fd8a3d9a851e1afd13c8be422d9686b44585cf60126bfe2f43f7efb70c01cb4",
         "url": "https://www.cnn.co.jp/usa/35257102.html",
-        "status": "reserved"
+        "status": "accepted"
       },
       {
         "day": "2026-12-29",
         "owner": "52401584829-1",
         "fingerprint": "e215daa37810af0c8a9a3105b938314688ff8c504899c2b944fa99bb9dabb021",
         "url": "https://news.yahoo.co.jp/articles/c47080d65458ec77de47317c841e56688de49364",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
