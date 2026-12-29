@@ -23552,6 +23552,13 @@
         "fingerprint": "e215daa37810af0c8a9a3105b938314688ff8c504899c2b944fa99bb9dabb021",
         "url": "https://news.yahoo.co.jp/articles/c47080d65458ec77de47317c841e56688de49364",
         "status": "insufficient"
+      },
+      {
+        "day": "2026-12-29",
+        "owner": "52472566690-1",
+        "fingerprint": "395da18255e58cf7c15a5de3993a44b7cccbf676ccc4c95353916195789cd049",
+        "url": "https://news.yahoo.co.jp/articles/7c39fe7ea6b43747a53179a9bda86b802bbcc74b",
+        "status": "reserved"
       }
     ]
   },
