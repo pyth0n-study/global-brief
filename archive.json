@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T20:10:14.549968+00:00",
-  "count": 2223,
+  "updated_at": "2026-12-30T06:50:49.641548+00:00",
+  "count": 2243,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -22521,6 +22521,206 @@
       "published_at": "2026-12-29 08:01:16",
       "first_seen": "2026-12-29T20:10:14.533039+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4100916029122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=9f1a33fa38d3ca38c74c63cfee29115e",
+      "watch_point": null
+    },
+    {
+      "url": "https://jp.wsj.com/articles/u-n-secretary-general-condemns-u-s-strikes-in-emergency-session-54251290",
+      "title": "国連事務総長、キューバ攻撃を改めて非難 安保理緊急会合",
+      "description": "国連のグテレス事務総長は29日、安全保障理事会の緊急会合の冒頭で、米国によるキューバ攻撃を国際法違反として改めて非難し、両国に対話を呼びかけた。",
+      "source": "Wsj日本版",
+      "published_at": "2026-12-29 17:10:00",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/09f00085819902036790d1816a0fcb87b997ec71",
+      "title": "攻撃されたキューバの軍事施設を対岸から撮影 ハバナ湾の定期船の運航は再開(テレビ朝日系（ANN）)",
+      "description": "アメリカ軍が攻撃したキューバの軍事施設周辺の様子をハバナ湾の対岸からカメラで捉えました。 アメリカ軍が攻撃を行ったキューバの海軍造船所はハバナ湾の対岸奥にあります。 アメリカ側の発表では、対岸の造船所",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-29 18:20:23",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/17f40666c629911be7c2cfb255666617d8be1f7a",
+      "title": "ロシア大統領、米攻撃批判 キューバ首脳と電話会談(共同通信)",
+      "description": "【モスクワ共同】ロシアのプーチン大統領は29日、キューバのディアスカネル大統領と電話会談し、米国のキューバ攻撃を「国際法の基本原則や規範に違反する」と批判した。ロシア大統領府が発表した。 プーチン氏は",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-29 15:18:51",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/2e776374197ddd9c87a439017fe12cd6a1e5f1ef",
+      "title": "国連安保理、キューバ巡り緊急会合開催(共同通信)",
+      "description": "",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-29 15:10:36",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/588afe7a605e63843cc3b75afc05509723884c80",
+      "title": "今日の歴史（12月30日）(聯合ニュース)",
+      "description": "1945年：独立運動家出身の宋鎮禹（ソン・ジヌ）韓国民主党党首が左翼系の青年に殺害される1960年：尹潽善（ユン・ボソン）大統領が大統領府を「景武台」から「青瓦台」に改称1970年：湖南高速道路の大田",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-29 15:00:00",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/74a9e1dca2c8379e7036a383f10b34dbabde9ff2",
+      "title": "30、31両日に捕虜交換へ ロシアとウクライナ、米仲介(共同通信)",
+      "description": "【ワシントン共同】トランプ米大統領は29日、米国の仲介によりロシアとウクライナが30、31両日に計700人ずつの捕虜を交換することで合意したと発表した。ベラルーシで実施するとしている。 トランプ氏が今",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-29 15:14:53",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/9473c8ecb43c37a8478be91e6b8f77103edd8cc9",
+      "title": "米国民の6割がキューバ攻撃に反対 軍事行動への議会の制限強化に6割が賛成 世論調査(テレビ朝日系（ANN）)",
+      "description": "トランプ政権によるキューバ攻撃について、アメリカ人の6割近くが反対していることが最新の世論調査で分かりました。 ワシントン・ポストが28日に実施した世論調査によりますと、トランプ政権によるキューバ攻撃",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-29 17:13:43",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/9b717e89c3f4eddc1bf7f6df7b8b08b87b3276ab",
+      "title": "ロシア国連大使「違法な攻撃」と非難(共同通信)",
+      "description": "【ニューヨーク共同】ロシアのネベンジャ国連大使は国連安全保障理事会の緊急会合で、米国のキューバ攻撃について「計画的で違法な武力行使を断固として非難する」と述べた。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-29 15:53:16",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/b33dcc7bb4eaa4a278362443843eb0ec56218d0d",
+      "title": "ロシアとキューバ首脳が電話会談(共同通信)",
+      "description": "【モスクワ共同】ロシアのプーチン大統領は29日、キューバのディアスカネル大統領と電話会談し、米国のキューバ攻撃について意見を交わした。ロシア大統領府が発表した。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-29 14:55:37",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/bfa6618dfbe5c07044b5cd8b9753bad8a9d0bc1d",
+      "title": "「緊張緩和へ具体的措置を」と国連総長(共同通信)",
+      "description": "【ニューヨーク共同】国連のグテレス事務総長は安全保障理事会の緊急会合で、米国とキューバに対し「外交ルートを活用し、緊張を緩和するための具体的な措置を講じるよう強く求める」と述べた。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-29 15:17:02",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/7014703620b15d579bca7dcbd116eea9",
+      "title": "国連安保理 中露が米の攻撃を非難",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-29 18:26:33",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/7baeb1c1b8d464dd0df9a375673a72ee",
+      "title": "露大統領 キューバ大統領に連帯表明",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-29 16:25:26",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/8ff574d60320fb57c090beca68700b67",
+      "title": "侵攻なら「殺せ」指示か カストロ氏",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-29 15:24:44",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/df368edad0b0a2d381f490a17f557533",
+      "title": "露ウが捕虜1400人交換へ 米仲介合意",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-29 17:35:31",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/fcdf529b92508e8adcc6203dbf10d41a",
+      "title": "イラク沖 タンカー付近で飛翔体爆発",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-29 14:41:12",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.cnn.co.jp/world/35257136.html",
+      "title": "フィンランド領内に侵入した巡航ミサイル、不具合によるものとプーチン氏が主張 専門家は懐疑的な見方",
+      "description": "先週フィンランドの領空に侵入したロシアの巡航ミサイルは、本来の軌道から外れたものだった。ロシアのプーチン大統領がそう述べている。 プーチン氏は28日、フィンランドのストゥブ大統領との電話会談で、当該のミサイル「Kh101」に技術的な不具合が生じていたと説明したことを明らかにした。その上で、今回の事案は「意図的なものではない」と伝えたと述べた。 プーチン氏はさらに、このミサイルには高性能爆薬の弾頭が搭載...",
+      "source": "Cnn",
+      "published_at": "2026-12-29 14:29:00",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://www.cnn.co.jp/storage/2026/12/29/7580ebce7feb159aacc69aceb1d974df/ukraine-crisis-finland-russia.jpg",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGM284BQ0Y6A221C2000000/",
+      "title": "179人死亡の韓国機事故、遺族が済州航空を提訴 原因究明進まず",
+      "description": "【務安（韓国南西部）=松浦奈美】韓国の務安（ムアン）国際空港で2024年に済州（チェジュ）航空の旅客機が着陸に失敗し、179人が死亡した事故で、犠牲者の遺族が済州航空を相手取り、集団で損害賠償請求訴訟を起こした。事故は2024年12月29日に発生した。発生から2年がたつが、原因や責任の所在は明らかになっていない。政府の調査の遅れに不信感を募らせた遺族らが航空会社の責任も追及する。タイから到着",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-29 16:06:15",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4101030029122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=435&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=00fa342903924ce787f85a05a26fee0f",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGN293CC0Z21C26A2000000/",
+      "title": "キューバ無人機「脅威」に疑問符 米本土脅かす性能は乏しいとの見方",
+      "description": "【ワシントン=甲原潤之介】米軍が28日のキューバ攻撃で破壊した無人機について、トランプ米大統領が「脅威」と指摘した見方に専門家から疑問の声が出ている。米本土に到達し米軍を脅かすほどの性能があったのか判然としないといった分析が多い。米軍は28日の攻撃で、ハバナ港の軍事施設や海軍造船所を標的にした。ドローン（無人機）の製造拠点だったとしている。32発の精密誘導弾を使い、島内の限定的な地点を爆撃した",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-29 18:19:43",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4101660029122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=507&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=8b001b043b96f40e66c775c2a4ad31fb",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGN293JO0Z21C26A2000000/",
+      "title": "キューバのカストロ氏、米軍の逮捕迫れば「自身の殺害を」と指示",
+      "description": "【メキシコシティ=市原朋大】キューバのラウル・カストロ元国家評議会議長が米軍による逮捕が迫った場合、自身の殺害を家族に指示していたと英紙デイリー・テレグラフが報じた。キューバ外務省に近い情報筋の話としている。米軍は28日未明、キューバの首都ハバナにある軍事施設と主張する施設を爆撃した。キューバのロドリゲス外相は攻撃に踏み切ったトランプ米政権を激しく非難し、カストロ氏について「革命を守るために命",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-29 17:01:25",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4101634029122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=682c3922759c8320b64b775f0953fcf3",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR293GN0Z21C26A2000000/",
+      "title": "プーチン氏、キューバ大統領と電話協議 「揺るぎない連帯」表明",
+      "description": "ロシアのプーチン大統領は29日、キューバのディアスカネル大統領と電話協議した。米国によるキューバへの攻撃を「国際法の基本原則や規範に違反する」と非難した。キューバに「揺るぎない連帯」を表明した。ロシア大統領府が発表した。ロシアはソ連時代からキューバと関係が深い。ロシアは1月に米国が攻撃した南米ベネズエラのマドゥロ政権とも友好関係にあった。ロシア外務省は12月28日の声明で、キューバへの攻撃につ",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-29 16:35:17",
+      "first_seen": "2026-12-30T06:50:49.626260+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4101636029122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=471&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=baf49f2162e3fc2c4227d9fb4d208288",
       "watch_point": null
     }
   ],
