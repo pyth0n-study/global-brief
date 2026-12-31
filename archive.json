@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T23:40:13.039525+00:00",
-  "count": 2263,
+  "updated_at": "2026-12-31T06:52:08.749318+00:00",
+  "count": 2283,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -22922,6 +22922,206 @@
       "first_seen": "2026-12-30T23:40:13.023310+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4103038030122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=464&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=7213c6f168cd441832ace0959373c8cb",
       "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/0aac35090ac2514821af06a4f40e4d7afd6ba250",
+      "title": "年末年始の停戦直前 攻撃激化 インフラ標的か ウクライナで42万世帯停電(テレビ朝日系（ANN）)",
+      "description": "年末年始に合わせたロシアとウクライナの一時停戦を前に、ウクライナとロシアで攻撃が相次ぎ、複数の死傷者が出ています。 一時停戦は日本時間の31日午前6時1分に始まり、48時間後の1月2日午前6時1分まで",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 16:34:51",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/10a4ffc9df6e348972b479aafdc561072b63629f",
+      "title": "プーチン氏とウクライナ情勢協議と米大統領(共同通信)",
+      "description": "【ワシントン共同】トランプ米大統領は30日、ロシアのプーチン大統領とウクライナ情勢を協議したとSNSで明らかにした。「プーチン氏は戦争を終わらせ、平和を望んでいる」と主張した。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 14:09:14",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/240dfd1316e04a76fe4586deac637024eb68bbcf",
+      "title": "1月にも500人ずつ捕虜交換、ロと合意(共同通信)",
+      "description": "【キーウ共同】ウクライナ与党幹部は30日、ウクライナとロシアが1月上旬にさらに500人ずつの捕虜交換をすることで合意したと通信アプリで明らかにした。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 14:55:32",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/2c3ebca254ace366ea1c3694695ff4a97d12372d",
+      "title": "米ロ首脳、ウクライナ協議 捕虜交換の成果アピール(共同通信)",
+      "description": "【ワシントン共同】トランプ米大統領は30日、ロシアのプーチン大統領とウクライナ情勢を巡り協議したとSNSで発表した。トランプ氏は、米国の仲介で合意したロシアとウクライナの捕虜交換が新年を迎える前に実現",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 14:59:45",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/40678c5419648c1430ce79d4a0877a7dd946bae7",
+      "title": "爆発物装い脅迫か邦人逮捕 香港、地下鉄駅に不審物(共同通信)",
+      "description": "【上海共同】香港の地下鉄の駅で30日、不審物が見つかり警察の爆発物処理班が出動する騒ぎがあった。香港警察は、爆発物と疑われるものを置いて脅迫した疑いで、日本人留学生の男（28）を逮捕した。香港紙・星島",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 14:06:20",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/590cfc7fd9830018c7388fb698b01447922c6a39",
+      "title": "マカオ司法警察局が火気の慎重な取り扱いを呼びかけ…コロアン島のホテル倉庫で3000万円規模被害の火災発生受け(マカオ新聞)",
+      "description": "マカオ司法警察局は12月28日の定例会見で放火事案の発表を行った際、火気の不始末が重大な火災や刑事責任につながりかねないとして、市民に対し常に火種を慎重に取り扱うよう注意を喚起した。 同局の発表による",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 13:50:00",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00015005-macau-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/698a41aa49813d5b090128be2ccfd417c57eef05",
+      "title": "米ロ首脳がキューバ情勢も協議(共同通信)",
+      "description": "【モスクワ共同】ロシアのプーチン大統領は30日、トランプ米大統領との電話会談で、米国のキューバ攻撃に対するロシアの見解を説明した。緊張激化回避に向けたキューバ側の考えも伝えた。ウシャコフ大統領補佐官が",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 15:52:03",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/6a2b0de269ef93c25a5d72140eecb068f756c4fc",
+      "title": "リオデジャネイロの店舗火災、監視カメラ映像から放火の疑い(MEGABRASIL)",
+      "description": "【リオデジャネイロ発 12月28日 8:42（9:55追記）】 27日（日）、リオデジャネイロ市北部メイエール地区で大規模な火災が発生し、消火活動に当たっていた消防隊員2人が死亡した。同店の監視カメラ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 13:30:23",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-00015003-mbrasiln-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/705880a333a89240fe8aaf39476e4cff5c91dc6c",
+      "title": "今日の歴史（12月31日）(聯合ニュース)",
+      "description": "1920年：朝鮮総督府が旧朝鮮通貨の使用を禁止1961年：KBSテレビが開局1967年：国宝の「乱中日記」が盗難に遭う（翌年1月9日に回収） ※乱中日記は李舜臣（イ・スンシン）将軍が壬辰倭乱（文禄・慶",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 15:00:01",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/8f24a63d695a7f72ce3e8d80380092a956dac772",
+      "title": "プーチン氏がトランプ氏にキューバ攻撃「評価」伝える 事態打開に仲介も(テレビ朝日系（ANN）)",
+      "description": "アメリカによるキューバ攻撃について、ロシアのプーチン大統領が自身の考えやキューバ側の意向をトランプ大統領に直接伝えたことが明らかになりました。 ロシアのウシャコフ大統領補佐官は30日、プーチン大統領が",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 17:06:55",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/ab254ff318b8319d7f669647c55a230512936ac5",
+      "title": "トランプ氏 イスラエルから情報か「キューバが私邸攻撃の可能性も」ロイター報道(テレビ朝日系（ANN）)",
+      "description": "アメリカのトランプ大統領は、イスラエルからキューバの脅威に関する情報を受け取っていたとロイター通信が報じました。 トランプ氏の邸宅が標的の一つとなる可能性も示唆されたということです。 ロイター通信は複",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 13:48:40",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/c4f385c91aa6e422d611b3a4515a5a8be92ddd8d",
+      "title": "ロシアとウクライナが350人ずつ捕虜交換(共同通信)",
+      "description": "【モスクワ、キーウ共同】ロシア国防省によると、ロシアとウクライナは30日、350人ずつの捕虜交換を実施した。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-30 13:41:09",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/0474dd3e8897292db60b9bbe158ad271",
+      "title": "イスラエル軍がレバノン北部を攻撃",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-30 17:53:30",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/239e0c282e54fa4e01104b04fd9a2079",
+      "title": "イエメン南部で車両攻撃 12人死亡",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-30 16:41:53",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/27b04127945ade726f242042b0aa044c",
+      "title": "キューバ攻撃 バンス氏沈黙する背景",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-30 13:32:47",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/37d7ccf7a0bd10aa2a1db62ae99b802e",
+      "title": "米大統領「プーチン氏は和平望む」",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-30 15:02:54",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/a7b854735f30f6b739ae1967805c522f",
+      "title": "露とウが350人ずつの捕虜交換実施",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-30 15:52:48",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/d7d19968d458d3b571a636e7d1afae17",
+      "title": "香港の警察当局 日本人留学生を逮捕",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-30 13:18:10",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGM302X70Q6A231C2000000/",
+      "title": "中国、AI悪用も反スパイ法の規制対象に 企業に不審行為の報告義務",
+      "description": "【北京=田島如生】中国政府は30日、スパイ行為を取り締まる「反スパイ法」の実施条例を公布した。人工知能（AI）や無人機（ドローン）を使い、国家安全を脅かす違法行為を摘発対象に明記した。企業には従業員によるスパイ行為の疑いなどを国家安全当局に報告するよう義務づけた。中国国営新華社が伝えた。2027年2月1日に施行する。23年の反スパイ法改正を受け、17年に制定した実施細則に代わる新たな条例を制定",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-30 14:16:39",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4103084030122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=b723a336be298b639dfb044102728385",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGR303900Q6A231C2000000/",
+      "title": "プーチン氏、トランプ氏と電話協議 「キューバの考え伝達」",
+      "description": "ロシアのプーチン大統領は30日、トランプ米大統領と電話協議し、米国のキューバ攻撃についてロシアの見解を説明した。米国とキューバの対立激化を防ぐための解決策に関連して、キューバのディアスカネル大統領の考えを伝達した。ロシアのウシャコフ大統領補佐官（外交担当）が明らかにした。プーチン氏は29日のディアスカネル氏との電話協議で、米国のキューバ攻撃を「国際法に違反する」と非難し、旧ソ連時代から友好関係",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-30 18:25:39",
+      "first_seen": "2026-12-31T06:52:08.734399+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4103197030122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=430&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=02ed16d59307038adb9a4c527c696962",
+      "watch_point": null
     }
   ],
   "watch_trial": {
@@ -24509,6 +24709,10 @@
       }
     },
     "lookups": {
+      "AI": {
+        "checked_at": "2026-12-31T06:52:08.757929+00:00",
+        "status": "unresolved"
+      },
       "ラウル・カストロ": {
         "checked_at": "2026-12-29T20:10:14.556860+00:00",
         "status": "unresolved"
@@ -24516,10 +24720,6 @@
       "IAEA": {
         "checked_at": "2026-12-28T06:58:29.146899+00:00",
         "status": "matched"
-      },
-      "AI": {
-        "checked_at": "2026-12-27T18:08:04.629240+00:00",
-        "status": "unresolved"
       },
       "クリティ・ウパディヤヤ": {
         "checked_at": "2026-12-26T06:14:58.845566+00:00",
