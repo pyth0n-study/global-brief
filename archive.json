@@ -24593,21 +24593,21 @@
         "owner": "53029463733-1",
         "fingerprint": "b7ef6420fa0306aa28d55e9b1fd0b65a9eee65a52f3c4a0e2db4a2be137f1edc",
         "url": "https://www.nikkei.com/article/DGXZQOGR303900Q6A231C2000000/",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2027-01-01",
         "owner": "53029463733-1",
         "fingerprint": "b9776d684f5ef51d7637905e374e3b2fc9ae16190b3daab6599074550201c53d",
         "url": "https://news.yahoo.co.jp/articles/2c3ebca254ace366ea1c3694695ff4a97d12372d",
-        "status": "reserved"
+        "status": "insufficient"
       },
       {
         "day": "2027-01-01",
         "owner": "53029463733-1",
         "fingerprint": "8de97290b51d73f7addf58a734a8e14f4dcbab781df60747ba5defb396073ee2",
         "url": "https://news.yahoo.co.jp/articles/10a4ffc9df6e348972b479aafdc561072b63629f",
-        "status": "reserved"
+        "status": "insufficient"
       }
     ]
   },
