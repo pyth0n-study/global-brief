@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:59:13.401996+00:00",
-  "count": 2303,
+  "updated_at": "2027-01-01T07:16:32.484262+00:00",
+  "count": 2323,
   "articles": [
     {
       "url": "https://news.livedoor.com/article/detail/32679556/",
@@ -23322,6 +23322,206 @@
       "first_seen": "2026-12-31T19:59:13.379748+00:00",
       "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4103505031122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=463&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=7d2d4fbf0e29bc12408fae2d00e23dc4",
       "watch_point": null
+    },
+    {
+      "url": "https://jp.wsj.com/articles/north-korean-accused-of-scamming-americans-is-arrested-51940bbc",
+      "title": "北朝鮮籍の25歳男を逮捕 米国人などへの詐欺容疑",
+      "description": "",
+      "source": "Wsj日本版",
+      "published_at": "2026-12-31 14:44:00",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/0fe446bd5565e1c37724b945c6d1d742a073e2a9",
+      "title": "今日の歴史（1月1日）(聯合ニュース)",
+      "description": "1896年：朝鮮が陰暦に代えて太陽暦の使用を開始1897年：ソウルに石油街灯が初登場1900年：大韓帝国が万国郵便連合に加盟1905年：京城（ソウル）と釜山を結ぶ京釜線鉄道が全区間開通1911年：日本",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-31 15:00:28",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/364bf56b572a4f9c5977b8b2b109364dbcdde9c0",
+      "title": "台北101のニューイヤー花火、音楽との融合で2027年の到来祝う／台湾(中央社フォーカス台湾)",
+      "description": "（台北中央社）台北市の超高層ビル「台北101」で、恒例のニューイヤー花火が1日午前0時から実施された。今年は「共に未来を照らす」をテーマに、音楽と花火を融合させた演出が雨の中約6分間にわたって行われ、",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-31 15:17:23",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270101-00000001-ftaiwan-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/3aaabb114f2d5f0c44b44e80f92c89b6e9ad25d0",
+      "title": "香港で過去最大規模のドローンショー 5000機のドローンが同時飛行(テレビ朝日系（ANN）)",
+      "description": "香港で新年を迎えるのを前に、5000機のドローンを使った過去最大規模のドローンショーが開かれました。 30日、香港を代表する観光名所「ビクトリアハーバー」の夜空に浮かび上がったのは、中国の伝統的な羅針",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-31 14:00:28",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00000047-ann-000-1-thumb.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/3cebcb2258b1f7cba71264e8e86ce18d7f93a1e5",
+      "title": "紅海南部に機雷設置か フーシ派 サウジ連合軍が機雷26個を除去と発表(テレビ朝日系（ANN）)",
+      "description": "国際的に重要な物流ルートの紅海にイエメンの親イラン組織・フーシ派が機雷を設置したと対立するサウジアラビア側が発表しました。 サウジアラビアが主導する連合軍の報道官は12月31日、「フーシ派が紅海の南部",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-31 18:35:09",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/4160f3e663d6bf9123138336a5d17edfd7fa6408",
+      "title": "中国 習近平国家主席が新年の祝辞 中国経済の強靭性アピール(テレビ朝日系（ANN）)",
+      "description": "中国の習近平国家主席が新年の祝辞を発表し、2026年のGDP＝国内総生産がおよそ148兆元＝日本円でおよそ3600兆円に達する見込みだと明らかにし、中国経済の強靭性をアピールしました。 習主席は祝辞で",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-31 13:41:19",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00000044-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/53db6008c7851a54f307cae9cdd0f9c147c32920",
+      "title": "香港で過去最大規模のドローンショー(ABEMA TIMES)",
+      "description": "香港で新年を迎えるのを前に、5000機のドローンを使った過去最大規模のドローンショーが開かれました。【映像】香港で過去最大規模のドローンショー 30日、香港を代表する観光名所「ビクトリアハーバー」の夜",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-31 14:30:37",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-10301879-abemav-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/5ca7d15a47422e433362fabdff13b9e8303b3862",
+      "title": "ホテルの部屋を狙われ…アルジャジーラのカメラマンがドローン攻撃で死亡 スーダン(テレビ朝日系（ANN）)",
+      "description": "中東カタールの衛星テレビ局アルジャジーラのカメラマンが、滞在中のスーダンのホテルの部屋でドローン攻撃を受け死亡しました。 アルジャジーラによりますと、死亡したのはアルジャジーラのカメラマン、エルタイブ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-31 18:00:10",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/6419c2fe9f0f7eb5501d7e82ef60db1ff61c138f",
+      "title": "中国、AIの発展とリスク管理で法案公表(共同通信)",
+      "description": "【北京共同】中国の全国人民代表大会（全人代）は31日、人工知能（AI）の発展やリスク管理などを規定した「AI法」の草案全文を公表した。",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-31 15:48:38",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/6a86a77624341f223cb066f6175439eb1dc01575",
+      "title": "カシミール地方のインド実効支配地域で雪崩 65人死亡 行方不明者も(テレビ朝日系（ANN）)",
+      "description": "カシミール地方のインドが実効支配する地域で大規模な雪崩が起きました。少なくとも65人が死亡したとみられています。 インドメディアは31日、当局者の話として雪崩は2、3日前にカシミール地方のインドが実効",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-31 14:09:32",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00000046-ann-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/b14e624ff4eeb864e6fd007de93f1b97614495df",
+      "title": "中国車販売禁止に中国が反発(ABEMA TIMES)",
+      "description": "この法律が成立したことについて中国外務省は「断固反対する」と強く反発しました。 中国外務省の報道官はアメリカ消費者の利益を損ない、世界のサプライチェーンの安定を損なうものだと反発しました。（ANNニュ",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-31 14:30:37",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-10301878-abemav-000-1-view.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/c6d686e58de9b62cc2c4dbf30609eca5d492342d",
+      "title": "ウクライナ大統領、駐英大使を解任(共同通信)",
+      "description": "【キーウ共同】ウクライナ大統領府は12月31日、ゼレンスキー大統領がザルジニー駐英大使を解任したと発表した。ザルジニー氏はウクライナ軍の元総司令官で国民の間で人気が高く、次期大統領選に出馬する意向と報",
+      "source": "Yahoo Japan",
+      "published_at": "2026-12-31 18:47:08",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/161b271665e8b5f9bade371acd145fad",
+      "title": "習氏 台湾との平和的関係を呼びかけ",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-31 17:20:26",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/2285866f15a1921488286a5e9cf4ab02",
+      "title": "キューバ首都で軍警戒強化 対空砲も",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-31 16:32:57",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/893e944830647db370d23f705ed32788",
+      "title": "露西部にウ攻撃 23人死亡と露当局",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-31 14:35:03",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://topics.smt.docomo.ne.jp/topnews/world/1000/ac736b700fcdea508fc3d833b813c8d5",
+      "title": "露・ウクライナ 停戦違反で非難応酬",
+      "description": "",
+      "source": "Ｄメニューニュース｜nttドコモ（docomo）のポータルサイト",
+      "published_at": "2026-12-31 15:20:03",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": null,
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOCB311RI0R31C26A2000000/",
+      "title": "インド係争地で大規模な雪崩、31人死亡 数十人不明",
+      "description": "【バンコク=共同】インドとパキスタンの係争地カシミール地方のうち、インド政府が直轄地とするジャム・カシミールで、大規模な雪崩が山間部の村を襲い、地元メディアは31日、少なくとも31人が死亡し、数十人が行方不明になったと報じた。PTI通信によると複数の住宅がのみ込まれた",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-31 15:17:35",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4103854031122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=463&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=bd6eb0fce027b046203e8565cefdddd2",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGM221EP0S6A121C2000000/",
+      "title": "中国で秋に共産党大会、習近平氏は4期目の公算 後継候補を抜てきか",
+      "description": "【2027 ニュースの注目点】・毛沢東に次ぐ長期の在任に・上層部が失脚した軍はどうなる・内需不足に苦しむ経済の立て直しは",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-31 15:00:00",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3919570023112026000000-1.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=9fe8236cff6753ae4477bd7beced7d8d",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGM311NE0R31C26A2000000/",
+      "title": "中国、上海前トップ・陳吉寧氏の全人代代表資格剝奪 規律違反で調査",
+      "description": "【北京=田島如生】中国の国会に相当する全国人民代表大会（全人代）常務委員会は31日、上海市前トップの陳吉寧・共産党政治局員が全人代代表資格を失ったと発表した。党は11月、陳氏を「重大な規律・法律違反」の疑いで調査中と明かしていた。国営新華社通信が伝えた。習近平（シー・ジンピン）指導部による汚職摘発の一環とみられる。党は12月7日、上海市トップの党委員会書記だった陳氏を解任し、張国清・党政",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-31 14:13:53",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4103833031122026000000-2.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=6011139f67435d591bf87f0697677f53",
+      "watch_point": null
+    },
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOGM311NM0R31C26A2000000/",
+      "title": "中国で金融法が可決、国外での違法行為も法的責任 4月に施行",
+      "description": "【北京=塩崎健太郎】中国の全国人民代表大会（全人代）常務委員会は31日、銀行や証券など金融分野を横断的に規制する金融法を可決した。国外での金融取引やサービスが中国の国民や組織の権益を損なった場合、法的責任を問うことを明確にした。国営新華社が伝えた。4月1日に施行する。草案によると、当局の承認や登録などを経ずに金融商品",
+      "source": "Nikkei Shimbun",
+      "published_at": "2026-12-31 15:44:38",
+      "first_seen": "2027-01-01T07:16:32.462826+00:00",
+      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4103866031122026000000-1.jpg?ixlib=js-3.8.0&w=696&h=434&auto=compress&fit=crop&bg=FFFFFF&fm=jpg&s=cc57399530eaaa43dd885a65164d0791",
+      "watch_point": null
     }
   ],
   "watch_trial": {
@@ -24932,7 +25132,7 @@
     },
     "lookups": {
       "AI": {
-        "checked_at": "2026-12-31T06:52:08.757929+00:00",
+        "checked_at": "2027-01-01T07:16:32.495708+00:00",
         "status": "unresolved"
       },
       "ラウル・カストロ": {
