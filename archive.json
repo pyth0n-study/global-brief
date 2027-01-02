@@ -25208,6 +25208,13 @@
         "fingerprint": "8de97290b51d73f7addf58a734a8e14f4dcbab781df60747ba5defb396073ee2",
         "url": "https://news.yahoo.co.jp/articles/10a4ffc9df6e348972b479aafdc561072b63629f",
         "status": "insufficient"
+      },
+      {
+        "day": "2027-01-02",
+        "owner": "53262163343-1",
+        "fingerprint": "9b7e83c55f4f9e03d02ecf7b0afed4eb7de7439642287ce3c7b622d7c857353b",
+        "url": "https://news.yahoo.co.jp/articles/d8d8f99bdd0fbb279f8c4f0659a934d5fdbde31a",
+        "status": "reserved"
       }
     ]
   },
