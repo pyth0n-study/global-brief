@@ -25214,7 +25214,8 @@
         "owner": "53262163343-1",
         "fingerprint": "9b7e83c55f4f9e03d02ecf7b0afed4eb7de7439642287ce3c7b622d7c857353b",
         "url": "https://news.yahoo.co.jp/articles/d8d8f99bdd0fbb279f8c4f0659a934d5fdbde31a",
-        "status": "reserved"
+        "status": "failed",
+        "http_status": 503
       }
     ]
   },
